@@ -234,14 +234,14 @@ def by_year():
     ax = fig.add_axes([0.07, 0.23, 0.89, 0.53])
     x = range(len(b))
     half = 0.39                                                    # the prediction line is wider than the bar (0.56)
-    ax.bar(x, b["flagged"], width=0.56, color=ORANGE, zorder=2)
+    ax.bar(x, b["flagged"], width=0.56, color=BLUE, zorder=2)                # ink: observed defaults in the test years, as in pd-design.png
     for i, (f, p) in enumerate(zip(b["flagged"], b["predicted"])):
-        ax.plot([i - half, i + half], [p, p], color=BLUE, lw=2.8, solid_capstyle="butt", zorder=4)
+        ax.plot([i - half, i + half], [p, p], color=ORANGE, lw=2.8, solid_capstyle="butt", zorder=4)   # amber: the one highlighted series
         ax.text(i, f + 1.1, f"{int(f)}", ha="center", va="bottom", fontsize=12, fontweight="bold", color=INK, zorder=5)
-        ax.text(i + half + 0.04, p, f"{p:.0f}", ha="left", va="center", fontsize=11, color=BLUE, fontweight="bold")
-    ax.text(0.0, 1.02, "\u25A0", transform=ax.transAxes, color=ORANGE, fontsize=11, va="center")
+        ax.text(i + half + 0.04, p, f"{p:.0f}", ha="left", va="center", fontsize=11, color=ORANGE, fontweight="bold")
+    ax.text(0.0, 1.02, "\u25A0", transform=ax.transAxes, color=BLUE, fontsize=11, va="center")
     ax.text(0.018, 1.02, "observed", transform=ax.transAxes, color=MUTED, fontsize=10.5, va="center")
-    ax.plot([0.105, 0.130], [1.02, 1.02], color=BLUE, lw=2.8, transform=ax.transAxes, clip_on=False)
+    ax.plot([0.105, 0.130], [1.02, 1.02], color=ORANGE, lw=2.8, transform=ax.transAxes, clip_on=False)
     ax.text(0.138, 1.02, "predicted by the model", transform=ax.transAxes, color=MUTED, fontsize=10.5, va="center")
     ax.set_xticks(list(x))
     ax.set_xticklabels([str(y) if y != 2025 else "2025\n(to 19 Nov)" for y in b["obs_year"]], fontsize=11)
@@ -317,7 +317,7 @@ def design():
         if year == 2019:
             ax.bar(i, n, width=0.58, facecolor=BG, edgecolor=GREY, linewidth=1.3, hatch="////", zorder=2)
         else:
-            ax.bar(i, n, width=0.58, color=GREY if year < 2019 else ORANGE, zorder=2)     # orange: observed defaults in the test years, as in pd-by-year.png
+            ax.bar(i, n, width=0.58, color=GREY if year < 2019 else BLUE, zorder=2)       # ink: observed defaults in the test years, as in pd-by-year.png
         ax.text(i, n + 1.1, f"{int(n)}", ha="center", va="bottom", fontsize=12, fontweight="bold", color=INK, zorder=5)
     years = list(t["obs_year"])
     spans = ((years.index(2012), years.index(2018), "Development years", f"{int(dev['flagged_rows'].sum())} followed by a default event"),
