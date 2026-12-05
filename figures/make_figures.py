@@ -1,6 +1,6 @@
 """The charts of the blog post and of the paper's Appendix B, drawn from the output files of the scripts.
 
-    cd figures && python make_figures.py            # dark charts for the blog post: nine pd-*.png and the card pd-card.png
+    cd figures && python make_figures.py            # paper-and-ink charts for the blog post: nine pd-*.png and the card pd-card-paper.png
     cd figures && python make_figures.py --paper    # light charts for the paper:    ../paper/figures/fig-*.png (five)
 
 Reads   ../test/results.csv, ../test/by_year.csv, ../test/calibration.csv, ../ratios/leases.csv
@@ -9,8 +9,9 @@ Writes  pd-summary.png, pd-clock.png, pd-calibration.png, pd-by-year.png, pd-lea
 The blog post has four more charts and a card for link previews, which the paper does not use:
 Reads   ../sample/rate_by_year.csv, ../model/transforms.csv, ../model/coefficients.csv, ../post/extra_numbers.csv,
         ../panel/data/panel.parquet (one column, for the median days from year end to filing)
-Writes  pd-design.png, pd-transforms.png, pd-coverage.png, pd-two-clocks.png, pd-card.png
-The card is set in the typefaces of fonts/ (Fraunces and IBM Plex Mono, SIL Open Font License), or in a fallback without them.
+Writes  pd-design.png, pd-transforms.png, pd-coverage.png, pd-two-clocks.png, pd-card-paper.png
+The blog's charts and card are set in the typefaces of fonts/ (Fraunces, IBM Plex Sans, IBM Plex Mono; SIL Open Font License),
+or in a fallback without them. The paper's charts (--paper) keep Helvetica.
 
 Reads   ../test/results_rehearsal.csv too, for the left-out accuracy ratio of the development years and its interval.
 One result is typed here, because no output file holds it: the calibration slope (0.793) and its floor (0.8), which the
@@ -29,8 +30,11 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-BG, PANEL, INK, MUTED, GRID = "#181818", "#202020", "#F2F2F2", "#B4B8BE", "#3A3D42"
-BLUE, ORANGE, GREEN, GREY = "#5B9DF9", "#F0883E", "#4CC38A", "#8B9098"
+# The blog's charts are set in the paper-and-ink system of the site: paper, near-black ink, warm grey for the development
+# years and the benchmark, amber for the observed defaults and the problem being shown, ink for the model.
+# (The names BLUE and ORANGE are kept from the first edition: BLUE is the model, ORANGE the highlighted series.)
+BG, PANEL, INK, MUTED, GRID = "#F6F2E9", "#FCFAF5", "#15171B", "#4D5259", "#D3CEC3"
+BLUE, ORANGE, GREEN, GREY = "#15171B", "#8C5A0E", "#1F7A4D", "#A39E93"
 SOURCE_DATA = "Source: author's calculations from public SEC filings."
 SOURCE = SOURCE_DATA + " The author's script opened the test outcomes once, on 30 November 2026, under a plan fixed in advance."
 SITE = "vranand1.github.io"
@@ -44,7 +48,15 @@ if PAPER:
     BLUE, ORANGE, GREEN, GREY = "#1F5FBF", "#C8530A", "#1F7A4D", "#777777"
 OUT = os.path.join(HERE, "..", "paper", "figures") if PAPER else HERE
 os.makedirs(OUT, exist_ok=True)
-plt.rcParams.update({"font.family": ["Helvetica Neue", "Helvetica", "Arial"], "text.color": INK, "axes.edgecolor": GRID,
+FONTS = os.path.join(HERE, "fonts")
+if not PAPER:
+    for f in sorted(os.listdir(FONTS)) if os.path.isdir(FONTS) else []:
+        if f.endswith(".ttf"):
+            matplotlib.font_manager.fontManager.addfont(os.path.join(FONTS, f))
+TITLE_FONT = (matplotlib.font_manager.FontProperties(fname=os.path.join(FONTS, "Fraunces-Medium.ttf"))
+              if not PAPER and os.path.exists(os.path.join(FONTS, "Fraunces-Medium.ttf")) else None)
+plt.rcParams.update({"font.family": (["Helvetica Neue", "Helvetica", "Arial"] if PAPER else ["IBM Plex Sans", "Helvetica", "Arial"]),
+                     "text.color": INK, "axes.edgecolor": GRID,
                      "axes.labelcolor": MUTED, "xtick.color": MUTED, "ytick.color": MUTED, "figure.facecolor": BG,
                      "axes.facecolor": BG, "savefig.facecolor": BG})
 
@@ -53,7 +65,10 @@ def frame(title, subtitle, takeaway, height=7.15, source=None):
     fig = plt.figure(figsize=(11, height), dpi=200)
     if PAPER:
         return fig
-    fig.text(0.035, 1 - 0.50 / height, title, fontsize=20, fontweight="bold", va="top")
+    if TITLE_FONT is not None:
+        fig.text(0.035, 1 - 0.50 / height, title, fontsize=21, va="top", fontproperties=TITLE_FONT, color=INK)
+    else:
+        fig.text(0.035, 1 - 0.50 / height, title, fontsize=20, fontweight="bold", va="top")
     fig.text(0.035, 1 - 1.05 / height, subtitle, fontsize=11.5, color=MUTED, va="top", linespacing=1.45)
     fig.text(0.035, 0.62 / height, takeaway, fontsize=11.5, color=INK, va="bottom", linespacing=1.45)
     fig.text(0.035, 0.22 / height, source or SOURCE, fontsize=8, color=GREY, va="bottom")
@@ -492,7 +507,7 @@ def card():
     ax.set_xlim(-0.6, cols - 0.4)
     ax.set_ylim(-rows + 0.4, 0.6)
     ax.set_anchor("C")
-    fig.savefig(os.path.join(OUT, "pd-card.png"), facecolor=CARD_PAPER)
+    fig.savefig(os.path.join(OUT, "pd-card-paper.png"), facecolor=CARD_PAPER)
     plt.close(fig)
 
 

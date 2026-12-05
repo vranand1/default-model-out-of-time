@@ -111,7 +111,7 @@ The labels of the candidate events cannot be remade by a script. Each label reco
 
 ## May I reuse it?
 
-Yes. The code is released under the MIT licence (`LICENSE`). The SEC data are public. The label files are released with the code. The three typeface files in `figures/fonts/`, which the link card is set in, are the work of their own authors and are released under the SIL Open Font License; the licence texts are beside them.
+Yes. The code is released under the MIT licence (`LICENSE`). The SEC data are public. The label files are released with the code. The eight typeface files in `figures/fonts/` (Fraunces, IBM Plex Sans and IBM Plex Mono), which the charts and the link card are set in, are the work of their own authors and are released under the SIL Open Font License; the licence texts are beside them.
 
 ## How do I read the comments in the scripts?
 
@@ -132,7 +132,7 @@ Comments, docstrings and usage lines were edited for publication on 5 December 2
 - `test/opening_log.csv`;
 - `notes/label_error.md`, the derivation of the 2.9% and the bound of 11.5%, `notes/size_band.md`, and `notes/next_version.md`, the future research;
 - the paper (`paper/paper.pdf`), its text (`post/post.md`), `README.md` and `LICENSE`.
-- three typeface files for the link card, with their licence texts (`figures/fonts/`).
+- eight typeface files for the charts and the link card, with their licence texts (`figures/fonts/`).
 
 **Out:**
 
