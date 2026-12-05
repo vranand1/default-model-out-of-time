@@ -10,6 +10,7 @@ The blog post has four more charts and a card for link previews, which the paper
 Reads   ../sample/rate_by_year.csv, ../model/transforms.csv, ../model/coefficients.csv, ../post/extra_numbers.csv,
         ../panel/data/panel.parquet (one column, for the median days from year end to filing)
 Writes  pd-design.png, pd-transforms.png, pd-coverage.png, pd-two-clocks.png, pd-card.png
+The card is set in the typefaces of fonts/ (Fraunces and IBM Plex Mono, SIL Open Font License), or in a fallback without them.
 
 Reads   ../test/results_rehearsal.csv too, for the left-out accuracy ratio of the development years and its interval.
 One result is typed here, because no output file holds it: the calibration slope (0.793) and its floor (0.8), which the
@@ -21,6 +22,8 @@ import sys
 
 import matplotlib
 matplotlib.use("Agg")
+import matplotlib.font_manager
+import matplotlib.lines
 import matplotlib.patches
 import matplotlib.pyplot as plt
 import pandas as pd
@@ -275,12 +278,12 @@ def in_words(n):
     return {2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 10: "ten", 30: "thirty"}.get(n, str(n))
 
 
-def dots(ax, total, filled, rows, size, ring=1.5, solid=None):
+def dots(ax, total, filled, rows, size, ring=1.5, solid=None, ring_colour=None, face=None):
     """One dot per event, filled column by column: the first `filled` are solid, the rest are rings."""
     xs = [k // rows for k in range(total)]
     ys = [-(k % rows) for k in range(total)]
     ax.plot(xs[:filled], ys[:filled], "o", ms=size, color=solid or BLUE, mew=0, zorder=3)
-    ax.plot(xs[filled:], ys[filled:], "o", ms=size - ring, color=BG, mec=ORANGE, mew=ring, zorder=3)
+    ax.plot(xs[filled:], ys[filled:], "o", ms=size - ring, color=face or BG, mec=ring_colour or ORANGE, mew=ring, zorder=3)
     ax.set_aspect("equal", anchor="W")
     ax.axis("off")
     return xs[-1]
@@ -450,22 +453,46 @@ def two_clocks():
     save(fig, "pd-two-clocks.png")
 
 
-def card(solid="#3D6194"):
+CARD_PAPER, CARD_INK, CARD_AMBER = "#F6F2E9", "#15171B", "#8C5A0E"      # the paper, ink and amber of the calculator page
+
+
+def card_font(file, fallback):
+    """A typeface of the card, read from figures/fonts/ (SIL Open Font License); the fallback family if the file is not there."""
+    path = os.path.join(HERE, "fonts", file)
+    if os.path.exists(path):
+        return matplotlib.font_manager.FontProperties(fname=path)
+    print(f"warning: {path} not found, the card falls back to the {fallback} family")
+    return matplotlib.font_manager.FontProperties(family=fallback)
+
+
+def card():
     """The picture shown with a link to the post: 2400 by 1260 pixels, with everything inside the middle 84% of the width,
-    because the home page crops it to 16:10. `solid` is the colour of the filled dots: a dimmed blue, so the rings stand out."""
+    because the home page crops it to 16:10. It is set in ink on paper, like the calculator page: Fraunces for the number
+    and the sentence, IBM Plex Mono for the line above them, ink dots for the events with a report and amber rings for
+    those with none, row by row."""
     total, with_report, none = coverage_counts()
-    fig = plt.figure(figsize=(12, 6.3), dpi=200)
-    fig.text(0.143, 0.800, f"OF {total} DEFAULT EVENTS", fontsize=22, color=MUTED, va="center", fontweight="bold")
-    fig.text(0.135, 0.572, f"{none}", fontsize=150, color=ORANGE, va="center", fontweight="bold")
-    fig.text(0.143, 0.330, "had no annual report", fontsize=27, color=INK, va="center", fontweight="bold")
-    fig.text(0.143, 0.240, "in the 365 days before", fontsize=27, color=INK, va="center", fontweight="bold")
-    ax = fig.add_axes([0.505, 0.14, 0.365, 0.72])
-    rows = 26
-    last = dots(ax, total, with_report, rows, size=8.0, ring=1.75, solid=solid)
-    ax.set_xlim(-0.6, last + 0.6)
+    display, medium, mono = (card_font("Fraunces-SemiBold.ttf", "serif"), card_font("Fraunces-Medium.ttf", "serif"),
+                             card_font("IBMPlexMono-Medium.ttf", "monospace"))
+    fig = plt.figure(figsize=(12, 6.3), dpi=200, facecolor=CARD_PAPER)
+    left = 0.128
+    fig.text(left, 0.812, f"OF {total} DEFAULT EVENTS", fontsize=21, color=CARD_AMBER, va="center", fontproperties=mono)
+    fig.add_artist(matplotlib.lines.Line2D([left, 0.452], [0.752, 0.752], color=CARD_INK, linewidth=1.2))
+    fig.text(left - 0.006, 0.535, f"{none}", fontsize=168, color=CARD_INK, va="center", fontproperties=display)
+    fig.text(left, 0.292, "had no annual report", fontsize=28.5, color=CARD_INK, va="center", fontproperties=medium)
+    fig.text(left, 0.196, "in the 365 days before", fontsize=28.5, color=CARD_INK, va="center", fontproperties=medium)
+    ax = fig.add_axes([0.512, 0.14, 0.362, 0.72])
+    ax.set_facecolor(CARD_PAPER)
+    cols = 31                                       # filled row by row, so the short last row sits at the bottom right
+    rows = -(-total // cols)
+    xs, ys = [k % cols for k in range(total)], [-(k // cols) for k in range(total)]
+    ax.plot(xs[:with_report], ys[:with_report], "o", ms=8.0, color=CARD_INK, mew=0)
+    ax.plot(xs[with_report:], ys[with_report:], "o", ms=8.0 - 1.75, color=CARD_PAPER, mec=CARD_AMBER, mew=1.75)
+    ax.set_aspect("equal")
+    ax.axis("off")
+    ax.set_xlim(-0.6, cols - 0.4)
     ax.set_ylim(-rows + 0.4, 0.6)
     ax.set_anchor("C")
-    fig.savefig(os.path.join(OUT, "pd-card.png"))
+    fig.savefig(os.path.join(OUT, "pd-card.png"), facecolor=CARD_PAPER)
     plt.close(fig)
 
 
