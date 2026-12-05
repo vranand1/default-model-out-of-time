@@ -1,0 +1,432 @@
+section,where,number,status,source,context
+The question,main,12,"small whole number, not audited",,How much of a 12-month default model's ac
+The question,main,0,"small whole number, not audited",,uracy is measured by the **accuracy ratio**: 0 for a ranking with no in
+The question,main,1,"small whole number, not audited",,How much of a 12-month default model's a
+The question,main,365,a setting,listed in SETTINGS,(a report followed by a default event within 365 days) above every other.
+The question,main,0.65,derived,0.6543," it never saw, the model's accuracy ratio is 0.65 (0.61 to 0.70), wholly b"
+The question,main,0.61,derived,0.606,"ver saw, the model's accuracy ratio is 0.65 (0.61 to 0.70), wholly below t"
+The question,main,0.70,derived,0.701," the model's accuracy ratio is 0.65 (0.61 to 0.70), wholly below the 0.745"
+The question,main,0.745,found in a file,test/results_rehearsal.csv,"tio is 0.65 (0.61 to 0.70), wholly below the 0.745 it scored on left-out ro"
+The question,main,219,found in a file,post/extra_numbers.csv,"main limit: this is one six-year period with 219 flagged rows, and no pai"
+What counts as a default here,main,730,a setting,listed in SETTINGS,"tagged as possible defaults that lie at most 730 days apart, taken as one"
+What counts as a default here,main,912,found in a file,feasibility/count_clean.json,"Of 912 candidate events, 99 are"
+What counts as a default here,main,99,derived,912 - 813,"Of 912 candidate events, 99 are not default events ("
+What counts as a default here,main,11,"small whole number, not audited",,"candidate events, 99 are not default events (11%), and 26 duplicates tak"
+What counts as a default here,main,26,found in a file,feasibility/count_clean.json,"events, 99 are not default events (11%), and 26 duplicates take the othe"
+What counts as a default here,main,813,derived,797 + 14 + 5 - 1 - 2,"ents (11%), and 26 duplicates take the other 813 to 787 distinct default "
+What counts as a default here,main,787,found in a file,feasibility/count_clean.json,"1%), and 26 duplicates take the other 813 to 787 distinct default events "
+What counts as a default here,main,74,by hand,events/audit_sample.csv: 59 + 15 labels drawn at random and read by me [file name to confirm],I audited 74 labels drawn at random a
+What counts as a default here,main,31,by hand,"events/audit_sample.csv: the audited labels with no date, re-read by me [file name to confirm]",ed 74 labels drawn at random and re-read the 31 that had no date. From t
+What counts as a default here,main,2.9,derived,100 * (770 / 912 * 2 / 59 + 142 / 912 * 0 / 15),"that audit, a label is wrong in an estimated 2.9% of cases, with a bound "
+What counts as a default here,main,11.5,derived,"100 * (770 / 912 * U(2, 59) + 142 / 912 * U(0, 15))"," an estimated 2.9% of cases, with a bound of 11.5% at no less than 90% con"
+What counts as a default here,main,180,found in a file,feasibility/count_result.json,180 candidate events were ne
+What counts as a default here,table,730,a setting,listed in SETTINGS,"ad, 2010 to November 2026 (filings more than 730 days apart start a new o"
+What counts as a default here,table,912,found in a file,feasibility/count_clean.json, more than 730 days apart start a new one) | 912 |
+What counts as a default here,table,797,found in a file,feasibility/count_clean.json,gistrant is the debtor in the first filing | 797 |
+What counts as a default here,table,14,"small whole number, not audited",,rant is the debtor only in a later filing | +14 |
+What counts as a default here,table,80,found in a file,feasibility/count_clean.json (times 100),"e registrant's total assets fell by at least 80%, a threshold fixed in a"
+What counts as a default here,table,5,"small whole number, not audited",,"0%, a threshold fixed in advance (note a) | +5 |"
+What counts as a default here,table,−1,"small whole number, not audited",,me with no insolvency proceeding (note a) | −1 |
+What counts as a default here,table,−2,"small whole number, not audited",,"on to file, no petition followed (note c) | −2 |"
+What counts as a default here,table,813,derived,797 + 14 + 5 - 1 - 2,idate events reporting a default event** | **813 of 912** |
+What counts as a default here,table,912,found in a file,feasibility/count_clean.json,vents reporting a default event** | **813 of 912** |
+What counts as a default here,table,−26,derived,787 - 813,oceeding reported by two candidate events | −26 |
+What counts as a default here,table,787,found in a file,feasibility/count_clean.json,| **Default events** | **787** |
+What counts as a default here,table,365,a setting,listed in SETTINGS,| Usable: an annual report filed in the 365 days before the event da
+What counts as a default here,table,552,found in a file,feasibility/count_clean.json,iled in the 365 days before the event date | 552 of 787 |
+What counts as a default here,table,787,found in a file,feasibility/count_clean.json, the 365 days before the event date | 552 of 787 |
+What counts as a default here,table,912,found in a file,feasibility/count_clean.json,"events: no filing shows a qualifying debtor (912 − 797 − 14 − 5 = 96), pl"
+What counts as a default here,table,797,found in a file,feasibility/count_clean.json,": no filing shows a qualifying debtor (912 − 797 − 14 − 5 = 96), plus the"
+What counts as a default here,table,14,"small whole number, not audited",,"iling shows a qualifying debtor (912 − 797 − 14 − 5 = 96), plus the 3 re"
+What counts as a default here,table,5,"small whole number, not audited",," shows a qualifying debtor (912 − 797 − 14 − 5 = 96), plus the 3 remove"
+What counts as a default here,table,96,found in a file,feasibility/count_result.json,"ws a qualifying debtor (912 − 797 − 14 − 5 = 96), plus the 3 removed | 9"
+What counts as a default here,table,3,"small whole number, not audited",,"g debtor (912 − 797 − 14 − 5 = 96), plus the 3 removed | 99 of 912 |"
+What counts as a default here,table,99,derived,912 - 813,"2 − 797 − 14 − 5 = 96), plus the 3 removed | 99 of 912 |"
+What counts as a default here,table,912,found in a file,feasibility/count_clean.json,"events: no filing shows a qualifying debtor (912 − 797 − 14 − 5 = 96), pl"
+What counts as a default here,table,42,found in a file,feasibility/count_clean.json,andidate events whose size cannot be tested (42) and intentions never fo
+What counts as a default here,table,2,"small whole number, not audited",,ndidate events whose size cannot be tested (42) and intentions never fo
+What counts as a default here,table,44,found in a file,feasibility/count_clean.json,ntentions never followed by a petition (2) | 44 of 99 |
+What counts as a default here,table,99,derived,912 - 813,ons never followed by a petition (2) | 44 of 99 |
+The sample,main,365,a setting,listed in SETTINGS,default event of its registrant falls in the 365 days after that date. Ro
+The sample,main,0,"small whole number, not audited",, in the 365 days after that date. Rows filed 0 to 730 days after the re
+The sample,main,730,a setting,listed in SETTINGS,he 365 days after that date. Rows filed 0 to 730 days after the registran
+The sample,main,"28,093",found in a file,post/extra_numbers.csv,"ws** are the observation years 2012 to 2018: 28,093 rows, 218 flagged (7.8 p"
+The sample,main,218,found in a file,post/extra_numbers.csv,"observation years 2012 to 2018: 28,093 rows, 218 flagged (7.8 per 1,000)."
+The sample,main,7.8,derived,218 / 28093 * 1000,"ears 2012 to 2018: 28,093 rows, 218 flagged (7.8 per 1,000). **Test rows*"
+The sample,main,"23,027",found in a file,post/extra_numbers.csv,"). **Test rows** are the years 2020 to 2025: 23,027 rows from 5,250 registra"
+The sample,main,"5,250",found in a file,post/extra_numbers.csv,"are the years 2020 to 2025: 23,027 rows from 5,250 registrants, 219 flagged"
+The sample,main,219,found in a file,post/extra_numbers.csv,"to 2025: 23,027 rows from 5,250 registrants, 219 flagged (9.5 per 1,000)."
+The sample,main,9.5,derived,219 / 23027 * 1000,"27 rows from 5,250 registrants, 219 flagged (9.5 per 1,000). The year 201"
+The sample,main,552,found in a file,feasibility/count_clean.json,552 of the 787 default event
+The sample,main,787,found in a file,feasibility/count_clean.json,552 of the 787 default events flag a ro
+The sample,main,554,found in a file,sample/waterfall.csv, 787 default events flag a row of the panel (554 flagged rows); the other
+The sample,main,235,found in a file,post/extra_numbers.csv,w of the panel (554 flagged rows); the other 235 (30%) have no annual rep
+The sample,main,30,derived,235 / 787 * 100,the panel (554 flagged rows); the other 235 (30%) have no annual report 
+The sample,main,365,a setting,listed in SETTINGS,other 235 (30%) have no annual report in the 365 days before. In the samp
+The sample,main,478,found in a file,post/extra_numbers.csv,"eport in the 365 days before. In the sample, 478 flagged rows come from 4"
+The sample,main,477,found in a file,post/extra_numbers.csv,"e. In the sample, 478 flagged rows come from 477 default events, so one e"
+The sample,main,"7,270",found in a file,post/extra_numbers.csv,"7,270 of 13,929 registrants (5"
+The sample,main,"13,929",found in a file,post/extra_numbers.csv,"7,270 of 13,929 registrants (52.2%) stop"
+The sample,main,52.2,derived,7270 / 13929 * 100,"7,270 of 13,929 registrants (52.2%) stopped filing before "
+The sample,main,787,found in a file,feasibility/count_clean.json,d filing before 1 June 2024 with none of the 787 default events as their 
+The sample,main,365,a setting,listed in SETTINGS,"ant-years followed by a default event within 365 days, not the share of r"
+The sample,table,"93,789",found in a file,panel/data/panel_summary.json,"| All rows of the statement panel | 93,789 | 554 | 13,929 |"
+The sample,table,554,found in a file,sample/waterfall.csv,"| All rows of the statement panel | 93,789 | 554 | 13,929 |"
+The sample,table,"13,929",found in a file,post/extra_numbers.csv,"rows of the statement panel | 93,789 | 554 | 13,929 |"
+The sample,table,"88,314",found in a file,sample/waterfall.csv,"| Filed on or before 19 November 2025 | 88,314 | 536 | 13,475 |"
+The sample,table,536,found in a file,sample/waterfall.csv,"led on or before 19 November 2025 | 88,314 | 536 | 13,475 |"
+The sample,table,"13,475",found in a file,sample/waterfall.csv," or before 19 November 2025 | 88,314 | 536 | 13,475 |"
+The sample,table,"86,021",found in a file,sample/waterfall.csv,"| Filed on or after 1 January 2012 | 86,021 | 532 | 13,372 |"
+The sample,table,532,found in a file,sample/waterfall.csv," Filed on or after 1 January 2012 | 86,021 | 532 | 13,372 |"
+The sample,table,"13,372",found in a file,sample/waterfall.csv," on or after 1 January 2012 | 86,021 | 532 | 13,372 |"
+The sample,table,0,"small whole number, not audited",,| Not 0–730 days after own defau
+The sample,table,730,a setting,listed in SETTINGS,| Not 0–730 days after own default e
+The sample,table,"85,732",found in a file,sample/waterfall.csv,"| Not 0–730 days after own default event | 85,732 | 532 | 13,364 |"
+The sample,table,532,found in a file,sample/waterfall.csv,"–730 days after own default event | 85,732 | 532 | 13,364 |"
+The sample,table,"13,364",found in a file,sample/waterfall.csv,"ays after own default event | 85,732 | 532 | 13,364 |"
+The sample,table,365,a setting,listed in SETTINGS,| Not 365 days before to 730 days 
+The sample,table,730,a setting,listed in SETTINGS,| Not 365 days before to 730 days after a set-aside e
+The sample,table,"85,702",found in a file,sample/waterfall.csv,"before to 730 days after a set-aside event | 85,702 | 532 | 13,360 |"
+The sample,table,532,found in a file,sample/waterfall.csv," 730 days after a set-aside event | 85,702 | 532 | 13,360 |"
+The sample,table,"13,360",found in a file,sample/waterfall.csv,"ays after a set-aside event | 85,702 | 532 | 13,360 |"
+The sample,table,365,a setting,listed in SETTINGS,| Not 365 days before to 730 days 
+The sample,table,730,a setting,listed in SETTINGS,| Not 365 days before to 730 days after a second regi
+The sample,table,"85,673",found in a file,sample/waterfall.csv,"730 days after a second registrant's event | 85,673 | 532 | 13,356 |"
+The sample,table,532,found in a file,sample/waterfall.csv,"after a second registrant's event | 85,673 | 532 | 13,356 |"
+The sample,table,"13,356",found in a file,sample/waterfall.csv,"a second registrant's event | 85,673 | 532 | 13,356 |"
+The sample,table,"85,275",found in a file,sample/waterfall.csv,"| Industry code recorded | 85,275 | 532 | 13,176 |"
+The sample,table,532,found in a file,sample/waterfall.csv,"| Industry code recorded | 85,275 | 532 | 13,176 |"
+The sample,table,"13,176",found in a file,sample/waterfall.csv,"| Industry code recorded | 85,275 | 532 | 13,176 |"
+The sample,table,"64,379",found in a file,sample/waterfall.csv,"| Industry code outside 6000–6799 | 64,379 | 494 | 9,722 |"
+The sample,table,494,found in a file,sample/waterfall.csv,"| Industry code outside 6000–6799 | 64,379 | 494 | 9,722 |"
+The sample,table,"9,722",found in a file,sample/waterfall.csv,"stry code outside 6000–6799 | 64,379 | 494 | 9,722 |"
+The sample,table,1,"small whole number, not audited",,"| Total assets at least USD 1 million | 55,333 | 481 |"
+The sample,table,"55,333",found in a file,sample/waterfall.csv,"| Total assets at least USD 1 million | 55,333 | 481 | 8,309 |"
+The sample,table,481,found in a file,sample/waterfall.csv,"tal assets at least USD 1 million | 55,333 | 481 | 8,309 |"
+The sample,table,"8,309",found in a file,sample/waterfall.csv,"sets at least USD 1 million | 55,333 | 481 | 8,309 |"
+The sample,table,"54,810",found in a file,post/extra_numbers.csv,"| Full-year income statement (the sample) | 54,810 | 478 | 8,269 |"
+The sample,table,478,found in a file,post/extra_numbers.csv,"ear income statement (the sample) | 54,810 | 478 | 8,269 |"
+The sample,table,"8,269",found in a file,sample/waterfall.csv,"come statement (the sample) | 54,810 | 478 | 8,269 |"
+The sample,caption,552,found in a file,feasibility/count_clean.json,*Note. 552 of the 787 default event
+The sample,caption,787,found in a file,feasibility/count_clean.json,*Note. 552 of the 787 default events flag a ro
+The sample,caption,554,found in a file,sample/waterfall.csv," events flag a row of the panel, which holds 554 flagged rows. The sample"
+The sample,caption,478,found in a file,post/extra_numbers.csv,ich holds 554 flagged rows. The sample holds 478 flagged rows from 477 de
+The sample,caption,477,found in a file,post/extra_numbers.csv,rows. The sample holds 478 flagged rows from 477 default events.*
+Three ways a ratio lies,main,"6,690",found in a file,post/extra_numbers.csv,"**Sign.** Equity is at or below zero in 6,690 of 54,810 rows (12.2%). "
+Three ways a ratio lies,main,"54,810",found in a file,post/extra_numbers.csv,"gn.** Equity is at or below zero in 6,690 of 54,810 rows (12.2%). There, a l"
+Three ways a ratio lies,main,12.2,derived,6690 / 54810 * 100,"is at or below zero in 6,690 of 54,810 rows (12.2%). There, a loss divided"
+Three ways a ratio lies,main,"51,738",derived,54810 - 3072,"cells of equity sign by net-income sign hold 51,738 of the 54,810 rows; 3,07"
+Three ways a ratio lies,main,"54,810",found in a file,post/extra_numbers.csv,"gn.** Equity is at or below zero in 6,690 of 54,810 rows (12.2%). There, a l"
+Three ways a ratio lies,main,"3,072",found in a file,ratios/traps.csv,"-income sign hold 51,738 of the 54,810 rows; 3,072 rows have equity or net "
+Three ways a ratio lies,main,"23,385",found in a file,ratios/traps.csv,"**Missing.** 23,385 of the 54,810 rows carry"
+Three ways a ratio lies,main,"54,810",found in a file,post/extra_numbers.csv,"**Missing.** 23,385 of the 54,810 rows carry no borrowings"
+Three ways a ratio lies,main,"13,849",found in a file,ratios/traps.csv," 54,810 rows carry no borrowings figure, yet 13,849 of those (59.2%) carry a"
+Three ways a ratio lies,main,59.2,derived,13849 / 23385 * 100,"y no borrowings figure, yet 13,849 of those (59.2%) carry an interest tag."
+Three ways a ratio lies,main,"2,488",found in a file,post/extra_numbers.csv,"p of their own. Interest cover is missing in 2,488 of 3,522 rows of 2025 (7"
+Three ways a ratio lies,main,"3,522",found in a file,post/extra_numbers.csv,"r own. Interest cover is missing in 2,488 of 3,522 rows of 2025 (70.6%), ag"
+Three ways a ratio lies,main,70.6,derived,2488 / 3522 * 100,"r is missing in 2,488 of 3,522 rows of 2025 (70.6%), against 33% (2013) to"
+Three ways a ratio lies,main,33,found in a file,feasibility/count_result.json,"2,488 of 3,522 rows of 2025 (70.6%), against 33% (2013) to 42% (2024) ov"
+Three ways a ratio lies,main,42,found in a file,feasibility/count_clean.json," rows of 2025 (70.6%), against 33% (2013) to 42% (2024) over 2012 to 202"
+The model,main,200,a setting,listed in SETTINGS,"er pulling the rate towards the average with 200 prior rows. Second, a lo"
+The model,main,−0.167,found in a file,post/extra_numbers.csv,"equity at or below zero had the wrong sign, −0.167 (standard error 0.105), "
+The model,main,0.105,found in a file,post/extra_numbers.csv,"o had the wrong sign, −0.167 (standard error 0.105), so my rule dropped it."
+The model,main,1.275,derived,1.18672 - (-0.08857),"On leverage, the transform rises by 1.275 from the fourth group to"
+The model,main,0.669,found in a file,model/coefficients.csv,"th group to the fifth. With a coefficient of 0.669, the **odds** (rate over"
+The model,main,2.35,derived,exp(0.669 * 1.27529),dds** (rate over one minus rate) multiply by 2.35.
+The model,main,1.4,found in a file,panel/data/check_summary.json,Two of the six coefficients are within 1.4 standard errors of zero.
+The model,main,0.745,found in a file,test/results_rehearsal.csv," left out of each fit, the accuracy ratio is 0.745."
+The model,table,−4.955,found in a file,model/coefficients.csv,| Constant | −4.955 | 0.096 |  |
+The model,table,0.096,found in a file,model/coefficients.csv,| Constant | −4.955 | 0.096 |  |
+The model,table,0.542,found in a file,model/coefficients.csv,| Return on assets | 0.542 | 0.103 | 1.72 |
+The model,table,0.103,found in a file,model/coefficients.csv,| Return on assets | 0.542 | 0.103 | 1.72 |
+The model,table,1.72,found in a file,model/coefficients.csv,| Return on assets | 0.542 | 0.103 | 1.72 |
+The model,table,0.669,found in a file,model/coefficients.csv,| Leverage | 0.669 | 0.088 | 1.95 |
+The model,table,0.088,found in a file,model/coefficients.csv,| Leverage | 0.669 | 0.088 | 1.95 |
+The model,table,1.95,found in a file,model/coefficients.csv,| Leverage | 0.669 | 0.088 | 1.95 |
+The model,table,0.448,found in a file,model/coefficients.csv,| EBITDA / (borrowings + \|EBITDA\|) | 0.448 | 0.087 | 1.57 |
+The model,table,0.087,found in a file,model/coefficients.csv,EBITDA / (borrowings + \|EBITDA\|) | 0.448 | 0.087 | 1.57 |
+The model,table,1.57,found in a file,model/coefficients.csv, (borrowings + \|EBITDA\|) | 0.448 | 0.087 | 1.57 |
+The model,table,0.449,found in a file,model/coefficients.csv,profit / (interest + \|operating profit\|) | 0.449 | 0.098 | 1.57 |
+The model,table,0.098,found in a file,model/coefficients.csv, (interest + \|operating profit\|) | 0.449 | 0.098 | 1.57 |
+The model,table,1.57,found in a file,model/coefficients.csv,st + \|operating profit\|) | 0.449 | 0.098 | 1.57 |
+The model,table,0.169,found in a file,model/coefficients.csv,| Working capital / assets | 0.169 | 0.122 | 1.18 |
+The model,table,0.122,found in a file,model/coefficients.csv,| Working capital / assets | 0.169 | 0.122 | 1.18 |
+The model,table,1.18,found in a file,model/coefficients.csv,| Working capital / assets | 0.169 | 0.122 | 1.18 |
+The model,table,0.261,found in a file,model/coefficients.csv,| Change in net income | 0.261 | 0.212 | 1.30 |
+The model,table,0.212,found in a file,model/coefficients.csv,| Change in net income | 0.261 | 0.212 | 1.30 |
+The model,table,1.30,found in a file,sample/rate_by_year.csv,| Change in net income | 0.261 | 0.212 | 1.30 |
+The model,caption,200,a setting,listed in SETTINGS,"*Note. Logit on five-group transforms with 200 prior rows; 28,093 devel"
+The model,caption,"28,093",found in a file,post/extra_numbers.csv,"n five-group transforms with 200 prior rows; 28,093 development rows, 218 fl"
+The model,caption,218,found in a file,post/extra_numbers.csv,"ith 200 prior rows; 28,093 development rows, 218 flagged; standard errors"
+The model,caption,"6,262",found in a file,post/extra_numbers.csv,"ed; standard errors clustered by registrant (6,262 clusters). The odds mult"
+The model,caption,1,"small whole number, not audited",,"th 200 prior rows; 28,093 development rows, 218 flagged; standard error"
+The model,caption,0.669,found in a file,model/coefficients.csv," unrounded values. The leverage coefficient, 0.669, is the one used for the"
+The model,caption,2.35,derived,exp(0.669 * 1.27529)," coefficient, 0.669, is the one used for the 2.35 odds multiplier in the t"
+Does it work on years it never saw?,main,0.65,derived,0.6543,On all test rows the accuracy ratio is 0.65 (0.61 to 0.70; Table 4).
+Does it work on years it never saw?,main,0.61,derived,0.606,On all test rows the accuracy ratio is 0.65 (0.61 to 0.70; Table 4). That 
+Does it work on years it never saw?,main,0.70,derived,0.701,est rows the accuracy ratio is 0.65 (0.61 to 0.70; Table 4). That is below
+Does it work on years it never saw?,main,0.745,found in a file,test/results_rehearsal.csv,5 (0.61 to 0.70; Table 4). That is below the 0.745 on development rows left
+Does it work on years it never saw?,main,"21,098",found in a file,test/results.csv,"On the 21,098 test rows with a Z″ (205"
+Does it work on years it never saw?,main,205,found in a file,ratios/leases.csv,"On the 21,098 test rows with a Z″ (205 flagged), the model's ac"
+Does it work on years it never saw?,main,0.10,derived,0.09652,", the model's accuracy ratio exceeds Z″'s by 0.10 (0.04 to 0.15). The mode"
+Does it work on years it never saw?,main,0.04,derived,0.037,model's accuracy ratio exceeds Z″'s by 0.10 (0.04 to 0.15). The model rank
+Does it work on years it never saw?,main,0.15,derived,0.153,accuracy ratio exceeds Z″'s by 0.10 (0.04 to 0.15). The model ranks these 
+Does it work on years it never saw?,main,−0.003,found in a file,ratios/deciles.csv," Z″'s inputs, changes its accuracy ratio by −0.003 (−0.015 to 0.005): the t"
+Does it work on years it never saw?,main,−0.015,found in a file,test/results.csv,"puts, changes its accuracy ratio by −0.003 (−0.015 to 0.005): the test cann"
+Does it work on years it never saw?,main,0.005,found in a file,ratios/leases.csv,nges its accuracy ratio by −0.003 (−0.015 to 0.005): the test cannot tell w
+Does it work on years it never saw?,main,0.51,derived,0.5119,"Registrants with no development row score 0.51 (0.41 to 0.60), against "
+Does it work on years it never saw?,main,0.41,derived,0.4088,"istrants with no development row score 0.51 (0.41 to 0.60), against 0.71 f"
+Does it work on years it never saw?,main,0.60,derived,0.6027," with no development row score 0.51 (0.41 to 0.60), against 0.71 for the r"
+Does it work on years it never saw?,main,0.71,derived,0.713,"pment row score 0.51 (0.41 to 0.60), against 0.71 for the rest. The interv"
+Does it work on years it never saw?,main,0.676,found in a file,test/by_year_rehearsal.csv," evaluated with it, the same fit **reports** 0.676 on its own test rows and"
+Does it work on years it never saw?,main,0.651,found in a file,test/results.csv, 0.676 on its own test rows and **delivers** 0.651 on the rows a lender sco
+Does it work on years it never saw?,main,0.025,derived,0.02538,ender scores. The cost of the naive clock is 0.025 (0.002 to 0.052): the na
+Does it work on years it never saw?,main,0.002,found in a file,test/calibration_rehearsal.csv,cores. The cost of the naive clock is 0.025 (0.002 to 0.052): the naive eva
+Does it work on years it never saw?,main,0.052,found in a file,test/results.csv,e cost of the naive clock is 0.025 (0.002 to 0.052): the naive evaluation f
+Does it work on years it never saw?,main,−0.004,found in a file,test/results.csv,ther (Table 5). The naive fit minus mine is −0.004 (−0.011 to 0.004): the t
+Does it work on years it never saw?,main,−0.011,found in a file,model/transforms.csv,ble 5). The naive fit minus mine is −0.004 (−0.011 to 0.004): the test cann
+Does it work on years it never saw?,main,0.004,found in a file,ratios/deciles.csv,ther (Table 5). The naive fit minus mine is −0.004 (−0.011 to 0.004): the t
+Does it work on years it never saw?,main,1.14,derived,219 / 192.7,"**, observed over predicted flagged rows, is 1.14 (Table 6). I fixed the r"
+Does it work on years it never saw?,main,0.5,a setting,listed in SETTINGS,"d rows, is 1.14 (Table 6). I fixed the range 0.5 to 1.5 knowing the test "
+Does it work on years it never saw?,main,1.5,a setting,listed in SETTINGS, is 1.14 (Table 6). I fixed the range 0.5 to 1.5 knowing the test years h
+Does it work on years it never saw?,main,219,found in a file,post/extra_numbers.csv,range 0.5 to 1.5 knowing the test years held 219 flagged rows. The level 
+Does it work on years it never saw?,main,0.793,found in a file,test/open_run.txt," logit of the flags on the model's score, is 0.793 (0.047), below 0.8 by 0."
+Does it work on years it never saw?,main,0.047,found in a file,test/open_run.txt,"of the flags on the model's score, is 0.793 (0.047), below 0.8 by 0.007. Th"
+Does it work on years it never saw?,main,0.8,a setting,listed in SETTINGS,"n the model's score, is 0.793 (0.047), below 0.8 by 0.007. The slope is f"
+Does it work on years it never saw?,main,0.007,derived,0.8 - 0.793,"odel's score, is 0.793 (0.047), below 0.8 by 0.007. The slope is far from 1"
+Does it work on years it never saw?,main,1,"small whole number, not audited",,"), below 0.8 by 0.007. The slope is far from 1, so the repair is to re-"
+Does it work on years it never saw?,main,1,"small whole number, not audited",,"), below 0.8 by 0.007. The slope is far from 1, so the repair is to re-"
+Does it work on years it never saw?,main,8,"small whole number, not audited",,"the model's score, is 0.793 (0.047), below 0.8 by 0.007. The slope is f"
+Does it work on years it never saw?,main,62,found in a file,post/extra_numbers.csv,the opening I noticed that bands 1 to 8 hold 62 flagged rows against 39.
+Does it work on years it never saw?,main,39.6,found in a file,post/extra_numbers.csv,"at bands 1 to 8 hold 62 flagged rows against 39.6 predicted, and bands 9 a"
+Does it work on years it never saw?,main,9,"small whole number, not audited",,"git of the flags on the model's score, is 0.793 (0.047), below 0.8 by 0"
+Does it work on years it never saw?,main,10,"small whole number, not audited",,"rows against 39.6 predicted, and bands 9 and 10 hold 157 against 153.1 ("
+Does it work on years it never saw?,main,157,derived,219 - 62,"inst 39.6 predicted, and bands 9 and 10 hold 157 against 153.1 (Table 8):"
+Does it work on years it never saw?,main,153.1,found in a file,post/extra_numbers.csv,"edicted, and bands 9 and 10 hold 157 against 153.1 (Table 8): the excess be"
+Does it work on years it never saw?,main,5,"small whole number, not audited",,"wide, so I read no trend into them (2021 has 5 flagged rows, and its in"
+Does it work on years it never saw?,main,0.760,found in a file,ratios/deciles.csv,"2021 has 5 flagged rows, and its interval is 0.760 to 0.953; Table 7)."
+Does it work on years it never saw?,main,0.953,found in a file,test/by_year.csv,"5 flagged rows, and its interval is 0.760 to 0.953; Table 7)."
+Does it work on years it never saw?,table,"23,027",found in a file,post/extra_numbers.csv,"| All test rows (headline) | 23,027 | 219 | 0.654 | 0.606 to"
+Does it work on years it never saw?,table,219,found in a file,post/extra_numbers.csv,"| All test rows (headline) | 23,027 | 219 | 0.654 | 0.606 to 0.701"
+Does it work on years it never saw?,table,0.654,found in a file,test/results.csv,"| All test rows (headline) | 23,027 | 219 | 0.654 | 0.606 to 0.701 |"
+Does it work on years it never saw?,table,0.606,found in a file,test/results_rehearsal.csv,"est rows (headline) | 23,027 | 219 | 0.654 | 0.606 to 0.701 |"
+Does it work on years it never saw?,table,0.701,found in a file,test/results.csv,"(headline) | 23,027 | 219 | 0.654 | 0.606 to 0.701 |"
+Does it work on years it never saw?,table,"16,382",found in a file,test/results.csv,"| Registrants with a development row | 16,382 | 133 | 0.713 | 0.657 to"
+Does it work on years it never saw?,table,133,derived,219 - 86,"egistrants with a development row | 16,382 | 133 | 0.713 | 0.657 to 0.765"
+Does it work on years it never saw?,table,0.713,found in a file,test/results.csv,"ants with a development row | 16,382 | 133 | 0.713 | 0.657 to 0.765 |"
+Does it work on years it never saw?,table,0.657,found in a file,test/results.csv,"h a development row | 16,382 | 133 | 0.713 | 0.657 to 0.765 |"
+Does it work on years it never saw?,table,0.765,found in a file,test/by_year_rehearsal.csv,"opment row | 16,382 | 133 | 0.713 | 0.657 to 0.765 |"
+Does it work on years it never saw?,table,"6,645",found in a file,post/extra_numbers.csv,"| Registrants with no development row | 6,645 | 86 | 0.512 | 0.409 to "
+Does it work on years it never saw?,table,86,found in a file,panel/data/panel_summary.json,"egistrants with no development row | 6,645 | 86 | 0.512 | 0.409 to 0.603"
+Does it work on years it never saw?,table,0.512,found in a file,test/results.csv,"rants with no development row | 6,645 | 86 | 0.512 | 0.409 to 0.603 |"
+Does it work on years it never saw?,table,0.409,found in a file,test/results.csv,"th no development row | 6,645 | 86 | 0.512 | 0.409 to 0.603 |"
+Does it work on years it never saw?,table,0.603,found in a file,test/results.csv,"elopment row | 6,645 | 86 | 0.512 | 0.409 to 0.603 |"
+Does it work on years it never saw?,caption,"2,000",a setting,listed in SETTINGS,"*Note. Percentile intervals from 2,000 resamples of registrants"
+Does it work on years it never saw?,caption,"21,098",found in a file,test/results.csv,"ants, which hold the six years fixed. On the 21,098 rows with a Z″, the mode"
+Does it work on years it never saw?,caption,147,derived,0.717 * 205," with a Z″, the model's riskiest fifth holds 147 of the 205 flagged rows "
+Does it work on years it never saw?,caption,205,found in a file,ratios/leases.csv," the model's riskiest fifth holds 147 of the 205 flagged rows (71.7%), a "
+Does it work on years it never saw?,caption,71.7,derived,147 / 205 * 100,"est fifth holds 147 of the 205 flagged rows (71.7%), a description with no"
+Does it work on years it never saw?,table,2.498,derived,z(1 - 0.05 / (2 * 4)),"ndard error | 95% interval | Four together, ±2.498 standard errors |"
+Does it work on years it never saw?,table,0.09652,found in a file,test/results.csv,| Model minus Z″ | 0.09652 | 0.02957 | 0.037 to 0.1
+Does it work on years it never saw?,table,0.02957,found in a file,test/results.csv,| Model minus Z″ | 0.09652 | 0.02957 | 0.037 to 0.153 | 0.023
+Does it work on years it never saw?,table,0.037,found in a file,ratios/leases.csv,| Model minus Z″ | 0.09652 | 0.02957 | 0.037 to 0.153 | 0.023 to 0.17
+Does it work on years it never saw?,table,0.153,found in a file,test/results.csv,odel minus Z″ | 0.09652 | 0.02957 | 0.037 to 0.153 | 0.023 to 0.170 |
+Does it work on years it never saw?,table,0.023,derived,0.09652 - 2.498 * 0.02957,us Z″ | 0.09652 | 0.02957 | 0.037 to 0.153 | 0.023 to 0.170 |
+Does it work on years it never saw?,table,0.170,derived,0.09652 + 2.498 * 0.02957,.09652 | 0.02957 | 0.037 to 0.153 | 0.023 to 0.170 |
+Does it work on years it never saw?,table,0.02538,found in a file,test/results.csv,| Reported minus delivered | 0.02538 | 0.01263 | 0.002 to 0.0
+Does it work on years it never saw?,table,0.01263,found in a file,test/results.csv,| Reported minus delivered | 0.02538 | 0.01263 | 0.002 to 0.052 | −0.00
+Does it work on years it never saw?,table,0.002,found in a file,test/calibration_rehearsal.csv,ported minus delivered | 0.02538 | 0.01263 | 0.002 to 0.052 | −0.006 to 0.0
+Does it work on years it never saw?,table,0.052,found in a file,test/results.csv,nus delivered | 0.02538 | 0.01263 | 0.002 to 0.052 | −0.006 to 0.057 |
+Does it work on years it never saw?,table,−0.006,derived,0.02538 - 2.498 * 0.01263,ered | 0.02538 | 0.01263 | 0.002 to 0.052 | −0.006 to 0.057 |
+Does it work on years it never saw?,table,0.057,derived,0.02538 + 2.498 * 0.01263,02538 | 0.01263 | 0.002 to 0.052 | −0.006 to 0.057 |
+Does it work on years it never saw?,table,−0.00371,found in a file,test/results.csv,| Naive fit minus as-of fit | −0.00371 | 0.00385 | −0.011 to 0.
+Does it work on years it never saw?,table,0.00385,found in a file,test/results.csv,| Naive fit minus as-of fit | −0.00371 | 0.00385 | −0.011 to 0.004 | −0.0
+Does it work on years it never saw?,table,−0.011,found in a file,model/transforms.csv, fit minus as-of fit | −0.00371 | 0.00385 | −0.011 to 0.004 | −0.013 to 0.0
+Does it work on years it never saw?,table,0.004,found in a file,ratios/deciles.csv,s as-of fit | −0.00371 | 0.00385 | −0.011 to 0.004 | −0.013 to 0.006 |
+Does it work on years it never saw?,table,−0.013,derived,-0.00371 - 2.498 * 0.00385,it | −0.00371 | 0.00385 | −0.011 to 0.004 | −0.013 to 0.006 |
+Does it work on years it never saw?,table,0.006,derived,-0.00371 + 2.498 * 0.00385,0371 | 0.00385 | −0.011 to 0.004 | −0.013 to 0.006 |
+Does it work on years it never saw?,table,−0.00331,found in a file,test/results.csv,| Lease step: with minus without | −0.00331 | 0.00517 | −0.015 to 0.
+Does it work on years it never saw?,table,0.00517,found in a file,test/results.csv, Lease step: with minus without | −0.00331 | 0.00517 | −0.015 to 0.005 | −0.0
+Does it work on years it never saw?,table,−0.015,found in a file,test/results.csv,: with minus without | −0.00331 | 0.00517 | −0.015 to 0.005 | −0.016 to 0.0
+Does it work on years it never saw?,table,0.005,found in a file,ratios/leases.csv, Lease step: with minus without | −0.00331 | 0.00517 | −0.015 to 0.005 | −0
+Does it work on years it never saw?,table,−0.016,derived,-0.00331 - 2.498 * 0.00517,ut | −0.00331 | 0.00517 | −0.015 to 0.005 | −0.016 to 0.010 |
+Does it work on years it never saw?,table,0.010,derived,-0.00331 + 2.498 * 0.00517,0331 | 0.00517 | −0.015 to 0.005 | −0.016 to 0.010 |
+Does it work on years it never saw?,caption,2.498,derived,z(1 - 0.05 / (2 * 4)),he last column is the estimate plus or minus 2.498 standard errors. Reporte
+Does it work on years it never saw?,caption,2.01,derived,0.02538 / 0.01263,standard errors. Reported minus delivered is 2.01 standard errors from zer
+Does it work on years it never saw?,caption,2.638,derived,z(1 - 0.05 / (2 * 6))," one or two. At the reach for six verdicts, ±2.638, it runs from −0.008 to "
+Does it work on years it never saw?,caption,−0.008,derived,0.02538 - 2.638 * 0.01263,"each for six verdicts, ±2.638, it runs from −0.008 to 0.059. The naive fit "
+Does it work on years it never saw?,caption,0.059,derived,0.02538 + 2.638 * 0.01263,"six verdicts, ±2.638, it runs from −0.008 to 0.059. The naive fit dropped t"
+Does it work on years it never saw?,caption,6.56,a setting,listed in SETTINGS,"ame input as mine, under the same rule. Z″ = 6.56 X1 + 3.26 X2 + 6.72 X3 +"
+Does it work on years it never saw?,caption,3.26,a setting,listed in SETTINGS,"as mine, under the same rule. Z″ = 6.56 X1 + 3.26 X2 + 6.72 X3 + 1.05 X4, "
+Does it work on years it never saw?,caption,6.72,a setting,listed in SETTINGS,"nder the same rule. Z″ = 6.56 X1 + 3.26 X2 + 6.72 X3 + 1.05 X4, with X1 = "
+Does it work on years it never saw?,caption,1.05,a setting,listed in SETTINGS,"ame rule. Z″ = 6.56 X1 + 3.26 X2 + 6.72 X3 + 1.05 X4, with X1 = (current a"
+Does it work on years it never saw?,table,219,found in a file,post/extra_numbers.csv,"| Flagged rows, observed and predicted | 219 and 192.7 | | |"
+Does it work on years it never saw?,table,192.7,derived,39.6 + 153.1,"agged rows, observed and predicted | 219 and 192.7 | | |"
+Does it work on years it never saw?,table,9.5,derived,219 / 23027 * 1000,"ged rows per 1,000, observed and predicted | 9.5 and 8.4 | | |"
+Does it work on years it never saw?,table,8.4,derived,1000 * 192.7 / 23027," per 1,000, observed and predicted | 9.5 and 8.4 | | |"
+Does it work on years it never saw?,table,1.14,derived,219 / 192.7,| Level (from unrounded counts) | 1.14 | 0.5 to 1.5 | Holds |
+Does it work on years it never saw?,table,0.5,a setting,listed in SETTINGS,| Level (from unrounded counts) | 1.14 | 0.5 to 1.5 | Holds |
+Does it work on years it never saw?,table,1.5,a setting,listed in SETTINGS,evel (from unrounded counts) | 1.14 | 0.5 to 1.5 | Holds |
+Does it work on years it never saw?,table,0.793,found in a file,test/open_run.txt,| Calibration slope (standard error) | 0.793 (0.047) | 0.8 to 1.25 | 
+Does it work on years it never saw?,table,0.047,found in a file,test/open_run.txt, Calibration slope (standard error) | 0.793 (0.047) | 0.8 to 1.25 | Below 0
+Does it work on years it never saw?,table,0.8,a setting,listed in SETTINGS,ion slope (standard error) | 0.793 (0.047) | 0.8 to 1.25 | Below 0.8: re-
+Does it work on years it never saw?,table,1.25,a setting,listed in SETTINGS,pe (standard error) | 0.793 (0.047) | 0.8 to 1.25 | Below 0.8: re-estimate
+Does it work on years it never saw?,table,0.8,a setting,listed in SETTINGS,ion slope (standard error) | 0.793 (0.047) | 0.8 to 1.25 | Below 0.8: re-
+Does it work on years it never saw?,caption,0.8,a setting,listed in SETTINGS,"he printed rates. The level also lies inside 0.8 to 1.2, the narrower ran"
+Does it work on years it never saw?,caption,1.2,a setting,listed in SETTINGS,"ted rates. The level also lies inside 0.8 to 1.2, the narrower range the "
+Does it work on years it never saw?,table,"3,646",found in a file,sample/rate_by_year.csv,"| 2020 | 3,646 | 45 | 12.3 | 0.580 | 0."
+Does it work on years it never saw?,table,45,found in a file,panel/data/panel_summary.json,"| 2020 | 3,646 | 45 | 12.3 | 0.580 | 0.456 t"
+Does it work on years it never saw?,table,12.3,found in a file,sample/rate_by_year.csv,"| 2020 | 3,646 | 45 | 12.3 | 0.580 | 0.456 to 0.693"
+Does it work on years it never saw?,table,0.580,found in a file,model/transforms.csv,"| 2020 | 3,646 | 45 | 12.3 | 0.580 | 0.456 to 0.693 | 2,000"
+Does it work on years it never saw?,table,0.456,found in a file,test/by_year.csv,"| 2020 | 3,646 | 45 | 12.3 | 0.580 | 0.456 to 0.693 | 2,000 |"
+Does it work on years it never saw?,table,0.693,found in a file,test/by_year.csv," 2020 | 3,646 | 45 | 12.3 | 0.580 | 0.456 to 0.693 | 2,000 |"
+Does it work on years it never saw?,table,"2,000",a setting,listed in SETTINGS,"3,646 | 45 | 12.3 | 0.580 | 0.456 to 0.693 | 2,000 |"
+Does it work on years it never saw?,table,"3,717",found in a file,sample/rate_by_year.csv,"| 2021 | 3,717 | 5 | 1.3 | 0.865 | 0.76"
+Does it work on years it never saw?,table,5,"small whole number, not audited",,"| 2021 | 3,717 | 5 | 1.3 | 0.865 | 0.760 to"
+Does it work on years it never saw?,table,1.3,found in a file,sample/rate_by_year.csv,"| 2021 | 3,717 | 5 | 1.3 | 0.865 | 0.760 to 0.953"
+Does it work on years it never saw?,table,0.865,found in a file,test/by_year.csv,"| 2021 | 3,717 | 5 | 1.3 | 0.865 | 0.760 to 0.953 | 1,982"
+Does it work on years it never saw?,table,0.760,found in a file,ratios/deciles.csv,"| 2021 | 3,717 | 5 | 1.3 | 0.865 | 0.760 to 0.953 | 1,982 |"
+Does it work on years it never saw?,table,0.953,found in a file,test/by_year.csv,"| 2021 | 3,717 | 5 | 1.3 | 0.865 | 0.760 to 0.953 | 1,982 |"
+Does it work on years it never saw?,table,"1,982",found in a file,test/by_year.csv,"| 3,717 | 5 | 1.3 | 0.865 | 0.760 to 0.953 | 1,982 |"
+Does it work on years it never saw?,table,"4,171",found in a file,sample/rate_by_year.csv,"| 2022 | 4,171 | 30 | 7.2 | 0.663 | 0.5"
+Does it work on years it never saw?,table,30,found in a file,feasibility/count_result.json,"| 2022 | 4,171 | 30 | 7.2 | 0.663 | 0.522 to"
+Does it work on years it never saw?,table,7.2,found in a file,sample/rate_by_year.csv,"| 2022 | 4,171 | 30 | 7.2 | 0.663 | 0.522 to 0.785"
+Does it work on years it never saw?,table,0.663,found in a file,test/by_year.csv,"| 2022 | 4,171 | 30 | 7.2 | 0.663 | 0.522 to 0.785 | 2,000"
+Does it work on years it never saw?,table,0.522,found in a file,model/transforms.csv,"| 2022 | 4,171 | 30 | 7.2 | 0.663 | 0.522 to 0.785 | 2,000 |"
+Does it work on years it never saw?,table,0.785,found in a file,test/by_year.csv,"| 2022 | 4,171 | 30 | 7.2 | 0.663 | 0.522 to 0.785 | 2,000 |"
+Does it work on years it never saw?,table,"2,000",a setting,listed in SETTINGS," 4,171 | 30 | 7.2 | 0.663 | 0.522 to 0.785 | 2,000 |"
+Does it work on years it never saw?,table,"4,114",found in a file,sample/rate_by_year.csv,"| 2023 | 4,114 | 66 | 16.0 | 0.634 | 0."
+Does it work on years it never saw?,table,66,found in a file,sample/rate_by_year.csv,"| 2023 | 4,114 | 66 | 16.0 | 0.634 | 0.533 t"
+Does it work on years it never saw?,table,16.0,found in a file,feasibility/count_clean.json,"| 2023 | 4,114 | 66 | 16.0 | 0.634 | 0.533 to 0.728"
+Does it work on years it never saw?,table,0.634,found in a file,ratios/deciles.csv,"| 2023 | 4,114 | 66 | 16.0 | 0.634 | 0.533 to 0.728 | 2,000"
+Does it work on years it never saw?,table,0.533,found in a file,test/by_year.csv,"| 2023 | 4,114 | 66 | 16.0 | 0.634 | 0.533 to 0.728 | 2,000 |"
+Does it work on years it never saw?,table,0.728,found in a file,test/by_year.csv," 2023 | 4,114 | 66 | 16.0 | 0.634 | 0.533 to 0.728 | 2,000 |"
+Does it work on years it never saw?,table,"2,000",a setting,listed in SETTINGS,"4,114 | 66 | 16.0 | 0.634 | 0.533 to 0.728 | 2,000 |"
+Does it work on years it never saw?,table,"3,857",found in a file,sample/rate_by_year.csv,"| 2024 | 3,857 | 52 | 13.5 | 0.693 | 0."
+Does it work on years it never saw?,table,52,found in a file,feasibility/count_clean.json,"| 2024 | 3,857 | 52 | 13.5 | 0.693 | 0.616 t"
+Does it work on years it never saw?,table,13.5,found in a file,sample/rate_by_year.csv,"| 2024 | 3,857 | 52 | 13.5 | 0.693 | 0.616 to 0.763"
+Does it work on years it never saw?,table,0.693,found in a file,test/by_year.csv,"| 2024 | 3,857 | 52 | 13.5 | 0.693 | 0.616 to 0.763 | 2,000"
+Does it work on years it never saw?,table,0.616,found in a file,test/by_year.csv,"| 2024 | 3,857 | 52 | 13.5 | 0.693 | 0.616 to 0.763 | 2,000 |"
+Does it work on years it never saw?,table,0.763,found in a file,ratios/deciles.csv," 2024 | 3,857 | 52 | 13.5 | 0.693 | 0.616 to 0.763 | 2,000 |"
+Does it work on years it never saw?,table,"2,000",a setting,listed in SETTINGS,"3,857 | 52 | 13.5 | 0.693 | 0.616 to 0.763 | 2,000 |"
+Does it work on years it never saw?,table,"3,522",found in a file,post/extra_numbers.csv,"| 2025 (to 19 November) | 3,522 | 21 | 6.0 | 0.730 | 0.6"
+Does it work on years it never saw?,table,21,found in a file,feasibility/count_clean.json,"| 2025 (to 19 November) | 3,522 | 21 | 6.0 | 0.730 | 0.620 to"
+Does it work on years it never saw?,table,6.0,found in a file,feasibility/count_clean_as_read.json,"| 2025 (to 19 November) | 3,522 | 21 | 6.0 | 0.730 | 0.620 to 0.828"
+Does it work on years it never saw?,table,0.730,found in a file,test/by_year.csv,"| 2025 (to 19 November) | 3,522 | 21 | 6.0 | 0.730 | 0.620 to 0.828 | 2,000"
+Does it work on years it never saw?,table,0.620,found in a file,test/by_year.csv,"to 19 November) | 3,522 | 21 | 6.0 | 0.730 | 0.620 to 0.828 | 2,000 |"
+Does it work on years it never saw?,table,0.828,found in a file,test/by_year.csv,"ember) | 3,522 | 21 | 6.0 | 0.730 | 0.620 to 0.828 | 2,000 |"
+Does it work on years it never saw?,table,"2,000",a setting,listed in SETTINGS," 3,522 | 21 | 6.0 | 0.730 | 0.620 to 0.828 | 2,000 |"
+Does it work on years it never saw?,table,"23,027",found in a file,post/extra_numbers.csv,"| All six test years | 23,027 | 219 | 9.5 | 0.654 | 0."
+Does it work on years it never saw?,table,219,found in a file,post/extra_numbers.csv,"| All six test years | 23,027 | 219 | 9.5 | 0.654 | 0.606 to"
+Does it work on years it never saw?,table,9.5,derived,219 / 23027 * 1000,"| All six test years | 23,027 | 219 | 9.5 | 0.654 | 0.606 to 0.701"
+Does it work on years it never saw?,table,0.654,found in a file,test/results.csv,"| All six test years | 23,027 | 219 | 9.5 | 0.654 | 0.606 to 0.701 | 2,000"
+Does it work on years it never saw?,table,0.606,found in a file,test/results_rehearsal.csv,"ix test years | 23,027 | 219 | 9.5 | 0.654 | 0.606 to 0.701 | 2,000 |"
+Does it work on years it never saw?,table,0.701,found in a file,test/results.csv,"ears | 23,027 | 219 | 9.5 | 0.654 | 0.606 to 0.701 | 2,000 |"
+Does it work on years it never saw?,table,"2,000",a setting,listed in SETTINGS,"3,027 | 219 | 9.5 | 0.654 | 0.606 to 0.701 | 2,000 |"
+Does it work on years it never saw?,caption,5,"small whole number, not audited",,*Note. In 2021 the interval rests on 5 flagged rows. Five rows 
+Does it work on years it never saw?,caption,"1,982",found in a file,test/by_year.csv," narrow interval there is not to be trusted. 1,982 of 2,000 resamples were "
+Does it work on years it never saw?,caption,"2,000",a setting,listed in SETTINGS,"nterval there is not to be trusted. 1,982 of 2,000 resamples were used in 2"
+Does it work on years it never saw?,caption,18,"small whole number, not audited",," 1,982 of 2,000 resamples were used in 2021; 18 held no flagged row and "
+Does it work on years it never saw?,table,1,"small whole number, not audited",,"| 1 to 4 | up to 0.87 | 7,76"
+Does it work on years it never saw?,table,4,"small whole number, not audited",,"| 1 to 4 | up to 0.87 | 7,760 | 7"
+Does it work on years it never saw?,table,0.87,found in a file,model/sorting.csv,"| 1 to 4 | up to 0.87 | 7,760 | 7 | 3.1 | 0.9 "
+Does it work on years it never saw?,table,"7,760",found in a file,model/fit_model_run.txt (times 1000),"| 1 to 4 | up to 0.87 | 7,760 | 7 | 3.1 | 0.9 | 0.4 |"
+Does it work on years it never saw?,table,7,"small whole number, not audited",,"| 1 to 4 | up to 0.87 | 7,760 | 7 | 3.1 | 0.9 "
+Does it work on years it never saw?,table,3.1,found in a file,test/calibration.csv,"| 1 to 4 | up to 0.87 | 7,760 | 7 | 3.1 | 0.9 | 0.4 |"
+Does it work on years it never saw?,table,0.9,found in a file,ratios/cut_offs.csv,"| 1 to 4 | up to 0.87 | 7,760 | 7 | 3.1 | 0.9 | 0.4 |"
+Does it work on years it never saw?,table,0.4,found in a file,ratios/cut_offs.csv," to 4 | up to 0.87 | 7,760 | 7 | 3.1 | 0.9 | 0.4 |"
+Does it work on years it never saw?,table,5,"small whole number, not audited",,"| 5 | 0.87 to 1.71 | 2,026 |"
+Does it work on years it never saw?,table,0.87,found in a file,model/sorting.csv,"| 5 | 0.87 to 1.71 | 2,026 | 3 | 2."
+Does it work on years it never saw?,table,1.71,found in a file,test/calibration_rehearsal.csv (times 1000),"| 5 | 0.87 to 1.71 | 2,026 | 3 | 2.5 | 1.5 "
+Does it work on years it never saw?,table,"2,026",found in a file,panel/data/check_summary.json,"| 5 | 0.87 to 1.71 | 2,026 | 3 | 2.5 | 1.5 | 1.2 |"
+Does it work on years it never saw?,table,3,"small whole number, not audited",,"| 5 | 0.87 to 1.71 | 2,026 | 3 | 2.5 | 1.5 | 1.2 |"
+Does it work on years it never saw?,table,2.5,found in a file,ratios/deciles.csv,"| 5 | 0.87 to 1.71 | 2,026 | 3 | 2.5 | 1.5 | 1.2 |"
+Does it work on years it never saw?,table,1.5,a setting,listed in SETTINGS,"| 5 | 0.87 to 1.71 | 2,026 | 3 | 2.5 | 1.5 | 1.2 |"
+Does it work on years it never saw?,table,1.2,a setting,listed in SETTINGS,"| 5 | 0.87 to 1.71 | 2,026 | 3 | 2.5 | 1.5 | 1.2 |"
+Does it work on years it never saw?,table,6,"small whole number, not audited",,"| 6 | 1.71 to 2.84 | 3,205 |"
+Does it work on years it never saw?,table,1.71,found in a file,test/calibration_rehearsal.csv (times 1000),"| 6 | 1.71 to 2.84 | 3,205 | 10 | 7"
+Does it work on years it never saw?,table,2.84,found in a file,test/calibration_rehearsal.csv (times 1000),"| 6 | 1.71 to 2.84 | 3,205 | 10 | 7.2 | 3.1"
+Does it work on years it never saw?,table,"3,205",found in a file,test/calibration.csv,"| 6 | 1.71 to 2.84 | 3,205 | 10 | 7.2 | 3.1 | 2.2 |"
+Does it work on years it never saw?,table,10,"small whole number, not audited",,"| 6 | 1.71 to 2.84 | 3,205 | 10 | 7.2 | 3.1 | 2.2 |"
+Does it work on years it never saw?,table,7.2,found in a file,sample/rate_by_year.csv,"| 6 | 1.71 to 2.84 | 3,205 | 10 | 7.2 | 3.1 | 2.2 |"
+Does it work on years it never saw?,table,3.1,found in a file,test/calibration.csv,"| 6 | 1.71 to 2.84 | 3,205 | 10 | 7.2 | 3.1 | 2.2 |"
+Does it work on years it never saw?,table,2.2,found in a file,post/extra_numbers.csv," 6 | 1.71 to 2.84 | 3,205 | 10 | 7.2 | 3.1 | 2.2 |"
+Does it work on years it never saw?,table,7,"small whole number, not audited",,"| 7 | 2.84 to 4.78 | 2,549 |"
+Does it work on years it never saw?,table,2.84,found in a file,test/calibration_rehearsal.csv (times 1000),"| 7 | 2.84 to 4.78 | 2,549 | 20 | 9"
+Does it work on years it never saw?,table,4.78,found in a file,test/calibration_rehearsal.csv (times 1000),"| 7 | 2.84 to 4.78 | 2,549 | 20 | 9.6 | 7.8"
+Does it work on years it never saw?,table,"2,549",found in a file,test/calibration.csv,"| 7 | 2.84 to 4.78 | 2,549 | 20 | 9.6 | 7.8 | 3.8 |"
+Does it work on years it never saw?,table,20,found in a file,ratios/deciles.csv,"| 7 | 2.84 to 4.78 | 2,549 | 20 | 9.6 | 7.8 | 3.8 |"
+Does it work on years it never saw?,table,9.6,found in a file,ratios/deciles.csv,"| 7 | 2.84 to 4.78 | 2,549 | 20 | 9.6 | 7.8 | 3.8 |"
+Does it work on years it never saw?,table,7.8,found in a file,panel/data/check_summary.json,"| 7 | 2.84 to 4.78 | 2,549 | 20 | 9.6 | 7.8 | 3.8 |"
+Does it work on years it never saw?,table,3.8,found in a file,test/calibration.csv," 7 | 2.84 to 4.78 | 2,549 | 20 | 9.6 | 7.8 | 3.8 |"
+Does it work on years it never saw?,table,8,"small whole number, not audited",,"| 8 | 4.78 to 9.46 | 2,532 |"
+Does it work on years it never saw?,table,4.78,found in a file,test/calibration_rehearsal.csv (times 1000),"| 8 | 4.78 to 9.46 | 2,532 | 22 | 1"
+Does it work on years it never saw?,table,9.46,found in a file,test/calibration_rehearsal.csv (times 1000),"| 8 | 4.78 to 9.46 | 2,532 | 22 | 17.2 | 8."
+Does it work on years it never saw?,table,"2,532",found in a file,test/calibration.csv,"| 8 | 4.78 to 9.46 | 2,532 | 22 | 17.2 | 8.7 | 6.8 "
+Does it work on years it never saw?,table,22,found in a file,feasibility/count_clean_as_read.json,"| 8 | 4.78 to 9.46 | 2,532 | 22 | 17.2 | 8.7 | 6.8 |"
+Does it work on years it never saw?,table,17.2,found in a file,test/calibration.csv,"| 8 | 4.78 to 9.46 | 2,532 | 22 | 17.2 | 8.7 | 6.8 |"
+Does it work on years it never saw?,table,8.7,found in a file,test/calibration.csv,"| 8 | 4.78 to 9.46 | 2,532 | 22 | 17.2 | 8.7 | 6.8 |"
+Does it work on years it never saw?,table,6.8,found in a file,ratios/deciles.csv,"8 | 4.78 to 9.46 | 2,532 | 22 | 17.2 | 8.7 | 6.8 |"
+Does it work on years it never saw?,table,9,"small whole number, not audited",,"| 9 | 9.46 to 23.51 | 2,497 "
+Does it work on years it never saw?,table,9.46,found in a file,test/calibration_rehearsal.csv (times 1000),"| 9 | 9.46 to 23.51 | 2,497 | 54 | "
+Does it work on years it never saw?,table,23.51,found in a file,test/calibration_rehearsal.csv (times 1000),"| 9 | 9.46 to 23.51 | 2,497 | 54 | 38.9 | 21"
+Does it work on years it never saw?,table,"2,497",found in a file,test/calibration.csv,"| 9 | 9.46 to 23.51 | 2,497 | 54 | 38.9 | 21.6 | 15."
+Does it work on years it never saw?,table,54,found in a file,model/sorting.csv,"| 9 | 9.46 to 23.51 | 2,497 | 54 | 38.9 | 21.6 | 15.6 |"
+Does it work on years it never saw?,table,38.9,found in a file,test/calibration.csv,"| 9 | 9.46 to 23.51 | 2,497 | 54 | 38.9 | 21.6 | 15.6 |"
+Does it work on years it never saw?,table,21.6,found in a file,ratios/deciles.csv,"| 9 | 9.46 to 23.51 | 2,497 | 54 | 38.9 | 21.6 | 15.6 |"
+Does it work on years it never saw?,table,15.6,found in a file,test/calibration.csv,"| 9.46 to 23.51 | 2,497 | 54 | 38.9 | 21.6 | 15.6 |"
+Does it work on years it never saw?,table,10,"small whole number, not audited",,"| 10 | above 23.51 | 2,458 | "
+Does it work on years it never saw?,table,23.51,found in a file,test/calibration_rehearsal.csv (times 1000),"| 10 | above 23.51 | 2,458 | 103 | 114.2 | "
+Does it work on years it never saw?,table,"2,458",found in a file,test/calibration.csv,"| 10 | above 23.51 | 2,458 | 103 | 114.2 | 41.9 | 4"
+Does it work on years it never saw?,table,103,found in a file,model/coefficients.csv (times 1000),"| 10 | above 23.51 | 2,458 | 103 | 114.2 | 41.9 | 46.5 |"
+Does it work on years it never saw?,table,114.2,found in a file,test/calibration.csv,"| 10 | above 23.51 | 2,458 | 103 | 114.2 | 41.9 | 46.5 |"
+Does it work on years it never saw?,table,41.9,found in a file,test/calibration.csv,"| 10 | above 23.51 | 2,458 | 103 | 114.2 | 41.9 | 46.5 |"
+Does it work on years it never saw?,table,46.5,found in a file,test/calibration.csv,"| above 23.51 | 2,458 | 103 | 114.2 | 41.9 | 46.5 |"
+Does it work on years it never saw?,table,"23,027",found in a file,post/extra_numbers.csv,"| All test rows | | 23,027 | 219 | 192.7 | 9.5 | 8."
+Does it work on years it never saw?,table,219,found in a file,post/extra_numbers.csv,"| All test rows | | 23,027 | 219 | 192.7 | 9.5 | 8.4 |"
+Does it work on years it never saw?,table,192.7,derived,39.6 + 153.1,"| All test rows | | 23,027 | 219 | 192.7 | 9.5 | 8.4 |"
+Does it work on years it never saw?,table,9.5,derived,219 / 23027 * 1000,"| All test rows | | 23,027 | 219 | 192.7 | 9.5 | 8.4 |"
+Does it work on years it never saw?,table,8.4,derived,1000 * 192.7 / 23027,"l test rows | | 23,027 | 219 | 192.7 | 9.5 | 8.4 |"
+Does it work on years it never saw?,caption,1,"small whole number, not audited",,"y, applied unchanged to the test rows; bands 1 to 4 are pooled, as the "
+Does it work on years it never saw?,caption,4,"small whole number, not audited",,"plied unchanged to the test rows; bands 1 to 4 are pooled, as the plan "
+Does it work on years it never saw?,caption,1,"small whole number, not audited",,"y, applied unchanged to the test rows; bands 1 to 4 are pooled, as the "
+Does it work on years it never saw?,caption,8,"small whole number, not audited",,s a limit goes to the lower band. Bands 1 to 8 hold 62 flagged rows aga
+Does it work on years it never saw?,caption,62,found in a file,post/extra_numbers.csv,it goes to the lower band. Bands 1 to 8 hold 62 flagged rows against 39.
+Does it work on years it never saw?,caption,39.6,found in a file,post/extra_numbers.csv,d. Bands 1 to 8 hold 62 flagged rows against 39.6 predicted; bands 9 and 1
+Does it work on years it never saw?,caption,9,"small whole number, not audited",,. Bands 1 to 8 hold 62 flagged rows against 39.6 predicted; bands 9 and
+Does it work on years it never saw?,caption,10,"small whole number, not audited",,ged rows against 39.6 predicted; bands 9 and 10 hold 157 against 153.1.*
+Does it work on years it never saw?,caption,157,derived,219 - 62, against 39.6 predicted; bands 9 and 10 hold 157 against 153.1.*
+Does it work on years it never saw?,caption,153.1,found in a file,post/extra_numbers.csv,6 predicted; bands 9 and 10 hold 157 against 153.1.*
+What this does not show,main,0.745,found in a file,test/results_rehearsal.csv,ter the opening I noticed that the fall from 0.745 sits with registrants th
+What this does not show,main,"6,645",found in a file,post/extra_numbers.csv,"th registrants that have no development row: 6,645 of 23,027 test rows (29%"
+What this does not show,main,"23,027",found in a file,post/extra_numbers.csv,"rants that have no development row: 6,645 of 23,027 test rows (29%), scoring"
+What this does not show,main,29,derived,6645 / 23027 * 100," development row: 6,645 of 23,027 test rows (29%), scoring 0.51 against "
+What this does not show,main,0.51,derived,0.5119,"ow: 6,645 of 23,027 test rows (29%), scoring 0.51 against 0.71. The cut wa"
+What this does not show,main,0.71,derived,0.713,"23,027 test rows (29%), scoring 0.51 against 0.71. The cut was fixed in ad"
+What this does not show,main,13,"small whole number, not audited",,s. Their share of each year's rows rose from 13% in 2020 to 37% in 2025.
+What this does not show,main,37,found in a file,feasibility/count_clean_as_read.json,of each year's rows rose from 13% in 2020 to 37% in 2025. Treat the fall
+What this does not show,main,235,found in a file,post/extra_numbers.csv,**Defaults with no row.** 235 of 787 default events (3
+What this does not show,main,787,found in a file,feasibility/count_clean.json,**Defaults with no row.** 235 of 787 default events (30%) hav
+What this does not show,main,30,derived,235 / 787 * 100,ts with no row.** 235 of 787 default events (30%) have no annual report 
+What this does not show,main,365,a setting,listed in SETTINGS,"lt events (30%) have no annual report in the 365 days before, so have no "
+What this does not show,main,552,found in a file,feasibility/count_clean.json, on these annual reports can reach more than 552 of 787 (70.1%); their ef
+What this does not show,main,787,found in a file,feasibility/count_clean.json,**Defaults with no row.** 235 of 787 default events (30%) hav
+What this does not show,main,70.1,derived,552 / 787 * 100,nual reports can reach more than 552 of 787 (70.1%); their effect on the a
+What this does not show,main,2.9,derived,100 * (770 / 912 * 2 / 59 + 142 / 912 * 0 / 15),"finition.** A label is wrong in an estimated 2.9% of cases (bound 11.5%),"
+What this does not show,main,11.5,derived,"100 * (770 / 912 * U(2, 59) + 142 / 912 * U(0, 15))","s wrong in an estimated 2.9% of cases (bound 11.5%), and missed payments a"
+What this does not show,main,"1,200",found in a file,ratios/deciles.csv,"**Return on assets.** It is missing in 1,200 of 28,093 development ro"
+What this does not show,main,"28,093",found in a file,post/extra_numbers.csv,"eturn on assets.** It is missing in 1,200 of 28,093 development rows (4.3%),"
+What this does not show,main,4.3,derived,1200 / 28093 * 100,"missing in 1,200 of 28,093 development rows (4.3%), because the panel rea"
+What this does not show,main,13,"small whole number, not audited",," reads two net-income tags only. Those rows, 13 flagged, are scored thro"
+What this does not show,main,0.295,found in a file,model/transforms.csv,", are scored through a missing group (value +0.295) with a rate of 10.8 per"
+What this does not show,main,10.8,derived,13 / 1200 * 1000," missing group (value +0.295) with a rate of 10.8 per 1,000, against 7.8 o"
+What this does not show,main,7.8,found in a file,panel/data/check_summary.json,".295) with a rate of 10.8 per 1,000, against 7.8 overall. That rate refle"
+What this does not show,main,13.3,found in a file,post/extra_numbers.csv,und the model's predictions (a dispersion of 13.3) as around a flat rate (
+What this does not show,main,12.2,found in a file,post/extra_numbers.csv,a dispersion of 13.3) as around a flat rate (12.2). The level held in tota
+What this does not show,main,70.6,derived,2488 / 3522 * 100,"**Interest cover in 2025.** It is missing in 70.6% of the 3,522 rows of 20"
+What this does not show,main,"3,522",found in a file,post/extra_numbers.csv,"ver in 2025.** It is missing in 70.6% of the 3,522 rows of 2025, against 33"
+What this does not show,main,33,found in a file,feasibility/count_result.json," in 70.6% of the 3,522 rows of 2025, against 33% to 42% before, and thos"
+What this does not show,main,42,found in a file,feasibility/count_clean.json,"6% of the 3,522 rows of 2025, against 33% to 42% before, and those rows "
+Method and code,main,1,"small whole number, not audited",,"cking script traces every number in sections 1 to 8 to an output file, "
+Method and code,main,8,"small whole number, not audited",," script traces every number in sections 1 to 8 to an output file, a for"
+Method and code,main,5,"small whole number, not audited",,"s: ""The intervals by year are wide (2021 has 5 flagged rows, and its in"

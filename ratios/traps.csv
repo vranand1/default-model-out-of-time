@@ -1,0 +1,18 @@
+group,rows_whole_sample,pct_of_sample,development_rows,development_flagged_rows,per_1000
+"sign: equity > 0, net income > 0",24405,44.5,13330,8,0.6
+"sign: equity > 0, net income <= 0",20725,37.8,9316,101,10.8
+"sign: equity <= 0, net income > 0",1568,2.9,654,3,4.6
+"sign: equity <= 0, net income <= 0",5040,9.2,2503,89,35.6
+sign: equity or net income missing,3072,5.6,2290,17,7.4
+"debt/EBITDA: EBITDA <= 0, borrowings > 0",5985,10.9,2556,89,34.8
+debt/EBITDA: 0 to 4,12973,23.7,7043,6,0.9
+debt/EBITDA: over 4 to 6,2701,4.9,1381,4,2.9
+debt/EBITDA: over 6,2946,5.4,1545,28,18.1
+missing: no borrowings tag,23385,42.7,12132,65,5.4
+"missing: no borrowings tag, interest reported (4 tags)",13849,25.3,7043,51,7.2
+"missing: no borrowings tag, no interest tag",9536,17.4,5089,14,2.8
+missing: no interest expense tag (3 expense tags),19099,34.8,8190,41,5.0
+missing: EBITDA cannot be built,14529,26.5,7290,31,4.3
+total liabilities derived (no usable Liabilities tag),12255,22.4,7675,44,5.7
+leverage as reported > 1,6078,11.1,3140,95,30.3
+total assets under USD 10 million,6408,11.7,3823,31,8.1

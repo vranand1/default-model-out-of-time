@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<!-- The browser enforces the privacy line below: no script on this page may open a connection or submit a form. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; base-uri 'none'; form-action 'none'">
+<title>Default probability calculator: a research demonstration</title>
+<meta name="description" content="Type an annual report's line items and see the 12-month default probability a research model gives them, input by input. Research demonstration, not credit advice.">
+<!-- The one external request of this page: the typefaces. The page works without it (fallback fonts). -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<style>
+  :root {
+    --paper: #F6F2E9;
+    --surface: #FCFAF5;
+    --inset: #EEE8DA;
+    --ink: #15171B;
+    --ink-2: #4D5259;
+    --rule: rgba(21, 23, 27, 0.18);
+    --action: #1D4ED8;
+    --attention: #8C5A0E;
+    --positive: #1F7A4D;
+    --negative: #B42318;
+    --serif: Fraunces, Georgia, 'Times New Roman', serif;
+    --sans: 'IBM Plex Sans', Helvetica, Arial, sans-serif;
+    --mono: 'IBM Plex Mono', ui-monospace, Menlo, monospace;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { color-scheme: only light; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 400 16px/1.55 var(--sans);
+  }
+  .page { max-width: 960px; margin: 0 auto; padding: 32px 16px 64px; }
+  .prose { max-width: 68ch; }
+  h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.2; margin: 0; }
+  h1 { font-size: 40px; }
+  h2 { font-size: 24px; }
+  h3 { font-size: 18px; }
+  p { margin: 0 0 12px; }
+  a { color: var(--action); text-underline-offset: 2px; }
+  :focus-visible { outline: 2px solid var(--action); outline-offset: 3px; }
+  .num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+  .secondary { color: var(--ink-2); }
+
+  .skip { position: absolute; left: 16px; top: -64px; background: var(--surface); color: var(--ink);
+          padding: 8px 12px; border: 1px solid var(--ink); border-radius: 2px; }
+  .skip:focus { top: 8px; }
+
+  .page-head { padding-bottom: 24px; border-bottom: 1px solid var(--rule); margin-bottom: 24px; }
+  .eyebrow { font-weight: 600; font-size: 14px; letter-spacing: 0.04em; text-transform: uppercase;
+             color: var(--attention); margin-bottom: 8px; }
+  .lede { font-size: 18px; margin: 12px 0 16px; }
+  .links { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 0; padding: 0; font-weight: 500; }
+
+  .caveat { background: var(--inset); border: 1px solid var(--rule); border-left: 4px solid var(--attention);
+            border-radius: 2px; padding: 16px 24px; margin-bottom: 16px; }
+  .caveat h2 { color: var(--attention); font-size: 24px; margin-bottom: 8px; }
+  .caveat p { max-width: 68ch; }
+  .caveat p:last-child { margin-bottom: 0; }
+  .privacy { font-weight: 500; margin-bottom: 32px; }
+
+  .card { background: var(--surface); border: 1px solid var(--rule); border-radius: 2px; padding: 24px;
+          margin-bottom: 24px; }
+  .card > h2 { margin-bottom: 12px; }
+
+  fieldset { border: 0; padding: 0; margin: 0 0 24px; min-width: 0; }
+  legend { font-family: var(--serif); font-weight: 500; font-size: 18px; line-height: 1.2; padding: 0;
+           margin-bottom: 12px; }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 24px; }
+  .field label { display: block; font-weight: 500; margin-bottom: 4px; }
+  .field input {
+    width: 100%; min-height: 44px; padding: 8px 12px;
+    background: var(--surface); color: var(--ink);
+    border: 1px solid var(--rule); border-radius: 2px;
+    font: 400 16px/1.55 var(--mono); font-variant-numeric: tabular-nums;
+  }
+  .field input[aria-invalid="true"] { border-color: var(--negative); }
+  .hint { font-size: 14px; color: var(--ink-2); margin: 4px 0 0; }
+  .field-error { font-size: 14px; color: var(--negative); font-weight: 500; margin: 4px 0 0; }
+
+  .actions { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: center; }
+  button {
+    min-height: 44px; padding: 12px 18px; border-radius: 2px; cursor: pointer;
+    font: 600 16px/1.2 var(--sans);
+  }
+  .primary { background: var(--action); color: var(--surface); border: 0; box-shadow: 3px 3px 0 var(--ink); }
+  .primary:active { box-shadow: 1px 1px 0 var(--ink); transform: translate(2px, 2px); }
+  .secondary-button { background: var(--surface); color: var(--ink); border: 1px solid var(--ink); font-weight: 500; }
+
+  .readout { background: var(--inset); border: 1px solid var(--rule); border-radius: 2px; padding: 16px 24px;
+             margin-bottom: 16px; }
+  .readout-label { font-weight: 500; margin-bottom: 4px; }
+  .readout-value { font: 500 48px/1.2 var(--mono); font-variant-numeric: tabular-nums; margin: 0 0 4px; }
+  .readout-sub { margin: 0; }
+  .notice { border-left: 4px solid var(--attention); padding: 4px 0 4px 12px; margin-bottom: 16px; }
+  .notice strong { color: var(--attention); }
+
+  .table-wrap { overflow-x: auto; border: 1px solid var(--rule); border-radius: 2px; margin-bottom: 16px; }
+  table { border-collapse: collapse; width: 100%; min-width: 640px; background: var(--surface); }
+  .table-title { font-weight: 500; margin-bottom: 8px; }
+  th, td { padding: 8px 12px; text-align: left; vertical-align: top; border-top: 1px solid var(--rule); }
+  thead th { background: var(--inset); font-weight: 600; font-size: 14px; }
+  th.n, td.n { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  thead th.n { font-family: var(--sans); }
+  tbody th, tfoot th { font-weight: 500; }
+  td small, th small { display: block; font: 400 14px/1.55 var(--sans); color: var(--ink-2); white-space: normal; }
+  td.g, td.g small { white-space: nowrap; }
+  tfoot td, tfoot th { background: var(--inset); }
+  .up { color: var(--negative); }
+  .down { color: var(--positive); }
+
+  details { border-top: 1px solid var(--rule); padding: 12px 0; }
+  summary { cursor: pointer; font-weight: 500; min-height: 44px; display: flex; align-items: center; gap: 8px;
+            list-style: none; color: var(--action); text-decoration: underline; text-underline-offset: 2px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: "+"; font: 500 18px/1 var(--mono); width: 16px; text-align: center; }
+  details[open] > summary::before { content: "\2212"; }
+  .formulas { margin: 0 0 16px; padding-left: 24px; }
+  .formulas li { margin-bottom: 8px; }
+  .lookup h3 { margin: 16px 0 8px; }
+  .lookup table { min-width: 480px; }
+
+  footer { border-top: 1px solid var(--rule); padding-top: 16px; margin-top: 32px; font-size: 14px; color: var(--ink-2); }
+
+  @media (max-width: 640px) {
+    h1 { font-size: 32px; }
+    .page { padding-top: 24px; }
+    .grid { grid-template-columns: minmax(0, 1fr); }
+    .card { padding: 16px; }
+    .caveat { padding: 16px; }
+    .readout-value { font-size: 40px; }
+    .actions button { width: 100%; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#calculator">Skip to the calculator</a>
+<div class="page">
+
+<header class="page-head">
+  <p class="eyebrow">Research demonstration</p>
+  <h1>Default probability calculator</h1>
+  <p class="lede prose">A 12-month corporate default model built from public SEC filings, by Vivek Raj Anand. Type the line items of an annual report and see what the model makes of them, input by input.</p>
+  <nav aria-label="The article, the paper and the code">
+    <ul class="links">
+      <li><a href="https://vranand1.github.io/2026/12/05/default-model-three-data-traps.html">Read the article</a></li>
+      <li><a href="https://vranand1.github.io/Download/default-model-out-of-time.pdf">Read the paper</a></li>
+      <li><a href="https://github.com/vranand1/default-model-out-of-time">Code and data</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<section class="caveat" aria-labelledby="caveat-title">
+  <h2 id="caveat-title">Research demonstration, not credit advice</h2>
+  <p>In the paper's own out-of-time test (2020-2025) the model's accuracy ratio was 0.65 (0.61 to 0.70), against 0.745 on left-out development rows; observed defaults were 1.14 times the predicted number and the calibration slope was 0.793. The paper concludes that the model should be re-estimated before use.</p>
+  <p>The probability is the 12-month probability that a default event (bankruptcy, receivership, or assignment for the benefit of creditors) follows the filing date of an annual report. The model was estimated on annual reports that non-financial SEC registrants with total assets of at least 1 million US dollars filed from 2012 to 2018.</p>
+</section>
+
+<p class="privacy prose">Your numbers stay in your browser: the arithmetic runs on this page and nothing you type is sent anywhere.</p>
+
+<form id="calculator" class="card" novalidate aria-labelledby="form-title">
+  <h2 id="form-title">Line items of one annual report</h2>
+  <p class="prose">Use one unit throughout (dollars, thousands or millions): only the ratios matter. Leave a box blank when the report gives no figure; the model then uses its value for a missing input. Write a loss as a negative number, &minus;45 or (45).</p>
+
+  <fieldset>
+    <legend>Balance sheet</legend>
+    <div class="grid">
+      <div class="field">
+        <label for="f-ta">Total assets</label>
+        <input id="f-ta" name="ta" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="h-ta e-ta">
+        <p class="hint" id="h-ta">The balance-sheet total.</p>
+        <p class="field-error" id="e-ta" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-tl">Total liabilities</label>
+        <input id="f-tl" name="tl" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="h-tl e-tl">
+        <p class="hint" id="h-tl">Everything owed, current and long-term.</p>
+        <p class="field-error" id="e-tl" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-ca">Current assets</label>
+        <input id="f-ca" name="ca" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="h-ca e-ca">
+        <p class="hint" id="h-ca">Cash, receivables, inventory and the like.</p>
+        <p class="field-error" id="e-ca" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-cl">Current liabilities</label>
+        <input id="f-cl" name="cl" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="h-cl e-cl">
+        <p class="hint" id="h-cl">What falls due within a year.</p>
+        <p class="field-error" id="e-cl" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-debt">Borrowings</label>
+        <input id="f-debt" name="debt" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="h-debt e-debt">
+        <p class="hint" id="h-debt">Short-term plus long-term debt. Type 0 if there is none; leave blank if unknown.</p>
+        <p class="field-error" id="e-debt" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-oll">Operating lease liabilities, total</label>
+        <input id="f-oll" name="oll" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="h-oll e-oll">
+        <p class="hint" id="h-oll">Taken out of assets and liabilities. Blank is read as no leases.</p>
+        <p class="field-error" id="e-oll" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-oll_cur">Operating lease liabilities, current part</label>
+        <input id="f-oll_cur" name="oll_cur" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="h-oll_cur e-oll_cur">
+        <p class="hint" id="h-oll_cur">The part due within a year. Blank is read as none.</p>
+        <p class="field-error" id="e-oll_cur" hidden></p>
+      </div>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Income statement</legend>
+    <div class="grid">
+      <div class="field">
+        <label for="f-ni">Net income</label>
+        <input id="f-ni" name="ni" type="text" autocomplete="off" spellcheck="false" aria-describedby="h-ni e-ni">
+        <p class="hint" id="h-ni">For the full year. A loss is negative.</p>
+        <p class="field-error" id="e-ni" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-ni_prev">Net income, previous year</label>
+        <input id="f-ni_prev" name="ni_prev" type="text" autocomplete="off" spellcheck="false" aria-describedby="h-ni_prev e-ni_prev">
+        <p class="hint" id="h-ni_prev">As last year's report first stated it.</p>
+        <p class="field-error" id="e-ni_prev" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-ebit">Operating profit</label>
+        <input id="f-ebit" name="ebit" type="text" autocomplete="off" spellcheck="false" aria-describedby="h-ebit e-ebit">
+        <p class="hint" id="h-ebit">Operating income, before interest and tax.</p>
+        <p class="field-error" id="e-ebit" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-da">Depreciation and amortisation</label>
+        <input id="f-da" name="da" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="h-da e-da">
+        <p class="hint" id="h-da">Usually on the cash-flow statement.</p>
+        <p class="field-error" id="e-da" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-intexp">Interest expense</label>
+        <input id="f-intexp" name="intexp" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="h-intexp e-intexp">
+        <p class="hint" id="h-intexp">For the full year. Type 0 if there is none; leave blank if unknown.</p>
+        <p class="field-error" id="e-intexp" hidden></p>
+      </div>
+    </div>
+  </fieldset>
+
+  <div class="actions">
+    <button type="submit" class="primary">Calculate</button>
+    <button type="button" class="secondary-button" data-example="steady">Load example: steady manufacturer</button>
+    <button type="button" class="secondary-button" data-example="stretched">Load example: stretched retailer</button>
+    <button type="button" class="secondary-button" id="clear">Clear</button>
+  </div>
+  <p class="hint">The two examples are made-up round numbers, not real companies.</p>
+</form>
+
+<section class="card" aria-labelledby="result-title">
+  <h2 id="result-title" tabindex="-1">What the model says</h2>
+  <div class="readout" role="status" aria-live="polite" aria-atomic="true">
+    <p class="readout-label">12-month probability of a default event</p>
+    <p class="readout-value" id="out-pct">&ndash;</p>
+    <p class="readout-sub" id="out-sub">Type figures above, or load an example.</p>
+  </div>
+  <p class="notice" id="out-warning" hidden></p>
+  <p class="notice prose"><strong>Research demonstration, not credit advice.</strong> In the paper's own out-of-time test (2020-2025) the model's accuracy ratio was 0.65 (0.61 to 0.70), against 0.745 on left-out development rows; observed defaults were 1.14 times the predicted number and the calibration slope was 0.793. The paper concludes that the model should be re-estimated before use.</p>
+
+  <div id="out-detail" hidden>
+    <!-- The title sits outside the scrolling box so that it wraps on a narrow screen instead of scrolling away. -->
+    <p class="table-title" id="detail-caption">How each input moves the score. The contributions and the constant add up to the log-odds.</p>
+    <div class="table-wrap" role="region" aria-labelledby="detail-caption" tabindex="0">
+      <table aria-labelledby="detail-caption">
+        <thead>
+          <tr>
+            <th scope="col">Input</th>
+            <th scope="col" class="n">Ratio</th>
+            <th scope="col">Group</th>
+            <th scope="col" class="n">Transform value</th>
+            <th scope="col" class="n">Coefficient</th>
+            <th scope="col" class="n">Contribution</th>
+          </tr>
+        </thead>
+        <tbody id="out-rows"></tbody>
+        <tfoot>
+          <tr><th scope="row" colspan="5">Constant</th><td class="n" id="out-const"></td></tr>
+          <tr><th scope="row" colspan="5">Log-odds: the constant plus the six contributions</th><td class="n" id="out-logodds"></td></tr>
+          <tr><th scope="row" colspan="5">Probability: 1 / (1 + e<sup>&minus;log-odds</sup>)</th><td class="n" id="out-prob"></td></tr>
+        </tfoot>
+      </table>
+    </div>
+    <p class="secondary prose">A positive contribution raises the probability and a negative one lowers it, each measured against an average report of the years the model was built on.</p>
+  </div>
+</section>
+
+<section class="card" aria-labelledby="method-title">
+  <h2 id="method-title">How the number is made</h2>
+  <div class="prose">
+    <p>The model works in two steps. First, six ratios are computed from the line items, and each ratio is placed in one of five groups of equal size, lowest to highest, or in a sixth group if it cannot be computed. Every group has a transform value: how much more or less often reports in that group were followed by a default event than the average report, as a log-odds. Second, a logit weights the six transform values and adds a constant.</p>
+    <ol class="formulas" id="formulas"></ol>
+    <p>A ratio with a denominator that is zero or negative is treated as missing. A ratio outside the range of the reports the model was built on is scored as the lowest or highest group.</p>
+  </div>
+  <details>
+    <summary>The lookup tables and coefficients</summary>
+    <div class="lookup" id="lookup"></div>
+  </details>
+</section>
+</main>
+
+<footer>
+  <p>Generated on <time datetime="2026-12-05">5 December 2026</time> from <code>model/transforms.csv</code> and <code>model/coefficients.csv</code> by <code>app/tools/build_calculator.py</code>. The tables were learned from 28,093 annual reports, of which 218 were followed by a default event within 365 days.</p>
+</footer>
+</div>
+
+<script type="application/json" id="pd-model">{"constant":-4.95542716614292,"inputs":["roa","leverage_xl","ebitda_debt","int_cover","wc_ta","ni_change"],"coefficients":{"roa":0.5419164479597922,"leverage_xl":0.6688986847863877,"ebitda_debt":0.44827381430592894,"int_cover":0.4485356802049594,"wc_ta":0.16889620796926333,"ni_change":0.26083967409113973},"missing_unseen":0.0,"development_rows":28093,"development_flagged":218,"labels":{"roa":"Return on assets","leverage_xl":"Leverage excluding leases","ebitda_debt":"Bounded EBITDA to borrowings","int_cover":"Bounded interest cover","wc_ta":"Working capital to assets","ni_change":"Bounded change in net income"},"formulas":{"roa":"net income / (total assets - leases)","leverage_xl":"(total liabilities - leases) / (total assets - leases)","ebitda_debt":"EBITDA / (borrowings + |EBITDA|), EBITDA = operating profit + depreciation and amortisation","int_cover":"operating profit / (interest expense + |operating profit|)","wc_ta":"(current assets - (current liabilities - current leases)) / (total assets - leases)","ni_change":"(net income - previous net income) / (|net income| + |previous net income|)"},"tables":{"roa":{"groups":[{"label":"1","low":-4.189335906295797,"high":-0.284459881249529,"rows":5379,"flagged":118,"value":1.0296388021794387},{"label":"2","low":-0.2844478173131651,"high":-0.022178249699468064,"rows":5378,"flagged":71,"value":0.5218003986863842},{"label":"3","low":-0.022167664336128923,"high":0.031208484874882942,"rows":5379,"flagged":9,"value":-1.417566932768283},{"label":"4","low":0.031221082882571114,"high":0.07376771692536724,"rows":5378,"flagged":3,"value":-2.259214658750536},{"label":"5","low":0.0737683631608365,"high":0.36738003934332875,"rows":5379,"flagged":4,"value":-2.060622659120212}],"missing":{"label":"missing","rows":1200,"flagged":13,"value":0.29493922463533284}},"leverage_xl":{"groups":[{"label":"1","low":0.029484732130467983,"high":0.26632583287672473,"rows":5506,"flagged":6,"value":-1.7751478470521844},{"label":"2","low":0.26636114103076,"high":0.45132121037483747,"rows":5506,"flagged":14,"value":-1.0513653361044026},{"label":"3","low":0.4513233259165777,"high":0.6143981062598264,"rows":5505,"flagged":16,"value":-0.9298592543767032},{"label":"4","low":0.6144167992517818,"high":0.8093888405193626,"rows":5506,"flagged":39,"value":-0.08856600232274747},{"label":"5","low":0.8094590407817258,"high":4.585520467241645,"rows":5506,"flagged":141,"value":1.1867238664277466}],"missing":{"label":"missing","rows":564,"flagged":2,"value":-0.5154098451180511}},"ebitda_debt":{"groups":[{"label":"1","low":-0.998785193243218,"high":-0.040141555734263076,"rows":2527,"flagged":84,"value":1.4210321492245321},{"label":"2","low":-0.03991376324307538,"high":0.1794870442338302,"rows":2526,"flagged":36,"value":0.5799974077118115},{"label":"3","low":0.1795603686985548,"high":0.29127726783302893,"rows":2527,"flagged":5,"value":-1.1777928889226414},{"label":"4","low":0.2913810704389675,"high":0.4953934136064447,"rows":2526,"flagged":1,"value":-2.1217908831374537},{"label":"5","low":0.49543055734328745,"high":1.0,"rows":2527,"flagged":3,"value":-1.5427322436090662}],"missing":{"label":"missing","rows":15460,"flagged":89,"value":-0.29615122695233254}},"int_cover":{"groups":[{"label":"1","low":-0.9999351348276325,"high":-0.883966428106911,"rows":3684,"flagged":67,"value":0.831769481718613},{"label":"2","low":-0.8839116351008258,"high":0.4358460304731355,"rows":3684,"flagged":90,"value":1.1271304291917317},{"label":"3","low":0.43584935860791624,"high":0.8041099120895437,"rows":3684,"flagged":7,"value":-1.265262329934493},{"label":"4","low":0.8041639814291163,"high":0.9332580132228638,"rows":3684,"flagged":0,"value":-2.9736940032396504},{"label":"5","low":0.9332909783989835,"high":0.9994247989855579,"rows":3684,"flagged":1,"value":-2.476100437137908}],"missing":{"label":"missing","rows":9673,"flagged":53,"value":-0.341873743323478}},"wc_ta":{"groups":[{"label":"1","low":-2.8590477762528734,"high":-0.008634445628626955,"rows":5432,"flagged":105,"value":0.9025038513877162},{"label":"2","low":-0.008610163727220056,"high":0.1070785876671913,"rows":5432,"flagged":43,"value":0.019369289272759715},{"label":"3","low":0.10710604864076241,"high":0.25403483541067434,"rows":5432,"flagged":29,"value":-0.3603602124394527},{"label":"4","low":0.2540522114592506,"high":0.4612308262062874,"rows":5432,"flagged":21,"value":-0.6653939306428942},{"label":"5","low":0.4612678417791285,"high":0.9170213521904855,"rows":5432,"flagged":18,"value":-0.8086748518590623}],"missing":{"label":"missing","rows":933,"flagged":2,"value":-0.9109864034647153}},"ni_change":{"groups":[{"label":"1","low":-1.0,"high":-0.40134231857511926,"rows":4433,"flagged":61,"value":0.5596219532552045},{"label":"2","low":-0.4012407642054337,"high":-0.06587004434180709,"rows":4432,"flagged":34,"value":-0.011052589872253549},{"label":"3","low":-0.06584992343032159,"high":0.07520216874921863,"rows":4433,"flagged":22,"value":-0.425662711024243},{"label":"4","low":0.07523635348355044,"high":0.3304059001737316,"rows":4432,"flagged":27,"value":-0.2318438562423477},{"label":"5","low":0.3309852469005622,"high":1.0,"rows":4433,"flagged":26,"value":-0.2679300919933194}],"missing":{"label":"missing","rows":5930,"flagged":48,"value":0.0411791694127972}}}}</script>
+<script>
+/* PDCALC-CORE-BEGIN */
+/* Everything in the calculator that can be wrong without anyone seeing it: the scoring arithmetic, the reading of
+   typed numbers, and the two examples. No page, no network, no state. tools/build_calculator.py copies this block
+   into calculator/index.html, and tests/js_parity.mjs runs the copy in the page against the research rows.
+   The arithmetic mirrors pdapp/model.py line for line: ratiosFromItems = ratios_from_items,
+   lookup = TransformTable.lookup, score = Model.score. A missing figure is null throughout. */
+var PDCalc = (function () {
+  "use strict";
+
+  var ITEM_NAMES = ["ta", "tl", "ca", "cl", "debt", "oll", "oll_cur", "ni", "ni_prev", "ebit", "da", "intexp"];
+
+  function clean(value) {
+    return (typeof value === "number" && isFinite(value)) ? value : null;
+  }
+  function add(a, b) { return (a === null || b === null) ? null : a + b; }
+  function sub(a, b) { return (a === null || b === null) ? null : a - b; }
+  function abs(a) { return a === null ? null : Math.abs(a); }
+
+  /* top / bottom where bottom > 0; missing wherever the bottom is zero, negative or missing */
+  function div(top, bottom) {
+    if (top === null || bottom === null || !(bottom > 0)) { return null; }
+    return top / bottom;
+  }
+
+  /* top / (bottom + |top|) for bottom >= 0: between -1 and 1, and +1 or -1 when the bottom is zero */
+  function bounded(top, bottom) {
+    if (top === null || bottom === null || !(bottom >= 0)) { return null; }
+    return div(top, bottom + Math.abs(top));
+  }
+
+  function ratiosFromItems(items) {
+    var i = {};
+    ITEM_NAMES.forEach(function (name) { i[name] = clean(items[name]); });
+    var oll = i.oll === null ? 0 : i.oll;              /* an empty lease figure is read as no lease */
+    var ollCur = i.oll_cur === null ? 0 : i.oll_cur;
+    var taXl = sub(i.ta, oll);
+    var ebitda = add(i.ebit, i.da);
+    var ratios = {
+      roa: div(i.ni, taXl),
+      leverage_xl: div(sub(i.tl, oll), taXl),
+      ebitda_debt: bounded(ebitda, i.debt),
+      int_cover: bounded(i.ebit, i.intexp),
+      wc_ta: div(sub(i.ca, sub(i.cl, ollCur)), taXl),
+      ni_change: div(sub(i.ni, i.ni_prev), add(abs(i.ni), abs(i.ni_prev)))
+    };
+    Object.keys(ratios).forEach(function (name) { ratios[name] = clean(ratios[name]); });
+    return ratios;
+  }
+
+  /* The group a ratio falls in. Boundaries lie halfway between one group's highest value and the next group's
+     lowest, and are right-closed: a ratio equal to a boundary goes to the lower group. Beyond either end, the end
+     group. A missing ratio takes the missing group, or the model's value for an unseen missing (average risk). */
+  function lookup(model, table, ratio) {
+    if (ratio === null) {
+      if (table.missing) {
+        return { label: "missing", low: null, high: null, value: table.missing.value };
+      }
+      return { label: "missing", low: null, high: null, value: model.missing_unseen };
+    }
+    var groups = table.groups;
+    var index = 0;
+    while (index < groups.length - 1 && ratio > (groups[index].high + groups[index + 1].low) / 2) {
+      index += 1;
+    }
+    return groups[index];
+  }
+
+  function score(model, ratios) {
+    var logOdds = model.constant;
+    var inputs = model.inputs.map(function (name) {
+      var table = model.tables[name];
+      var ratio = clean(ratios[name]);
+      var group = lookup(model, table, ratio);
+      var coefficient = model.coefficients[name];
+      var contribution = coefficient * group.value;
+      var outOfRange = null;
+      if (ratio !== null) {
+        if (ratio < table.groups[0].low) { outOfRange = "below"; }
+        else if (ratio > table.groups[table.groups.length - 1].high) { outOfRange = "above"; }
+      }
+      logOdds += contribution;
+      return {
+        name: name, label: model.labels[name], ratio: ratio, outOfRange: outOfRange, group: group.label,
+        groupCount: table.groups.length, groupLow: group.low, groupHigh: group.high, transform: group.value,
+        coefficient: coefficient, contribution: contribution
+      };
+    });
+    return {
+      probability: 1 / (1 + Math.exp(-logOdds)), logOdds: logOdds, constant: model.constant, inputs: inputs
+    };
+  }
+
+  function scoreItems(model, items) {
+    return score(model, ratiosFromItems(items));
+  }
+
+  /* What a person typed in a box, as a number. An empty box is a missing figure (value null, ok true). "1250",
+     "1,234.5", "$ 1 234", "-45", the typographic minus and the accountant's "(45)" are numbers. Anything else is
+     not (value null, ok false), and that includes "1234,5": a comma is accepted only between groups of three
+     digits, so a decimal comma is never silently read as a thousands separator. */
+  function parseAmount(text) {
+    var t = String(text === null || text === undefined ? "" : text).trim();
+    if (t === "") { return { value: null, ok: true }; }
+    var bracketed = /^\(.*\)$/.test(t);
+    if (bracketed) { t = t.slice(1, -1); }
+    t = t.replace(/[\s$]/g, "").replace(/−/g, "-");
+    if (t.indexOf(",") !== -1) {
+      if (!/^[-+]?\d{1,3}(,\d{3})+(\.\d*)?$/.test(t)) { return { value: null, ok: false }; }
+      t = t.replace(/,/g, "");
+    }
+    if (!/^[-+]?(\d+\.?\d*|\.\d+)(e[-+]?\d+)?$/i.test(t)) { return { value: null, ok: false }; }
+    var value = Number(t);
+    if (!isFinite(value)) { return { value: null, ok: false }; }
+    return { value: bracketed ? -Math.abs(value) : value, ok: true };
+  }
+
+  /* The two "load example" buttons. Made-up round numbers, in millions. Not real companies. */
+  var EXAMPLES = {
+    steady: { ta: 1000, tl: 550, ca: 420, cl: 230, debt: 250, oll: 50, oll_cur: 10,
+              ni: 60, ni_prev: 52, ebit: 95, da: 35, intexp: 14 },
+    stretched: { ta: 800, tl: 760, ca: 210, cl: 290, debt: 480, oll: 150, oll_cur: 30,
+                 ni: -45, ni_prev: -10, ebit: -5, da: 30, intexp: 42 }
+  };
+
+  return { ITEM_NAMES: ITEM_NAMES, EXAMPLES: EXAMPLES, ratiosFromItems: ratiosFromItems, score: score,
+           scoreItems: scoreItems, parseAmount: parseAmount };
+}());
+/* PDCALC-CORE-END */
+</script>
+<script>
+(function () {
+  "use strict";
+
+  var model = JSON.parse(document.getElementById("pd-model").textContent);
+  var form = document.getElementById("calculator");
+  var names = PDCalc.ITEM_NAMES;
+  var MINUS = "−";
+
+  var EXAMPLES = PDCalc.EXAMPLES;      /* made-up round numbers, in millions; not real companies */
+
+  function field(name) { return document.getElementById("f-" + name); }
+
+  function readItems() {
+    var items = {};
+    var typed = 0;
+    names.forEach(function (name) {
+      var input = field(name);
+      var parsed = PDCalc.parseAmount(input.value);   /* an empty box is a missing figure */
+      var error = document.getElementById("e-" + name);
+      if (parsed.ok) {
+        input.removeAttribute("aria-invalid");
+        error.hidden = true;
+        error.textContent = "";
+      } else {
+        input.setAttribute("aria-invalid", "true");
+        error.hidden = false;
+        error.textContent = "Not a number, so it is read as missing. Use digits with a decimal point, for example 1250.5 or -45.";
+      }
+      if (parsed.value !== null) { typed += 1; }
+      items[name] = parsed.value;
+    });
+    return { items: items, typed: typed };
+  }
+
+  function significant(value, digits) {
+    if (value === 0) { return "0"; }
+    var decimals = Math.max(0, digits - 1 - Math.floor(Math.log10(Math.abs(value))));
+    return value.toFixed(Math.min(decimals, 12));
+  }
+  function fixed(value, decimals) { return value.toFixed(decimals).replace("-", MINUS); }
+  function signed(value, decimals) { return (value > 0 ? "+" : "") + fixed(value, decimals); }
+
+  function cell(tag, className, text, small) {
+    var el = document.createElement(tag);
+    if (className) { el.className = className; }
+    el.textContent = text;
+    if (small) {
+      var s = document.createElement("small");
+      s.textContent = small;
+      el.appendChild(s);
+    }
+    return el;
+  }
+
+  function render() {
+    var read = readItems();
+    var pct = document.getElementById("out-pct");
+    var sub = document.getElementById("out-sub");
+    var warning = document.getElementById("out-warning");
+    var detail = document.getElementById("out-detail");
+    if (read.typed === 0) {
+      pct.textContent = "–";
+      sub.textContent = "Type figures above, or load an example.";
+      warning.hidden = true;
+      detail.hidden = true;
+      return;
+    }
+    var result = PDCalc.scoreItems(model, read.items);
+    var average = 1000 * model.development_flagged / model.development_rows;
+    pct.textContent = significant(100 * result.probability, 3) + "%";
+    sub.textContent = significant(1000 * result.probability, 3) + " per 1,000 reports like this one. " +
+      "Average of the reports the model was built on: " + significant(average, 3) + " per 1,000.";
+
+    var missing = result.inputs.filter(function (part) { return part.ratio === null; });
+    if (missing.length === result.inputs.length) {
+      warning.hidden = false;
+      warning.textContent = "None of the six inputs can be computed from these figures. The number above is the " +
+        "model's value for a report with every input missing: it says nothing about this company.";
+    } else if (missing.length > 0) {
+      warning.hidden = false;
+      warning.textContent = missing.length + " of the six inputs cannot be computed from these figures and " +
+        "took the model's value for a missing input: " +
+        missing.map(function (part) { return part.label.charAt(0).toLowerCase() + part.label.slice(1); }).join("; ") + ".";
+    } else {
+      warning.hidden = true;
+    }
+
+    var rows = document.getElementById("out-rows");
+    rows.textContent = "";
+    result.inputs.forEach(function (part) {
+      var tr = document.createElement("tr");
+      var head = cell("th", "", part.label, model.formulas[part.name]);
+      head.scope = "row";
+      tr.appendChild(head);
+      var note = part.outOfRange === null ? "" :
+        (part.outOfRange === "below" ? "below" : "above") + " the range the model was built on; scored as the end group";
+      tr.appendChild(cell("td", "n", part.ratio === null ? "missing" : fixed(part.ratio, 3), note));
+      var range = part.group === "missing" ? "cannot be computed" :
+        fixed(part.groupLow, 3) + " to " + fixed(part.groupHigh, 3);
+      tr.appendChild(cell("td", "g", part.group === "missing" ? "missing" : part.group + " of " + part.groupCount, range));
+      tr.appendChild(cell("td", "n", signed(part.transform, 3)));
+      tr.appendChild(cell("td", "n", fixed(part.coefficient, 3)));
+      var effect = part.contribution > 0 ? "raises" : (part.contribution < 0 ? "lowers" : "no effect");
+      var contribution = cell("td", "n " + (part.contribution > 0 ? "up" : (part.contribution < 0 ? "down" : "")),
+                              signed(part.contribution, 3), effect);
+      tr.appendChild(contribution);
+      rows.appendChild(tr);
+    });
+    document.getElementById("out-const").textContent = signed(result.constant, 3);
+    document.getElementById("out-logodds").textContent = signed(result.logOdds, 3);
+    document.getElementById("out-prob").textContent = significant(100 * result.probability, 3) + "%";
+    detail.hidden = false;
+  }
+
+  function fill(values) {
+    names.forEach(function (name) {
+      var value = values ? values[name] : null;
+      field(name).value = (value === null || value === undefined) ? "" : String(value);
+    });
+    render();
+  }
+
+  function describeModel() {
+    var formulas = document.getElementById("formulas");
+    var lookup = document.getElementById("lookup");
+    model.inputs.forEach(function (name) {
+      var li = document.createElement("li");
+      var strong = document.createElement("strong");
+      strong.textContent = model.labels[name] + ": ";
+      li.appendChild(strong);
+      li.appendChild(document.createTextNode(model.formulas[name] + "."));
+      formulas.appendChild(li);
+
+      var table = model.tables[name];
+      var heading = document.createElement("h3");
+      heading.textContent = model.labels[name] + " (coefficient " + fixed(model.coefficients[name], 3) + ")";
+      lookup.appendChild(heading);
+      var wrap = document.createElement("div");
+      wrap.className = "table-wrap";
+      wrap.tabIndex = 0;
+      wrap.setAttribute("role", "region");
+      wrap.setAttribute("aria-label", "Lookup table: " + model.labels[name]);
+      var t = document.createElement("table");
+      var thead = document.createElement("thead");
+      var hr = document.createElement("tr");
+      [["Group", ""], ["From", "n"], ["To", "n"], ["Reports", "n"], ["Followed by default", "n"],
+       ["Transform value", "n"]].forEach(function (h) {
+        var th = cell("th", h[1], h[0]);
+        th.scope = "col";
+        hr.appendChild(th);
+      });
+      thead.appendChild(hr);
+      t.appendChild(thead);
+      var tbody = document.createElement("tbody");
+      table.groups.concat(table.missing ? [table.missing] : []).forEach(function (g) {
+        var tr = document.createElement("tr");
+        var th = cell("th", "", g.label);
+        th.scope = "row";
+        tr.appendChild(th);
+        tr.appendChild(cell("td", "n", g.label === "missing" ? "" : fixed(g.low, 3)));
+        tr.appendChild(cell("td", "n", g.label === "missing" ? "" : fixed(g.high, 3)));
+        tr.appendChild(cell("td", "n", g.rows.toLocaleString("en-US")));
+        tr.appendChild(cell("td", "n", String(g.flagged)));
+        tr.appendChild(cell("td", "n", signed(g.value, 3)));
+        tbody.appendChild(tr);
+      });
+      t.appendChild(tbody);
+      wrap.appendChild(t);
+      lookup.appendChild(wrap);
+    });
+    var constant = document.createElement("p");
+    constant.textContent = "Constant: " + fixed(model.constant, 3) + ".";
+    lookup.appendChild(constant);
+  }
+
+  form.addEventListener("input", render);
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    render();
+    document.getElementById("result-title").focus();
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-example]"), function (button) {
+    button.addEventListener("click", function () { fill(EXAMPLES[button.getAttribute("data-example")]); });
+  });
+  document.getElementById("clear").addEventListener("click", function () { fill(null); field("ta").focus(); });
+
+  describeModel();
+  render();
+}());
+</script>
+</body>
+</html>

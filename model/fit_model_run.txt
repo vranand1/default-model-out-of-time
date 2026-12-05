@@ -1,0 +1,57 @@
+
+[as-of sample] development sample: 28,093 rows | 218 flagged (7.76 per 1,000) | 6,262 registrants | base log-odds -4.851 | flagged rows per coefficient 31.1 (7 coefficients)
+  gap and test rows: 26,717, scored from their ratios only; flags sealed
+  rule applied: 'neg_equity' dropped because 'neg_equity' or 'leverage_xl' had a coefficient not above zero; refitted
+
+transforms: value of each group, lowest ratio to highest, then missing (rows / flagged)
+  roa          +1.030  +0.522  -1.418  -2.259  -2.061 | missing +0.295 (1,200 / 13)
+  leverage_xl  -1.775  -1.051  -0.930  -0.089  +1.187 | missing -0.515 (564 / 2)
+  ebitda_debt  +1.421  +0.580  -1.178  -2.122  -1.543 | missing -0.296 (15,460 / 89)
+  int_cover    +0.832  +1.127  -1.265  -2.974  -2.476 | missing -0.342 (9,673 / 53)
+  wc_ta        +0.903  +0.019  -0.360  -0.665  -0.809 | missing -0.911 (933 / 2)
+  ni_change    +0.560  -0.011  -0.426  -0.232  -0.268 | missing +0.041 (5,930 / 48)
+
+correlation between the transformed inputs (development rows)
+              roa  leverage_xl  ebitda_debt  int_cover  wc_ta  ni_change
+roa          1.00         0.13         0.47       0.65   0.11       0.32
+leverage_xl  0.13         1.00         0.13       0.13   0.50       0.01
+ebitda_debt  0.47         0.13         1.00       0.55   0.07       0.21
+int_cover    0.65         0.13         0.55       1.00   0.09       0.26
+wc_ta        0.11         0.50         0.07       0.09   1.00       0.02
+ni_change    0.32         0.01         0.21       0.26   0.02       1.00
+
+logit (standard errors clustered by cik; 6,262 clusters)
+             coefficient  se_clustered  se_plain        z  odds_multiplier  se_ratio_clustered_to_plain     vif
+const            -4.9554        0.0957    0.0995 -51.8023           0.0070                       0.9613     NaN
+roa               0.5419        0.1027    0.1032   5.2790           1.7193                       0.9946  1.8924
+leverage_xl       0.6689        0.0881    0.0815   7.5897           1.9521                       1.0812  1.3578
+ebitda_debt       0.4483        0.0875    0.0855   5.1238           1.5656                       1.0234  1.4872
+int_cover         0.4485        0.0985    0.1021   4.5550           1.5660                       0.9641  2.0062
+wc_ta             0.1689        0.1225    0.1114   1.3791           1.1840                       1.0994  1.3417
+ni_change         0.2608        0.2125    0.2076   1.2275           1.2980                       1.0235  1.1270
+
+score equation: predicted flagged rows 218.00 against observed 218
+
+order test, model in-sample: flagged rows per 1,000 in each tenth of development rows, lowest pd first
+    0.0    0.4    0.0    0.4    0.7    1.8    3.9    6.4   21.6   42.4
+order test, model left-out (every registrant scored by a fit that never saw it)
+    0.4    0.4    0.0    0.4    1.4    1.4    3.9    7.1   21.0   41.6
+order test, benchmark Altman Z″ (book-equity form, published coefficients) on the 23,635 development rows where it can be computed (195 flagged; 4,458 rows without a score, 23 flagged)
+    0.8    0.0    0.8    0.4    2.5    1.7    7.2   20.7   27.9   20.3
+
+sorting on the rows where the benchmark can be computed (and, last two lines, on all development rows)
+                                scorer  common_rows  common_flagged  pct_flagged_in_riskiest_tenth  pct_flagged_in_riskiest_fifth   auc
+                      model, in-sample        23635             195                         55.385                         83.590 0.888
+                       model, left-out        23635             195                         55.897                         82.564 0.878
+                        benchmark, Z''        23635             195                         24.615                         58.462 0.803
+model, in-sample, all development rows        28093             218                         54.683                         82.569 0.882
+ model, left-out, all development rows        28093             218                         53.670                         80.734 0.872
+
+checks of lesson section 4.9 (if the sample carries registrant names)
+  check windstream fiscal 2017: leverage_xl 1.117 T_leverage_xl +1.187 benchmark -2.177
+  check autozone fiscal 2018: leverage_xl 1.163 T_leverage_xl +1.187 benchmark 0.458
+
+[naive sample] fitted on its own development rows with inputs ['roa', 'leverage_xl', 'ebitda_debt', 'int_cover', 'wc_ta', 'ni_change']; written to scored_naive.parquet
+
+inputs in the final model: ['roa', 'leverage_xl', 'ebitda_debt', 'int_cover', 'wc_ta', 'ni_change']
+wrote scored.parquet, scored_naive.parquet, transforms.csv, coefficients.csv, order_test.csv, sorting.csv, fig_transforms.png

@@ -1,0 +1,82 @@
+[
+ {
+  "id": "0000025354_2013-04-15",
+  "debtor": "registrant",
+  "proceeding": "receivership",
+  "stage": "commencement",
+  "petition_date": "2013-04-15",
+  "evidence": "8-K - Appointment of Receiver"
+ },
+ {
+  "id": "0001025953_2016-07-20",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2016-07-20",
+  "evidence": "the Company and its subsidiaries ... filed voluntary petitions"
+ },
+ {
+  "id": "0000910612_2020-10-29",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2020-11-01",
+  "evidence": "the REIT ... the Operating Partnership ... filed voluntary petitions"
+ },
+ {
+  "id": "0000915140_2020-10-29",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2020-11-01",
+  "evidence": "the REIT ... the Operating Partnership ... filed voluntary petitions"
+ },
+ {
+  "id": "0001045742_2019-12-09",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2019-12-09",
+  "evidence": "ApplianceSmart, a wholly-owned, indirect subsidiary of Live Ventures, filed a voluntary petition"
+ },
+ {
+  "id": "0001281984_2014-06-26",
+  "debtor": "registrant",
+  "proceeding": "receivership",
+  "stage": "commencement",
+  "petition_date": "2014-06-26",
+  "evidence": "appointed Robert Stevens as Receiver for Sew Cal Logo, Inc."
+ },
+ {
+  "id": "0001440153_2016-05-11",
+  "debtor": "registrant",
+  "proceeding": "receivership",
+  "stage": "later_stage",
+  "petition_date": "2015-08-20",
+  "evidence": "appointed Robert Stevens as Receiver for Bakhu Holdings, Corp on August 20, 2015"
+ },
+ {
+  "id": "0001571759_2018-11-26",
+  "debtor": "registrant",
+  "proceeding": "receivership",
+  "stage": "commencement",
+  "petition_date": "2018-11-21",
+  "evidence": "appointed Robert Stevens as Receiver for INeedMD Holdings, Inc."
+ },
+ {
+  "id": "0001413909_2025-07-09",
+  "debtor": "registrant",
+  "proceeding": "receivership",
+  "stage": "commencement",
+  "petition_date": "2025-07-09",
+  "evidence": "appointed Robert Stevens as Receiver for DSG Global, Inc"
+ },
+ {
+  "id": "0001873722_2026-08-18",
+  "debtor": "registrant",
+  "proceeding": "receivership",
+  "stage": "commencement",
+  "petition_date": "2026-08-18",
+  "evidence": "appointed Robert Stevens as Receiver for Bubblr, Inc."
+ }
+]

@@ -1,0 +1,69 @@
+THE TEST: flags of the test years are read
+plan: {"headline": "model, all rows", "secondary": ["by year", "new registrants", "lease step"], "reps": 2000, "seed": 5, "confidence": 0.95, "bands": 10, "level_holds": [0.5, 1.5], "cost": "reported minus delivered"}
+opening number 1 of the test years (opening_log.csv). Your section must say how many times they were opened.
+
+1. the rows scored: 23,027 rows, 219 flagged (9.51 per 1,000), 5,250 registrants, 219 with a flagged row
+   naive sample, same years: 23,053 rows, 197 flagged
+
+2. accuracy ratios, with 95% intervals from 2,000 resamples (seed 5)
+                                          result   rows flagged  estimate   low  high    se  resamples_used
+                                 model, all rows 23,027     219     0.654 0.606 0.701 0.025            2000
+              model, rows with a benchmark score 21,098     205     0.653 0.602 0.702 0.025            2000
+          benchmark, rows with a benchmark score 21,098     205     0.556 0.507 0.603 0.024            2000
+   benchmark with the lease step, rows with both 21,098     205     0.556 0.507 0.603 0.024            2000
+benchmark without the lease step, rows with both 21,098     205     0.559 0.513 0.603 0.023            2000
+            naive fit on its own rows (reported) 23,053     197     0.676 0.627 0.721 0.024            2000
+         naive fit on the as-of rows (delivered) 23,027     219     0.651 0.604 0.696 0.024            2000
+
+3. differences, each computed on the same resamples
+                        result  estimate    low  high    se  resamples_used
+         model minus benchmark     0.097  0.037 0.153 0.030            2000
+      reported minus delivered     0.025  0.002 0.052 0.013            2000
+     naive fit minus as-of fit    -0.004 -0.011 0.004 0.004            2000
+lease step: with minus without    -0.003 -0.015 0.005 0.005            2000
+
+   headline, fixed in the plan: model, all rows
+   cuts the plan says your section will show whatever they are: by year, new registrants, lease step
+   cost of the naive clock, as the plan names it: reported minus delivered
+
+4. share of flagged rows in the riskiest tenth and fifth of the 21,098 rows with a benchmark score (205 flagged; 1,929 rows have none, 14 flagged)
+   model      riskiest tenth  43.4%   riskiest fifth  71.7%
+   benchmark  riskiest tenth  25.4%   riskiest fifth  46.8%
+
+5. the level: predicted 192.7 flagged rows, observed 219; observed / predicted 1.136 (95% interval 0.984 to 1.290)
+   the plan calls the level held between 0.5 and 1.5: the ratio is inside that range
+   That interval resamples registrants and holds the years fixed, so it is too narrow to judge the level by (lesson 5.7).
+   Dispersion on the 7 development years: 2.03 (a 95% range for it: 0.8 to 9.8). With 2.03, a right model's level on these rows would
+   fall between 0.80 and 1.20 in 95% of periods of this length.
+
+6. calibration by band (10 bands cut at equal counts of development rows; a band holds probabilities above 'from' and up to 'to')
+ band  from_per_1000  to_per_1000  rows flagged  predicted  observed_per_1000  predicted_per_1000
+    1           0.00         0.17  1724       0       0.23               0.00                0.13
+    2           0.17         0.31  1649       0       0.40               0.00                0.24
+    3           0.31         0.53  2130       5       0.89               2.35                0.42
+    4           0.53         0.87  2257       2       1.59               0.89                0.71
+    5           0.87         1.71  2026       3       2.53               1.48                1.25
+    6           1.71         2.84  3205      10       7.19               3.12                2.24
+    7           2.84         4.78  2549      20       9.56               7.85                3.75
+    8           4.78         9.46  2532      22      17.20               8.69                6.79
+    9           9.46        23.51  2497      54      38.94              21.63               15.59
+   10          23.51      1000.00  2458     103     114.19              41.90               46.46
+   calibration fit: constant -0.676 (standard error 0.204), slope 0.793 (standard error 0.047); right probabilities give 0 and 1
+
+7. by observation year. range_low and range_high: the independence range, where the count of flagged rows would fall
+   95% of the time if the model were right and rows defaulted independently
+ obs_year  rows flagged predicted  observed_over_predicted range_low range_high  outside_range  accuracy_ratio  ar_low  ar_high  resamples_used
+     2020 3,646      45      31.3                    1.436        21         43           True           0.580   0.456    0.693            2000
+     2021 3,717       5      33.7                    0.148        23         45           True           0.865   0.760    0.953            1982
+     2022 4,171      30      30.2                    0.992        20         41          False           0.663   0.522    0.785            2000
+     2023 4,114      66      35.8                    1.842        25         48           True           0.634   0.533    0.728            2000
+     2024 3,857      52      34.2                    1.520        23         46           True           0.693   0.616    0.763            2000
+     2025 3,522      21      27.4                    0.767        18         38          False           0.730   0.620    0.828            2000
+   A year with few flagged rows can come up with none in a resample; resamples_used says how many gave an accuracy ratio.
+
+8. registrants the model has and has not seen
+                                    result   rows flagged  estimate   low  high    se  resamples_used
+ model, registrants with a development row 16,382     133     0.713 0.657 0.765 0.028            2000
+model, registrants with no development row  6,645      86     0.512 0.409 0.603 0.050            2000
+
+wrote results.csv, calibration.csv, by_year.csv, fig_test.png, opening_log.csv

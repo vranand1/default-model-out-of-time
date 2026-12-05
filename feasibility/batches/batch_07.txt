@@ -1,0 +1,1509 @@
+=== RECORD 1 of 100 ===
+id: 0001592058_2023-01-17
+name: Party City Holdco Inc.
+8-K report date: 2023-01-17
+text:
+Item 1.03 Bankruptcy or Receivership The information set forth in Item 1.01 of this Current Report on Form 8-K under the caption “Chapter 11 Filing” is hereby
+incorporated by reference in this Item 1.03. Item 2.04 Triggering Events That Accelerate or Increase a Direct Financial Obligation of an Obligation under an Off-Balance
+Sheet Arrangement The filing of the Chapter 11 Cases constitutes an event of default that accelerated the Company’s obligations under the following debt instruments (the
+“Debt Instruments”): • the Asset-Based Lending Credit Agreement, dated as of August 19, 2015, as amended, by and among Party City Holdings Inc. and Party City
+Corporation, as borrowers, PC Intermediate Holdings Inc., as holdings, and JPMorgan Chase Bank, N.A., as administrative agent and collateral agent (the “ABL Credit
+Agreement”); • the Asset-Based revolving credit facility on a first-in, last-out basis, dated as of June 19, 2022, by and among Party City Holdings Inc. and Party City
+Corporation, as borrowers, PC Intermediate Holdings Inc., as holdings, and JPMorgan Chase Bank, N.A., as administrative agent and collateral agent (the “FILO Agreement”);
+• the indenture, dated as of July 30, 2020, as amended, by and among Party City Holdings Inc., as issuer, certain guarantors party thereto and Ankura Trust Company, LLC,
+as trustee pursuant to which Party City Holdings Inc. issued $161.7 million in aggregate principal amount of senior secured first lien floating rate notes due 2025; • the
+[ELSEWHERE IN THE FILING] 20230118 20230118061825 ACCESSION NUMBER: 0001193125-23-009847 CONFORMED SUBMISSION TYPE: 8-K PUBLIC DOCUMENT COUNT: 91 CONFORMED PERIOD OF
+REPORT: 20230117 ITEM INFORMATION: Entry into a Material Definitive Agreement ITEM INFORMATION: Bankruptcy or Receivership ITEM INFORMATION: Triggering Events That
+Accelerate or Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement ITEM INFORMATION: Departure of Directors or Certain Officers;
+Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers ITEM INFORMATION: Regulation FD Disclosure ITEM INFORMATION: Other
+Events ITEM INFORMATION: Financial Statements and Exhibits FILED AS OF DATE: 20230118 DATE AS OF CHANGE: 20230118 FILER: COMPANY DATA: COMPANY CONFORMED NAME: Party City
+Holdco Inc. CENTRAL INDEX KEY: 0001592058 STANDARD INDUSTRIAL CLASSIFICATION: RETAIL-M
+
+=== RECORD 2 of 100 ===
+id: 0001659323_2026-03-27
+name: Iterum Therapeutics plc  (ITRM)
+8-K report date: 2026-03-27
+text:
+Item 1.03 Bankruptcy or Receivership. On March 27, 2026, Iterum Therapeutics plc (the “Company”) filed a petition in the High Court in Ireland to wind up the Company (the
+“Winding Up Petition”). An order was made appointing Damien Murran and Jennifer McMahon, each of Teneo Restructuring (Ireland) Limited (the “Joint Provisional
+Liquidators”), as Joint Provisional Liquidators to the Company. The petition is due to be heard on April 13, 2026. If a winding up order is made by the High Court, the
+Joint Provisional Liquidators will be confirmed as Joint Liquidators of the Company, and will result in the winding up and ultimate dissolution of the Company. Item 2.04
+Triggering Events That Accelerate or Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement. The filing of the Winding Up Petition
+described in Item 1.03 above constitutes an event of default under the Company’s Limited Recourse Royalty-Linked Subordinated Notes, dated as of January 21, 2020 (the
+“Royalty-Linked Notes”), issued pursuant to an Indenture between Iterum Therapeutics Bermuda Limited, as the note issuer, the Company, Iterum Therapeutics International
+Limited, Iterum Therapeutics US Limited and Iterum Therapeutics US Holding Limited, as guarantors, Iterum Holders’ Representative LLC, as holders’ representative, and
+Computershare Trust Company, N.A., as trustee. Upon the occurrence of the event of default in connection with the filing of the Winding Up Petition, the Royal
+
+=== RECORD 3 of 100 ===
+id: 0001402479_2024-02-01
+name: MedAvail Holdings, Inc.  (MDVLQ)
+8-K report date: 2024-02-01
+text:
+Item 1.03 Bankruptcy or Receivership. After considering strategic alternatives, MedAvail Holdings, Inc., a Delaware corporation (the “ Company ”), filed a voluntary
+petition for relief (the “ Petition ”) under the provisions of Chapter 7 of Title 11 of the United States Code, 11 U.S.C. §§ 101 et seq. (the “ Code ”) in the United
+States Bankruptcy Court for the District of Delaware (the “ Bankruptcy Court ”) on February 2, 2024. The proceeding under the Petition is styled as “ In Re: MedAvail
+Holdings, Inc. ” As a result of filing the Petition, a Chapter 7 trustee will be appointed by the Bankruptcy Court to administer the bankruptcy estate of the Company and
+to perform the duties set forth in Section 704 of the Code. The assets of the Company will be liquidated and all claims paid in accordance with the Code. Item 4.01.
+Changes in Registrant’s Certifying Accountant. On February 1, 2024, SingerLewak LLP, the Company’s independent registered public accounting firm, informed the Company of
+its decision to resign as auditors of the Company, effective immediately prior to the filing of the Petition. From the date of its engagement on June 14, 2023 through the
+date of its resignation, SingerLewak did not render an audit report on the Company’s financial statements for any period. During the fiscal year ended December 31, 2023,
+and the subsequent interim period through February 1, 2024, there were no: (1) disagreements (as defined in Item 304(a)(1)(iv) of Regulation S-K and the rela
+
+=== RECORD 4 of 100 ===
+id: 0001311486_2014-03-24
+name: Global Geophysical Services Inc
+8-K report date: 2014-03-24
+text:
+Item 1.03 Bankruptcy or Receivership. On March 25, 2014, Global Geophysical Services, Inc. (the “ Company ”) and certain of its subsidiaries, including Autoseis, Inc.;
+Global Geophysical EAME, Inc.; GGS International Holdings, Inc.; Accrete Monitoring, Inc.; and Autoseis Development Company (the Company and such subsidiaries,
+collectively, the “ Debtors ”) filed voluntary petitions for reorganization (the “ Voluntary Petitions ”) under Chapter 11 of the United States Bankruptcy Code (the “
+Bankruptcy Code ”), in the United States Bankruptcy Court for the Southern District of Texas, Corpus Christi Division (the “ Court ”). The filing by the Company is
+jointly administered under Case No. 14-20130 (the “ Case ”). The Debtors will continue to operate their business as “debtors in possession” under the jurisdiction of the
+Court and in accordance with the applicable provisions of the Bankruptcy Code and orders of the Court. In connection with filing the Voluntary Petitions, the Debtors
+filed motions seeking Court approval of a senior secured debtor-in-possession facility, as detailed in the commitment letter and term sheet (together, the “ DIP
+Commitment Documents ”), among the Company, as borrower, each of the direct and indirect domestic subsidiaries of the Company designated therein, as guarantors, certain
+holders (collectively, the “ Backstop Parties ”) of the Company’s 10 1/2% Senior Notes due 2017 (the “ Senior Notes ”) and Wilmington Trust, National Association, as
+administr
+
+=== RECORD 5 of 100 ===
+id: 0001431888_2015-05-01
+name: AVT, Inc.
+8-K report date: 2015-05-01
+text:
+Item 1.03. Bankruptcy or Receivership. On May 1, 2015 (the “Petition Date”), AVT, Inc. (the “Company”) filed a voluntary petition in the United States Bankruptcy Court
+for the Central District of California case number is 6:15-bk-14464 MW (the “Bankruptcy Court”) seeking relief under Chapter 11 of Title 11 of the United States Code (the
+“Bankruptcy Code”). The company continues to operate its business as “debtors-in-possession” under the jurisdiction of the Bankruptcy Court and in accordance with the
+applicable provisions of the Bankruptcy Code and orders of the Bankruptcy Court. The company will keep investors and the public informed of pertinent developments on a
+timely basis. Item 2.04. Triggering Events That Accelerate or Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement. The
+commencement of the Chapter 11 proceeding described in Item 1.03 above constitutes an event of default under numerous Company’s debt instruments. Item 7.01. Regulation FD
+Disclosure. Additional information on the Chapter 11 proceeding described in Item 1.03 may be obtained from the Bankruptcy Court. On May 4, 2015, the company issued a
+press release announcing the voluntary petition filed with the Bankruptcy Court. The press release is attached hereto as Exhibit 99.1 and incorporated herein by
+reference. The information in Item 7.01 of this Form 8-K is being furnished and shall not be deemed “filed” for purposes of Section 18 of the Securities Exchange Act
+
+=== RECORD 6 of 100 ===
+id: 0001573166_2019-04-09
+name: Jones Energy, Inc.
+8-K report date: 2019-04-09
+text:
+Item 1.03. Bankruptcy or Receivership. On April 14, 2019, the Debtors filed voluntary petitions for relief (the “Chapter 11 Cases”) under Chapter 11 of the Bankruptcy
+Code (the “Bankruptcy Code”) in the U.S. Bankruptcy Court for the Southern District of Texas (the “Bankruptcy Court”). The Debtors filed a motion with the Bankruptcy
+Court seeking to jointly administer the Chapter 11 Cases under the caption “In re: Jones Energy, Inc., et al.” Case No. 19-32112. No trustee has been appointed and the
+Company will continue to manage itself and its affiliates and operate their businesses as “debtors-in-possession” subject to the jurisdiction of the Bankruptcy Court and
+in accordance with the applicable provisions of the Bankruptcy Code and the orders of the Bankruptcy Court. The Company expects to continue its operations in the ordinary
+course of business during the pendency of the Chapter 11 Cases. To ensure ordinary course operations, the Debtors have filed motions seeking orders from the Bankruptcy
+Court approving a variety of “first day” motions. Item 2.04. Triggering Events that Accelerate or Increase a Direct Financial Obligation or an Obligation Under an Off-
+Balance Sheet Arrangement. The filing of the Chapter 11 Cases described above in Item 1.03 constitutes an event of default that accelerated the Company’s obligations
+under the following debt instruments (the “Debt Instruments”) as of such filing on April 14, 2019: · $450,000,000 in aggregate principal amount of the 9.25%
+
+=== RECORD 7 of 100 ===
+id: 0001884697_2023-02-20
+name: Starry Group Holdings, Inc.
+8-K report date: 2023-02-20
+text:
+Item 1.03 Bankruptcy or Receivership. Voluntary Petitions for Bankruptcy On February 20, 2023 (the “Petition Date”), Starry Group Holdings, Inc. (“Starry Group” or the
+“Company”) and those subsidiaries of the Company listed on Exhibit 99.1 (together with the Company, the “Debtors”) commenced voluntary chapter 11 proceedings under
+chapter 11 of title 11 of the United States Code (the “Bankruptcy Code”) in the United States Bankruptcy Court for the District of Delaware (the “Bankruptcy Court”). The
+Debtors have requested that the chapter 11 proceedings (the “Chapter 11 Cases”) be jointly administered under the caption In re Starry Group Holdings, Inc., et al. . The
+Debtors continue to operate their business as “debtors-in-possession” under the jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of
+the Bankruptcy Code and orders of the Bankruptcy Court. The Debtors are seeking approval of a variety of “first day” motions containing customary relief intended to
+ensure the Debtors’ ability to continue their ordinary course operations. Additional information about the Chapter 11 Cases, including access to Bankruptcy Court
+documents, is available online at http://www.kccllc.net/Starry, a website administered by Kurtzman Carson Consultants LLC, a third party bankruptcy claims and noticing
+agent. The information on this web site is not incorporated by reference into, and does not constitute part of, this Current Report on Form 8-K. Restructuring Suppo
+
+=== RECORD 8 of 100 ===
+id: 0001738177_2026-09-11
+name: Cambium Networks Corp  (CMBMF)
+8-K report date: 2026-09-11
+text:
+Item 1.03 Bankruptcy or Receivership. On September 14, 2026, the directors of Cambium Networks, Ltd (“CNL”), an indirect, wholly-owned subsidiary of Cambium Networks
+Corporation (the “Company”), filed a notice of appointment of administrators (the “Notice of Appointment”) in the High Court of Justice Business and Property Courts of
+England and Wales (the “UK Court”) in accordance with the requirement of Paragraph 29 of Schedule B1 to the Insolvency Act 1986 and rule 3.24 of the Insolvency (England
+and Wales) Rules 2016. Upon filing of the Notice of Appointment, the appointment of David Shambrook, Gordon Thomson, Joe Barry and James Woodhead of RSM UK Restructuring
+Advisory LLP as administrators (the “Administrators”) of CNL became effective. Although the Administrators will attempt to sell the Company’s assets, including some or
+all of the Company’s business lines, the Company anticipates that all of the remaining entities part of the CNL group will be wound up in locally administered processes.
+Item 2.05 Costs Associated with Exit or Disposal Activities. On September 11, 2026, the Company reduced its workforce by 260 employees globally, or 53.6% of the Company’s
+total global workforce, effective immediately. No severance payments were offered or made. At the time of filing this Current Report on Form 8-K, the Company is unable to
+determine estimates of amounts expected to be incurred in connection with these restructuring actions. Item 5.02 Departure of Directors or Certain
+
+=== RECORD 9 of 100 ===
+id: 0000920321_2018-02-01
+name: CENVEO, INC
+8-K report date: 2018-02-01
+text:
+Item 1.03 Bankruptcy or Receivership. On February 2, 2018, the Company, together with certain of its affiliates (collectively, the “Debtors”) filed voluntary petitions
+(the “Bankruptcy Petitions”) for relief under chapter 11 of title 11 of the United States Code, 11 U.S.C. §§ 101–1532 (the “Bankruptcy Code”) in the United States
+Bankruptcy Court for the Southern District of New York (the “Bankruptcy Court”). The Debtors have filed a motion with the Bankruptcy Court seeking joint administration of
+their chapter 11 cases (the “Chapter 11 Cases”) under the caption In re Cenveo, Inc., et al. Case No. 18-22178 (Bankr . S.D.N.Y ) . The Debtors will continue to operate
+their businesses as “debtors-in-possession” under the jurisdiction of the Bankruptcy Court and in accordance with applicable provisions of the Bankruptcy Code and orders
+of the Bankruptcy Court. The cases pending in the Bankruptcy Court concerning the Bankruptcy Petitions are referred to in this Current Report on Form 8-K as the “Chapter
+11 Cases.” In connection with the Bankruptcy Case, the Debtors filed a motion (the “ DIP Motion ”) seeking Bankruptcy Court approval in the form of an interim order (the
+“ Interim Order ”) and a final order (the “ Final Order ”) of debtor-in-possession financing in the form of the DIP Facilities described under Item 1.01 above. Item 2.03
+Creation of a Direct Financial Obligation or Obligation under an Off -Balance Sheet Arrangement of a Registrant. The information set forth in Item 1.
+
+=== RECORD 10 of 100 ===
+id: 0000830741_2013-09-12
+name: VHGI HOLDINGS, INC.
+8-K report date: 2013-09-12
+text:
+Item 1.03 Bankruptcy or Receivership. On September 23, 2013, due to the failure of Hassan Alshaban Principal and Al Rami Pure Al Rami Pure LLC to perform under the terms
+of the agreed upon renegotiated terms of the Equity Investment Agreement as described in Item 8.01 of this report, Lily Group Inc., a wholly-owned subsidiary of VHGI
+Holdings, Inc., filed a voluntarily petition for reorganization under Chapter 11 of the United States Bankruptcy Code in Bankruptcy Court for the Southern District of
+Indiana, case number: 13-81073-FJO-11. Lily Group, Inc. remains in possession of its assets and continues to operate its business as a debtor-in-possession under the
+jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of the Bankruptcy Code and the orders of the Bankruptcy Court. Item 2.04 Triggering
+Events That Accelerate or Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement. As a result of the filing of the Chapter 11
+petition described in Item 1.03 of this report, an event of default has occurred pursuant to the terms of the $13,000,000 Note Purchase Agreement between Lily Group Inc.
+and Platinum Partners Credit Opportunities Master Fund LP. VHGI Holdings, Inc. is also in default of all outstanding notes and obligations identified in the company’s 10k
+filed June 26, 2013. Item 8.01 Other Events. On September 12, 2013 Lily Group, Inc., a wholly-owned subsidiary of VHGI Holdings, Inc., notified Al Rami Pu
+
+=== RECORD 11 of 100 ===
+id: 0000778438_2016-05-10
+name: Berry Petroleum Company, LLC
+8-K report date: 2016-05-10
+text:
+Item 1.03 Bankruptcy or Receivership. As described above, on May 11, 2016, the Debtors filed the Bankruptcy Petitions in the Court seeking relief under the provisions of
+Chapter 11 of the Bankruptcy Code. The Debtors will continue to operate their businesses as “debtors-in-possession” under the jurisdiction of the Court and in accordance
+with the applicable provisions of the Bankruptcy Code and orders of the Court. Court filings and other information related to the Bankruptcy Petitions are available at a
+website administered by LINN Energy’s claims agent, Prime Clerk LLC, at https://cases.primeclerk.com/linn. The information set forth above in Item 1.01 of this Form 8-K
+is incorporated herein by reference. Item 2.04 Triggering Events that Accelerate or Increase a Direct Financial Obligation or an Obligation Under an Off-Balance Sheet
+Arrangement. The filing of the Bankruptcy Petitions described above in Item 1.03 constitutes an event of default that accelerated LINN Energy’s and the Company’s
+respective obligations under the following debt instruments (the “Debt Instruments”): • LINN Energy’s Sixth Amended and Restated Credit, dated as of April 24, 2013, by
+and among LINN Energy, the guarantors named therein, Wells Fargo Bank, National Association, as administrative agent, and each of the lenders party thereto, as amended
+from time to time; • LINN Energy’s 6.50% Senior Notes due May 2019, issued pursuant to the indenture, dated May 13, 2011, between LINN Energy, LINN Energy F
+
+=== RECORD 12 of 100 ===
+id: 0000745543_2015-12-11
+name: All State Properties Holdings, Inc.  (PBAJ)
+8-K report date: 2015-12-11
+text:
+holders. Item 1.02 Appointment of New Officer and Directors In accordance with the corporate bylaws and above acceptance of the resignation of Mr. Joseph A. Moretti the
+shareholders, Mr. Wayne Mower was appointed as Interim Chief Financial Officer and Director by Mr. Robert Kropf majority shareholder. Attached exhibit “B” is entire Board
+Resolution Regarding Appointment of New Officer & Director. Item 1.03 Material Changes of the Corporation Structure The companies Board of Directors has also resolved to
+authorize up to a 7,500 for 1 reverse stock split.  [ELSEWHERE IN THE FILING] ONFORMED SUBMISSION TYPE: 8-K PUBLIC DOCUMENT COUNT: 1 CONFORMED PERIOD OF REPORT: 20151211
+ITEM INFORMATION: Entry into a Material Definitive Agreement ITEM INFORMATION: Termination of a Material Definitive Agreement ITEM INFORMATION: Bankruptcy or Receivership
+FILED AS OF DATE: 20160104 DATE AS OF CHANGE: 20160104 FILER: COMPANY DATA: COMPANY CONFORMED NAME: All State Properties Holdings, Inc. CENTRAL INDEX KEY: 0000745543
+STANDARD INDUSTRIAL CLASSIFICATION: PHARMACEUTICAL PREPARATIONS [2834] IRS NUMBER: 320252180 STATE OF INCORPORATION: NV FISCAL YEAR END: 0630 FILING VALUES: FORM TYPE:
+8-K SEC ACT: 1934 Act SEC FILE NUMBER: 000-12895 FILM NUMBER: 161318527 BUSINESS ADDRESS: STREET 1: 2333 ALEXANDRIA DRIVE CITY: LEXINGTON STATE: KY ZIP: 40504 BUSINESS
+PHONE: 606-219-0176 MAIL ADDRESS: STREET 1: 2333 ALEXANDRIA DRIVE CITY: LEXINGTON STATE: KY ZIP: 40504 FORMER COMPANY: FORMER CONFORMED
+
+=== RECORD 13 of 100 ===
+id: 0001014052_2013-05-30
+name: Digerati Technologies, Inc.  (DTGI)
+8-K report date: 2013-05-30
+text:
+Item 1.03 Bankruptcy or Receivership. On May 30, 2013, Digerati Technologies, Inc. (the “Company”) filed a voluntary petition (the “Voluntary Petition”) in the United
+States Bankruptcy Court for the Southern District of Texas (the “Bankruptcy Court”) seeking relief under the provisions of Chapter 11 of the United States Bankruptcy Code
+(the “Bankruptcy Code”). With respect to the operations of the Company after filing, the existing board of directors and officers of the Company will continue to operate
+its business in the ordinary course as a “debtor-in-possession,” subject to the supervision of the Bankruptcy Court and in accordance with the applicable provisions of
+the Bankruptcy Code and the orders of the Bankruptcy Court. The Voluntary Petition did not include the Company’s operating subsidiaries. As a result, those subsidiaries
+will continue to operate in the normal course of business, allowing all customers and vendors to continue to transact business with the Company and its subsidiaries as in
+the past without any interruption. Item 2.04 Triggering Events that Accelerate or Increase a Direct Financial Obligation or an Obligation Under an Off-Balance Sheet
+Arrangement. Reference is made to the disclosure provided in response to Item 1.03 of this Current Report on Form 8-K with respect to the filing of the Voluntary Petition
+by the Company, which disclosure is incorporated herein by this reference. The filing of the Voluntary Petition by the Company constituted an event
+
+=== RECORD 14 of 100 ===
+id: 0001210618_2025-07-22
+name: SPI Energy Co., Ltd.  (SPIEF)
+8-K report date: 2025-07-22
+text:
+Item 1.03 Bankruptcy or Receivership. On July 22, 2025, SPI Energy Co., Ltd. (the "Company") was placed into Official Liquidation by Order of the Grand Court of the
+Cayman Islands (the “Cayman Court”). Graham Robinson and James Parkinson of Crowe Cayman Ltd., 94 Solaris Avenue, Camana Bay, Grand Cayman, PO Box 30851, KY1-1204, Cayman
+Islands, have been appointed Joint Official Liquidators (“JOLs”) of the Company from the date of liquidation. As such, the powers of the directors of the Company ceased
+at the date of the Order. A letter to the stakeholders is found as Exhibit 10.1. Trading of the Company’s ordinary shares has been suspended by the Nasdaq Stock Market
+LLC as of January 15, 2025. Pursuant to section 99 of the Cayman Islands Companies Act 2025 and Order 19, Rule 4 of the Cayman Islands Companies Winding Up Rules (2023
+Consolidation), acquisitions and disposals of the shares in a company subject to a winding up order are only permissible subject to the provision of a validation order
+from the Cayman Court, on request of a company’s liquidators. Consequently, by virtue of the JOLs’ appointment, no acquisition or disposal of the Company’s shares, from
+July 22, 2025, onward will be considered valid, unless otherwise agreed to by the JOLs and subsequently, sanctioned by Cayman Court. The JOLs advise that they are in the
+process of investigating the Company’s financial position and are not presently able to comment on its future prospects. Further disclosures will be mad
+
+=== RECORD 15 of 100 ===
+id: 0000758743_2017-02-10
+name: VIDEO DISPLAY CORP  (VIDE)
+8-K report date: 2017-02-10
+text:
+Item 1.03 Bankruptcy or Receivership On February 10, 2017 , Registrant’s wholly owned subsidiary, Lexel Imaging Systems, Inc, a Delaware corporation, which is based in
+Lexington, Kentucky (“Lexel”) filed a voluntary petition (the “Bankruptcy Petition” and the case commenced thereby, the “Chapter 11 Case”) under chapter 11 of title 11 of
+the United States Code (the “Bankruptcy Code”) in the United States Bankruptcy Court for the Eastern District of Kentucky, Lexington Division (the “Court”). The Lexel’s
+Chapter 11 Case is being administered under the caption Lexel Imaging Systems, Inc, a Delaware corporation, et al. (Case No. 17-50240). No trustee has been appointed, and
+the Debtor will continue to operate their business as “debtor in possession” under the jurisdiction of the Court and in accordance with the applicable provisions of the
+Bankruptcy Code and orders of the Court. Lexel expects to continue its operations without interruption during the pendency of the Chapter 11 Case. To assure ordinary
+course operations, Lexel is seeking approval from the Court for a variety of “first day” motions seeking various relief and authorizing the Debtor to maintain its
+operations in the ordinary course.
+
+=== RECORD 16 of 100 ===
+id: 0001443799_2011-11-16
+name: General Maritime Corp / MI
+8-K report date: 2011-11-16
+text:
+Item 1.03. Bankruptcy or Receivership. On November 17, 2011, as described in Item 1.01 above, the Debtors filed the Chapter 11 Cases under the Bankruptcy Code in the
+Bankruptcy Court. The Debtors will continue to operate their businesses in the ordinary course as “debtors-in-possession” under the jurisdiction of the Bankruptcy Court
+in accordance with the applicable provisions of the Bankruptcy Code and orders of the Bankruptcy Court. On November 17, 2011, the Company issued a press release relating
+to the foregoing, a copy of which is attached as Exhibit 99.1. Item 2.03. Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet
+Arrangement of the Registrant. On November 17, 2011, as described in Item 1.01 above, the Company, as Parent, the subsidiaries of the Company designated therein as
+guarantors, and GenMar Sub and GenMar Sub II, as the borrowers, entered into the DIP Facility. Item 2.04. Triggering Events That Accelerate or Increase a Direct Financial
+Obligation or an Obligation under an Off-Balance Sheet Arrangement. The filing of the Chapter 11 Cases described in Item 1.01 above on November 17, 2011 constituted an
+event of default with respect to each of the following debt instruments: ● the Oaktree Credit Facility, relating to approximately $214.5 million of principal and accrued
+and unpaid interest outstanding; ● the 2011 Credit Facility, relating to approximately $537.9 million of principal and accrued and unpaid interest outstanding; ●
+
+=== RECORD 17 of 100 ===
+id: 0001487920_2015-03-17
+name: USA Synthetic Fuel Corp
+8-K report date: 2015-03-17
+text:
+Item 1.03. Bankruptcy or Receivership. Chapter 11 Filing On March 17, 2015 (the “Petition Date”), USA Synthetic Fuel Corporation (the “Company”) and its wholly owned
+subsidiaries, Lima Energy Company (“LEC”) and Cleantech Corporation (collectively, the “Debtor Subsidiaries,” and together with the Company, the “Debtors”), filed
+voluntary petitions for relief under Chapter 11 of Title 11 of the United States Code (the “Bankruptcy Code”) in the United States Bankruptcy Court for the District of
+Delaware (the “Bankruptcy Court,” and the filings therein, the “Chapter 11 Filings”). The Chapter 11 cases are expected to be jointly administered under the caption “In
+re USA Synthetic Fuel Corporation, et. al. ” Case No. 15-10599 (MFW) (the “Chapter 11 Case”). The Debtors intend to promptly seek the necessary relief from the Bankruptcy
+Court to pay certain claims in accordance with their existing business terms, and intend to continue operating their businesses in the ordinary course, taking into
+account their status as debtors in possession, under the jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of the Bankruptcy Code and
+orders of the Bankruptcy Court. Asset Purchase Agreement On March 17, 2015, the Company, LEC (together, the “Sellers”) and Third Eye Capital Corporation (“TEC”)
+(collectively, “the Parties”) entered into an Asset Purchase Agreement (the “APA”), pursuant to which TEC agreed to acquire substantially all of the property, assets an
+
+=== RECORD 18 of 100 ===
+id: 0001432987_2016-07-26
+name: Atlas Resources Public #18-2008 (A) L.P.
+8-K report date: 2016-07-26
+text:
+Item 1.03. Bankruptcy or Receivership On July 27, 2016, Atlas Resource Partners, L.P. (“ARP”) and certain of its subsidiaries (collectively with ARP, the “Debtors”) filed
+voluntary petitions for relief under Chapter 11 of Title 11 of the United States Code (“Chapter 11”) in the United States Bankruptcy Court for the Southern District of
+New York (the “Bankruptcy Court,” and the cases commenced thereby, the “Chapter 11 Filings”). The Chapter 11 Filings are expected to be jointly administered under the
+caption In re: ATLAS RESOURCE PARTNERS, L.P., et al., and are further described in the Current Report on Form 8-K filed by ARP on July 27, 2016 (File Number 001-35317).
+The Debtors include Atlas Resources, LLC, which is the Managing General Partner (the “Managing General Partner”) of ATLAS RESOURCES PUBLIC #18-2008(A) L.P. (the
+“Partnership”). The Debtors intend to continue to operate their businesses as “debtors-in-possession” under the jurisdiction of the Bankruptcy Court and in accordance
+with the applicable provisions of Chapter 11 and the orders of the Bankruptcy Court. The Debtors expect to consummate the plan of reorganization and emerge from Chapter
+11 before the end of the third quarter of 2016. Item 5.03. Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year. Effective July 26, 2016, the Managing
+General Partner adopted Amendment No. 1 (the “Amendment”) to the Partnership’s Amended and Restated Certificate and Agreement of Limited Partnership (the “Pa
+
+=== RECORD 19 of 100 ===
+id: 0001477961_2012-11-09
+name: Latitude Solutions, Inc.
+8-K report date: 2012-11-09
+text:
+ITEM 1.03 BANKRUPTCY OR RECEIVERSHIP. BANKRUPTCY (a) On November 9, 2012, Latitude Solutions, Inc. ("the Company") filed for bankruptcy protection under the provisions of
+Chapter 7 of the United States Bankruptcy Code (the “Bankruptcy Filing”) in the United States Bankruptcy Court for the Northern District of Texas, Case No. 12-46295-7
+(the “Bankruptcy Court”). Effective as of the date of the Bankruptcy Filing, the Bankruptcy Court assumed jurisdiction and control of the Company. The Bankruptcy Court
+will name a receiver, trustee, fiscal agent or similar officer at a later date. The assets of the Company will be liquidated in accordance with federal bankruptcy code.
+ITEM 5.02 DEPARTURE OF DIRECTORS OR CERTAIN OFFICERS; ELECTION OF DIRECTORS; APPOINTMENT OF CERTAIN OFFICERS; COMPENSATORY ARRANGEMENTS OF CERTAIN OFFICERS . DEPARTURE OF
+DIRECTORS AND CERTAIN OFFICERS (a) On November 9, 2012 and concurrent with the Bankrupcty Filing, the employment of Mr. J.W. Rhea, IV, the Company’s Chief Executive
+Officer and Ken M. Link, the Company’s Secretary and Treasurer, terminated. Following the first meeting of creditors, the employment of Mr. James B. Smith, Company’s
+Chief Financial Officer will terminate and the Company will no longer have any employees. (b) On November 9, 2012 and concurrent with the Bankruptcy Filing, directors
+Michael H. Gustin, Ken M. Link, J.W. Rhea, IV, Jeffrey A. Wohler, and William S. Brennan resigned as members of the Company’s Board of Directors. The Compan
+
+=== RECORD 20 of 100 ===
+id: 0001549848_2020-07-07
+name: Hi-Crush Inc.
+8-K report date: 2020-07-07
+text:
+Item 1.03. Bankruptcy or Receivership. On July 12, 2020 (the “ Petition Date ”), the Debtors commenced the Chapter 11 Cases under the Bankruptcy Code in the United States
+Bankruptcy Court for the Southern District of Texas (the “ Bankruptcy Court ”). The Debtors have filed a motion with the Bankruptcy Court seeking to jointly administer
+the Chapter 11 Cases under the caption “ In re: Hi-Crush Inc., et al. ” The Debtors will continue to operate their businesses as “debtors-in-possession” under the
+jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of the Bankruptcy Code and orders of the Bankruptcy Court. The Chapter 11 Cases were
+filed in order to effect the Debtors’ joint Plan. Copies of the Plan and further information about the Chapter 11 Cases can be found at www.kccllc.net/hicrush. 4 Item
+2.04. Triggering Events That Accelerate or Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement. The commencement of the Chapter
+11 Cases constitutes an event of default that accelerated the obligations under the following of the Company’s debt instruments (collectively, the “ Debt Documents ”).
+Any efforts to enforce such payment obligations under the Debt Documents are automatically stayed as a result of the filing of the Chapter 11 Cases and the holders’
+rights of enforcement in respect of the Debt Documents are subject to the applicable provisions of the Bankruptcy Code. • Credit Agreement, dated as of Augu
+
+=== RECORD 21 of 100 ===
+id: 0001056087_2020-02-12
+name: MCCLATCHY CO
+8-K report date: 2020-02-12
+text:
+Item 1.03 Bankruptcy or Receivership. Voluntary Petition for Reorganization On February 13, 2020, the Company and certain of its subsidiaries (together with the Company,
+the “Debtors”) filed voluntary petitions (the “Chapter 11 Cases”) in the United States Bankruptcy Court for the Southern District of New York (the “Bankruptcy Court”)
+seeking relief under chapter 11 of title 11 of the United States Code (the “Bankruptcy Code”). The Company has requested joint administration of the Chapter 11 Cases
+under the caption In re: The McClatchy Company, et al ., Case No. 20-10418. The Company will continue to operate its business as debtor-in-possession under the
+jurisdiction of the Bankruptcy Court and in accordance with applicable provisions of the Bankruptcy Code and the orders of the Bankruptcy Court. The Company intends to
+continue to operate its businesses in the ordinary course during the pendency of the Chapter 11 Cases. To ensure continuation of ordinary course operations including
+maintenance of the Company’s employee wage and benefit programs, the Company filed customary “first day” motions with the Bankruptcy Court. Debtor-In-Possession Financing
+To ensure access to sufficient liquidity throughout the Chapter 11 Cases, the Debtors filed a motion seeking authority to execute, enter into and perform under a proposed
+Debtor-in-Possession Credit Agreement (the “DIP Credit Agreement”) among Encina Business Credit, LLC (“EBC”), as administrative agent for each member of the Lend
+
+=== RECORD 22 of 100 ===
+id: 0001613011_2016-05-18
+name: Code Rebel Corp
+8-K report date: 2016-05-18
+text:
+ITEM 1.03 BANKRUPTCY OR RECEIVERSHIP On May 18, 2016, Code Rebel Corporation (the “Company”) commenced a bankruptcy case (the “Chapter 7 Case”) by filing a voluntary
+petition for relief under the provisions of chapter 7 of title 11 of the United States Code, 11 U.S.C. §§ 101 et seq. (the “Code”) in the United States Bankruptcy Court
+for the District of Delaware (the “Bankruptcy Court”). As a result of the filing of the Chapter 7 Case, a Chapter 7 trustee will be appointed by the Bankruptcy Court and
+will assume control of the Company. The assets of the Company will be liquidated in accordance with the Code. The Company’s board of directors, after spending
+considerable time and effort attempting to pursue and complete strategic alternatives to finance, restructure or sell the Company and not being successful, concluded that
+no viable options remained for continuing operations, and that the Chapter 7 case is the only alternative available. I tem 5.02. DEPARTURE OF DIRECTORS OR CERTAIN
+OFFICERS; ELECTION OF DIRECTORS; APPOINTMENT OF CERTAIN OFFICERS; COMPENSATORY ARRANGEMENTS OF CERTAIN OFFICERS. Each of the directors of the Company: Arben Kryeziu,
+Volodymyr Bykov, James Canton, Ph.D. and David Dwelle, are resigning from the Company’s board of directors effective after the filing of the Chapter 7 Case and on the
+date hereof. The resignations are not the result of any disagreement with the Company regarding the Company’s operations, policies, or practices, but are due to the fili
+
+=== RECORD 23 of 100 ===
+id: 0001282648_2019-08-07
+name: HALCON RESOURCES CORP  (BATL)
+8-K report date: 2019-08-07
+text:
+Item 1.03 Bankruptcy or Receivership. Chapter 11 Filing On August 7, 2019, Halcón Resources Corporation (the “ Company ”) and all of its subsidiaries (collectively, with
+the Company, the “ Debtors ”) filed voluntary petitions for relief (the “ Chapter 11 Cases ”) under chapter 11 of title 11 of the United States Code (the “ Bankruptcy
+Code ”) in the United States Bankruptcy Court for the Southern District of Texas (the “ Bankruptcy Court ”). The Chapter 11 Cases were filed in order to effect the
+Debtors’ previously disclosed prepackaged plan of reorganization (the “ Plan ”). The Debtors have filed a motion with the Bankruptcy Court seeking to jointly administer
+the Chapter 11 Cases under the caption In re Halcón Resources Corporation, et al. The Debtors will continue to operate their businesses and manage their properties as
+debtors in possession during the Chapter 11 Cases. To ensure their ability to continue operating in the ordinary course of business, the Debtors have filed with the
+Bankruptcy Court motions seeking a variety of “first-day” relief, including authority to obtain debtor-in-possession financing. Subject to the approval of the Bankruptcy
+Court, the Plan is expected to be consummated within approximately 60 days. A summary of the key features of the Plan was included in Item 1.01 of the Company’s Current
+Report on Form 8-K filed on August 5, 2019. That summary does not purport to be complete and is qualified in its entirety by reference to (1) the Plan, a copy
+
+=== RECORD 24 of 100 ===
+id: 0001586988_2018-04-27
+name: CSA HOLDINGS INC.
+8-K report date: 2018-04-27
+text:
+Item 1.03 Bankruptcy On April 27th, 2018, the Board of Directors of CSA directed, instructed and authorized Tom Siciliano, President of CSA to instruct the company’s
+bankruptcy counsel to prepare such documents and papers as may be necessary to place the company in chapter 7 bankruptcy, to execute such documents and instruct that they
+be filed, and to prosecute and pursue such bankruptcy petition as may be necessary to obtain a bankruptcy discharge order. SIGNATURES In accordance with Section 13 or
+15(d) of the Securities Exchange Act of 1934, as amended, the registrant caused this report to be signed on its behalf by the undersigned, thereunto duly authorized. CSA
+Holdings Inc. Date: April 30, 2018 By: /s/ Thomas Siciliano Thomas Siciliano President
+
+=== RECORD 25 of 100 ===
+id: 0001655020_2020-06-14
+name: Extraction Oil & Gas, Inc.
+8-K report date: 2020-06-14
+text:
+Item 1.03 Bankruptcy or Receivership. On June 14, 2020 (the “Petition Date”), Extraction Oil & Gas, Inc. (“Extraction”) and certain of its wholly-owned subsidiaries
+(collectively, the “Company”), filed voluntary petitions for relief under chapter 11 of title 11 of the United States Code (the “Bankruptcy Code”) in the United States
+Bankruptcy Court for the District of Delaware (the “Bankruptcy Court”). The Company has filed a motion with the Bankruptcy Court seeking joint administration of the
+chapter 11 cases under the caption In re Extraction Oil & Gas, Inc., et al. (the “Chapter 11 Cases”). The Company continues to operate its businesses and manage its
+properties as “debtors-in-possession” under the jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of the Bankruptcy Code and orders of
+the Bankruptcy Court. To ensure the Company’s ability to continue operating in the ordinary course of business and minimize the effect of the Restructuring (as defined
+below) on the Company’s customers and employees, the Company filed motions with the Bankruptcy Court seeking a variety of “first day” relief, including the authority to
+pay employee wages and benefits, to pay certain vendors and suppliers for goods and services provided both before and after the Petition Date, and other customary
+operational and financing relief. Item 1.01. Entry into a Material Definitive Agreement. Restructuring Support Agreement On June 14, 2020, the Company entered into a
+
+=== RECORD 26 of 100 ===
+id: 0001476170_2017-04-12
+name: Unilife Corp
+8-K report date: 2017-04-12
+text:
+Item 1.03. Bankruptcy or Receivership. Filing for Creditor Protection On April 12, 2017 (the “Petition Date”), Unilife Corporation (“Unilife”) and its U.S. subsidiaries
+(together with Unilife, the “Debtors”) filed voluntary petitions in the United States Bankruptcy Court for the District of Delaware (the “Court”) for relief under Chapter
+11 (“Chapter 11”) of the United States Bankruptcy Code, as amended (the “Bankruptcy Code”). The Debtors have requested that the Chapter 11 cases be jointly administered
+under the caption “In re: Unilife Corporation, et al. ” (the “Chapter 11 Cases”). The Debtors continue to operate their business as “debtors-in-possession” under the
+jurisdiction of the Court and in accordance with the applicable provisions of the Bankruptcy Code and orders of the Court. Unilife and its subsidiaries are referred to
+herein as the “Company.” The Debtors intend to promptly seek the necessary relief from the Court to insure a smooth transition into Chapter 11 and to continue operating
+their businesses in the ordinary course under the jurisdiction of the Court and in accordance with the applicable provisions of the Bankruptcy Code and orders of the
+Court. Restructuring and Section 363 Sale Process The Debtors will pursue a competitive process pursuant to bidding procedures to be approved by the Court, seeking
+qualified bids for a sale at auction of all or substantially all of the Debtors’ assets pursuant to Section 363 of the Bankruptcy Code (the “Sale”) while at t
+
+=== RECORD 27 of 100 ===
+id: 0001783875_2025-06-09
+name: 4Front Ventures Corp.  (FFNTF)
+8-K report date: 2025-06-09
+text:
+Item 1.03. Bankruptcy or Receivership. On June 9, 2025, 4Front Ventures Corp. made an assignment pursuant to the Canadian Bankruptcy and Insolvency Act. The proceeding,
+titled In the Matter of the Bankruptcy of 4Front Ventures Corp. , case number 11-3233771, was filed in the District of British Columbia, Vancouver Division. On June 10,
+2025, B. Riley Farber Inc. was appointed trustee over the Company’s assets.
+
+=== RECORD 28 of 100 ===
+id: 0000006885_2020-05-10
+name: STAGE STORES INC
+8-K report date: 2020-05-10
+text:
+Item 1.03. Bankruptcy or Receivership. On May 10, 2020, Stage Stores, Inc. (the “ Company ”) and Specialty Retailers, Inc. (collectively, the “ Debtors ”) filed voluntary
+petitions (the “ Bankruptcy Petitions ”) for reorganization under Chapter 11 of the United States Bankruptcy Code (the “ Bankruptcy Code ”) in the United States
+Bankruptcy Court for the Southern District of Texas, Houston Division (the “ Bankruptcy Court ”). The Debtors’ Bankruptcy Petitions are jointly administered under the
+caption In re: Stage Stores, Inc., et al. The Company will simultaneously initiate an orderly wind-down of operations and solicit bids for a going concern sale of the
+business or any of its assets. The Company will terminate the wind-down of operations at locations with respect to which a viable going-concern bid is received. The
+Debtors will continue to operate their businesses as “debtors-in-possession” under the jurisdiction of the Bankruptcy Court and in accordance with the applicable
+provisions of the Bankruptcy Code and orders of the Bankruptcy Court. To maintain and continue uninterrupted ordinary course operations during the Bankruptcy Petition
+proceedings, the Debtors have filed a variety of “first day” motions seeking approval from the Bankruptcy Court for various forms of customary relief. These motions are
+designed primarily to minimize the effect of bankruptcy on the Company’s operations, customers and employees. Bankruptcy Court filings and other information related to
+the
+
+=== RECORD 29 of 100 ===
+id: 0001505497_2020-03-16
+name: BioRestorative Therapies, Inc.  (BRTX)
+8-K report date: 2020-03-16
+text:
+Item 1.03 Bankruptcy or Receivership. Chapter 11 Filing On March 20, 2020 (the “ Petition Date ”), the Company filed a voluntary petition commencing a case under chapter
+11 of title 11 of the U.S. Code (the “ Bankruptcy Code ”) in the United States Bankruptcy Court for the Eastern District of New York (the “ Bankruptcy Court ”). The
+Company’s chapter 11 case (the “ Chapter 11 Case ”) is being administered under the caption , In re: BioRestorative Therapies, Inc. , Case No. 8-20-71757 . The Company
+will continue to operate its business as a “debtor-in-possession” under the jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of the
+Bankruptcy Code and orders of the Bankruptcy Court. Senior “Debtor-in-Possession” Financing In connection with the Chapter 11 Case, the Company will be filing a motion
+(the “ DIP Motion ”) seeking, among other things, interim and final approval of postpetition, debtor-in-possession financing (the “ DIP Financing ”) on the terms and
+conditions set forth in the DIP Loan and Security Agreement (the “ DIP Loan Agreement ”), dated as of March 19, 2020, by and between the Company and Phoenix Cell Group
+Holdings LLC (the “ DIP Lender ”). The DIP Loan Agreement provides for a senior secured superpriority debtor-in-possession credit facility of $2,775,628 (including a
+rollup of existing loans of approximately $1,351,355) (the “ DIP Facility ”), of which $750,000 will be available following entry of the Interim DIP Order (defi
+
+=== RECORD 30 of 100 ===
+id: 0001594590_2016-02-14
+name: PARAGON OFFSHORE PLC
+8-K report date: 2016-02-14
+text:
+Item 1.03 Bankruptcy or Receivership. Commencement of Bankruptcy Cases On February 14, 2016, Paragon Offshore plc (the “ Company ”) and its subsidiaries listed on Exhibit
+99.1 hereto (such subsidiaries, together with the Company, the “ Debtors ”), which is incorporated herein by reference, filed voluntary petitions for relief
+(collectively, the “ Petitions ” and, the cases commenced thereby, the “ Bankruptcy Cases ”) under chapter 11 of the United States Bankruptcy Code (the “ Bankruptcy Code
+”) in the United States Bankruptcy Court for the District of Delaware (the “ Bankruptcy Court ”). The Debtors have filed a motion with the Bankruptcy Court seeking to
+jointly administer the Bankruptcy Cases under the caption In re Paragon Offshore plc, et al. No trustee has been appointed and the Company will continue to operate itself
+and its subsidiaries as “debtors in possession” under the jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of the Bankruptcy Code and
+the orders of the Bankruptcy Court. To assure ordinary course operations, the Company is seeking approval from the Bankruptcy Court for a variety of “first day” motions,
+including authority to maintain bank accounts and other customary relief. As previously reported, the Company entered into a plan support agreement (the “ PSA ”) with
+respect to the terms of its chapter 11 plan of reorganization with certain holders of its 6.75% senior unsecured notes maturing July 2022, 7.25% senior unse [ELSEWHERE IN
+THE FILING] 361-16-052794.txt : 20160216 0001140361-16-052794.hdr.sgml : 20160215 20160216121410 ACCESSION NUMBER: 0001140361-16-052794 CONFORMED SUBMISSION TYPE: 8-K
+PUBLIC DOCUMENT COUNT: 10 CONFORMED PERIOD OF REPORT: 20160214 ITEM INFORMATION: Bankruptcy or Receivership ITEM INFORMATION: Triggering Events That Accelerate or
+Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement ITEM INFORMATION: Regulation FD Disclosure ITEM INFORMATION: Financial
+Statements and Exhibits FILED AS OF DATE: 20160216 DATE AS OF CHANGE: 20160216 FILER: COMPANY DATA: COMPANY CONFORMED NAME: PARAGON OFFSHORE PLC CENTRAL INDEX KEY:
+0001594590 STANDARD INDUSTRIAL CLASSIFICATION: DRILLING OIL & GAS WELLS [1381] IRS NUMBER: 981146017 STATE OF INCORPORATION: X0 FISCAL YEAR END: 1231 FILING VALUES: FORM
+TYPE: 8-K SEC ACT: 1934 Act SEC FILE NUMBER: 001-36465 FILM NUMBER: 161425260 BUSI
+
+=== RECORD 31 of 100 ===
+id: 0001833908_2022-10-14
+name: Alfi, Inc.  (ALFIQ)
+8-K report date: 2022-10-14
+text:
+Item 1.03 Bankruptcy or Receivership On October 14, 2022, after considering all strategic alternatives, Alfi, Inc. (the “Company”) ceased operations and filed a voluntary
+petition for relief under provisions of Chapter 7 of Title 11 of the United States Code (the “Bankruptcy Code”) in the United States Bankruptcy Court for the District of
+Delaware. A Chapter 7 trustee will be appointed by the Bankruptcy Court and will assume control over the assets and liabilities of the Company, effectively eliminating
+the authority and powers of the Board of Directors of the Company and its executive officers to act on behalf of the Company. The assets of the Company will be liquidated
+and claims paid in accordance with the Bankruptcy Code.
+
+=== RECORD 32 of 100 ===
+id: 0001739426_2023-10-12
+name: RVL Pharmaceuticals plc  (RVLPQ)
+8-K report date: 2023-10-12
+text:
+Item 1.03 Bankruptcy or Receivership. Voluntary Petition for Bankruptcy On October 12, 2023 (the “Petition Date”), RevitaLid Pharmaceutical Corp, RVL Pharmaceuticals,
+Inc. and RVL Pharmacy, LLC (the “Debtors”), each an indirect subsidiary of RVL Pharmaceuticals plc ( “RVL PLC”), filed voluntary petitions (Case No. 23-11704 (BLS)) (the
+“Chapter 11 Cases”) for relief under Chapter 11 of title 11 of the United States Code (the “Bankruptcy Code”) in the United States Bankruptcy Court for the District of
+Delaware (the “Bankruptcy Court”). RVL PLC and its subsidiaries other than the Debtors were not included in the Chapter 11 Cases. The Debtors have sought approval of a
+variety of “first day” motions containing customary relief intended to enable the Debtors to continue ordinary course operations during the Chapter 11 Cases. The Debtors
+continue to operate their businesses as a “debtor-in-possession” under the jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of the
+Bankruptcy Code and orders of the Bankruptcy Court. RVL PLC is expected to commence a wind-down of any remaining operations of RVL PLC and its subsidiaries other than the
+Debtors. All of RVL PLC’s outstanding ordinary shares, $0.01 nominal value per share (the “Ordinary Shares”), are expected to be cancelled upon completion of its wind-
+down, anticipated to be completed during the year ended December 31, 2024, likely resulting in no recovery to any holders of Ordinary Shares. Additiona
+
+=== RECORD 33 of 100 ===
+id: 0001022646_2020-05-12
+name: ULTRA PETROLEUM CORP
+8-K report date: 2020-05-12
+text:
+Item 1.03. Bankruptcy or Receivership. Proposed Joint Prepackaged Chapter 11 Plan of Reorganization On May 14, 2020 (the “Petition Date”), Ultra Petroleum Corp. (the
+“Company”) and certain of its subsidiaries, including Ultra Resources, Inc. (“Ultra Resources”), Keystone Gas Gathering, LLC, Ultra Wyoming, LLC, Ultra Wyoming LGS, LLC,
+UPL Pinedale, LLC, UP Energy Corporation (“UPE”) and UPL Three Rivers Holdings, LLC (collectively, the “Filing Subsidiaries” and, together with the Company, the
+“Debtors”), filed voluntary petitions (the “Bankruptcy Petitions”) for reorganization under chapter 11 of the United States Bankruptcy Code (“Chapter 11”) in the United
+States Bankruptcy Court for the Southern District of Texas, Houston Division (the “Court”). The Debtors have filed a motion with the Court seeking joint administration of
+their Chapter 11 cases under the caption In re Ultra Petroleum Corp., et al., Case No. 20-32631 (collectively, the “Chapter 11 Cases”). The Debtors will continue to
+operate their businesses as “debtors-in-possession” under the jurisdiction of the Court and in accordance with the applicable provisions of the United States Bankruptcy
+Code and orders of the Court. On the Petition Date, the Debtors filed a number of motions with the Court generally designed to stabilize their operations and facilitate
+the Debtors’ transition into Chapter 11. Certain of these motions seek authority from the Court for the Debtors to make payments upon, or otherwise honor, certa
+
+=== RECORD 34 of 100 ===
+id: 0001407703_2018-03-28
+name: FirstEnergy Solutions Corp.
+8-K report date: 2018-03-28
+text:
+Item 1.03 Bankruptcy or Receivership. Chapter 11 Filing On March 31, 2018, FirstEnergy Solutions Corp. (“FES”), a wholly owned subsidiary of FirstEnergy Corp. (“FE”),
+five of FES’ wholly-owned subsidiaries (FirstEnergy Generation, LLC (“FG”), FirstEnergy Nuclear Generation, LLC (“NG”), FE Aircraft Leasing Corp., Norton Energy Storage
+L.L.C. and FirstEnergy Generation Mansfield Unit 1 Corp.) and FirstEnergy Nuclear Operating Company (“FENOC”) (collectively, the “Debtor Entities”), filed voluntary
+petitions for relief (the “Chapter 11 Cases”) under chapter 11 of Title 11 of the United States Code (the “Bankruptcy Code”) in the United States Bankruptcy Court for the
+Northern District of Ohio, Eastern Division (the “Bankruptcy Court”). The Debtor Entities have requested that the Chapter 11 Cases be jointly administered under the
+caption FirstEnergy Solutions Corp., et al., Case No. 18-50757. The Debtor Entities will continue to operate their businesses as “debtors-in-possession” under the
+jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of the Bankruptcy Code and orders of the Bankruptcy Court. In order to assure
+ordinary course operations, the Debtor Entities are seeking approval from the Bankruptcy Court for a variety of “first day” motions, including authority to pay employees
+and vendors in the ordinary course, authority to maintain bank accounts, and other customary relief. No assurance can be given that these motions will be granted. Rel
+
+=== RECORD 35 of 100 ===
+id: 0000922358_2021-01-08
+name: FERRELLGAS PARTNERS L P  (FGPR, FGPRB)
+8-K report date: 2021-01-08
+text:
+Item 1.03 Bankruptcy or Receivership. On January 11, 2021, the Company and Ferrellgas Partners Finance Corp. (“Partners Finance” and, together with the Company, the
+“Holdco Entities”) filed voluntary petitions for relief (the “Chapter 11 Cases”) under chapter 11 of title 11 of the United States Code (the “Bankruptcy Code”) in the
+United States Bankruptcy Court for the District of Delaware (the “Bankruptcy Court”). The Holdco Entities’ Chapter 11 Cases are being jointly administered under the
+caption and case numbers, In re: Ferrellgas Partners, L.P. and Ferrellgas Partners Finance Corp. , Chapter 11 Case Nos. 21-10020 and 21-10021. As previously disclosed,
+the Holdco Entities are in the process of soliciting votes from (i) holders of the 8.625% Senior Notes due 2020 co-issued by the Holdco Entities (the “2020 Notes”) and
+(ii) holders of the Company’s existing common units (the “Existing Common Units”) on a pre-packaged joint plan of reorganization under the Bankruptcy Code (the “Plan”),
+which remains subject to the approval of the Bankruptcy Court. The Holdco Entities plan to continue to operate their businesses as “debtors-in-possession” under the
+jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of the Bankruptcy Code and order of the Bankruptcy Court. Item 2.03 Creation of a
+Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant. The information set forth above under Item 1.03 of this Current
+
+=== RECORD 36 of 100 ===
+id: 0000073605_2017-05-22
+name: OAKRIDGE HOLDINGS INC
+8-K report date: 2017-05-22
+text:
+Item 1.03. Bankruptcy or Receivership. On May 22, 2017 (the “Petition Date”), Oakridge Financial, Inc. and Stinar (together with the Company, the “Debtors”) filed
+voluntary petitions in the United States Bankruptcy Court for the District of Minnesota (the “Bankruptcy Court”) seeking relief under Chapter 11 of Title 11 of the United
+States Code (the “Bankruptcy Code”). The Chapter 11 Cases are being administered under the captions “In re Oakridge Financial, Inc.,” Case No. 17-31669 and In re Stinar
+HG, Inc., dba Stinar Corporation Case No. 17-341670 (the “Chapter 11 Cases”).. The Debtors continue to operate their businesses and manage their properties as “debtors-
+in-possession” under the jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of the Bankruptcy Code and orders of the Bankruptcy Court.
+DIP Loan Agreement In connection with the Chapter 11 Cases, the Debtors filed motions seeking Bankruptcy Court approval of debtor-in-possession financing on the terms set
+forth in that certain Debtor-In-Possession Loan Agreement, dated as of May 22, 2017 (the “DIP Loan Agreement”), by and among the Debtors and Krukeberg Industries, LLC, as
+Lender. Pursuant to the terms of the DIP Loan Agreement, the Lender has agreed to loan Stinar an aggregate principal amount of not more than $325,000. Not more than
+$100,000 of the aggregate amount may be borrowed under the DIP Loan Agreement during the period from the Petition Date to May 31, 2017. Advances under t
+
+=== RECORD 37 of 100 ===
+id: 0000075439_2018-12-27
+name: Medite Cancer Diagnostics, Inc.
+8-K report date: 2018-12-27
+text:
+Item 1.03 Bankruptcy or Receivership On December 27, 2018, MEDITE GMBH {“Debtor”), a wholly owned subsidiary of MEDITE Cancer Diagnostics, Inc. (the “Company”), and
+located in Burgdorf, Germany, filed, as Debtor, a voluntary petition for bankruptcy protection in the District Court, Gifhorn, Germany, Reference Number 35IN221-18. Dr.
+Immo Hamer v. Valtier has been appointed Trustee in Bankruptcy. The bankruptcy filing is for re-organization and shall be adjudicated under the bankruptcy laws of the
+Republic of Germany. Most of Debtor’s filings with the Bankruptcy Court will be available at the public offices of the Gifhorn District Court at Amtsgericht Gifhorn, Am
+Schlossgarten 4, 38518 Gifhorn, Germany or the District Court’s website ( https://www.amtsgericht-gifhorn.niedersachsen.de/startseite/ ). The Debtor nor the Company
+undertake no obligation to make any further public announcement with respect to the documents filed with the Bankruptcy Court or any matters referred to therein.
+
+=== RECORD 38 of 100 ===
+id: 0001556739_2013-04-29
+name: DEX MEDIA, INC.  (THRY)
+8-K report date: 2013-04-29
+text:
+Item 1.03 Bankruptcy or Receivership. As set forth in the Introduction section of this Current Report on Form 8-K, on April 29, 2013, the Bankruptcy Court entered an
+order confirming the Dex One Prepackaged Plan. General; Claims and Interests The Dex One Prepackaged Plan provides for the discharge of claims and interests primarily
+through the (1) issuance of shares of Dex Media common stock to Dex One’s stockholders, (2) entry into the Dex One Amended and Restated Credit Facilities and (3) payment
+of cash. Specifically, holders of Dex One common stock received shares of Dex Media common stock as further described in Item 3.03 below. Holders of allowed claims under
+Dex One’s pre-existing senior secured credit facilities received a portion of the loans under the Dex One Amended and Restated Credit Facilities. Holders of allowed
+general unsecured claims will be paid in full in cash in the ordinary course of business. Intercompany interests are left unaltered. Holders of allowed administrative
+claims, allowed secured tax claims, allowed other secured claims, allowed priority tax claims, allowed other priority claims and allowed professional claims will be paid
+in full in cash in the ordinary course of business from cash on hand and from Dex Media’s existing assets, or reinstated, as applicable. Assets and Liabilities As of
+March 31, 2013, the total assets of Dex One were approximately $2,658,817,000 and the total liabilities of Dex One were approximately $2,676,529,000. The above
+
+=== RECORD 39 of 100 ===
+id: 0001393631_2015-01-16
+name: Xhibit Corp.
+8-K report date: 2015-01-16
+text:
+Item 1.03 Bankruptcy or Receivership. On January 22, 2015, Xhibit Corp. ("Xhibit" or the "Company"), and its wholly-owned subsidiaries, SkyMall, LLC, Xhibit Interactive,
+LLC; FlyReply Corp.; SHC Parent Corp.; SpyFire Interactive, LLC; Stacked Digital, LLC; and SkyMall Interests, LLC (collectively with the Company, the “Debtors”), filed
+voluntary petitions for relief (the “Bankruptcy Filing”) under Chapter 11 of the United States Bankruptcy Code (the “Bankruptcy Code”) in the United States Bankruptcy
+Court for the District of Arizona (the “Bankruptcy Court,”). The Debtors' Chapter 11 cases (collectively, the "Bankruptcy Cases") are expected to be jointly administered
+under the caption “In re: SkyMall, LLC, et al.,” Case No. 2:15-00679-BKM. The Debtors intend to promptly seek the necessary relief from the Bankruptcy Court to pay
+certain claims of employees and certain other claims to allow their business to continue under the direction of the Debtors as “debtors-in-possession” under the
+jurisdiction of the Bankruptcy Court, and in accordance with the applicable provisions of the Bankruptcy Code and the orders of the Bankruptcy Court. The Debtors also
+intend to promptly seek approval from the Bankruptcy Court for a sale process to sell the SkyMall online retail business and substantially all other assets. The Debtors
+have engaged CohnReznick Capital Market Securities, LLC to advise regarding the sale, subject to approval of the Bankruptcy Court. Cautionary Statements The Company
+
+=== RECORD 40 of 100 ===
+id: 0001020448_2013-04-03
+name: IMPERIAL PETROLEUM RECOVERY CORP
+8-K report date: 2013-04-03
+text:
+Item 1.03 Bankruptcy or Receivership. (a) If a receiver, fiscal agent or similar officer has been appointed for a registrant or its parent, in a proceeding under the U.S.
+Bankruptcy Code or in any other proceeding under state or federal law in which a court or governmental authority has assumed jurisdiction over substantially all of the
+assets or business of the registrant or its parent, or if such jurisdiction has been assumed by leaving the existing directors and officers in possession but subject to
+the supervision and orders of a court or governmental authority, disclose the following information: (1) the name or other identification of the proceeding; Case No.
+13-30466; I n re: Imperial Petroleum Recovery Corporation (Chapter 11) ; In the United States Bankruptcy Court for the Southern District of Texas, Houston Division (2)
+the identity of the court or governmental authority; The United States Bankruptcy Court for the Southern District of Texas, Houston Division (3) the date that
+jurisdiction was assumed; and The Bankruptcy Court entered an Order for Relief on April 3, 2013. (4) the identity of the receiver, fiscal agent or similar officer and the
+date of his or her appointment. Upon entry of the Order for Relief, the case was immediately converted from an involuntary chapter 7 to a chapter 11 reorganization case.
+No trustee has been appointed, nor has a motion to appoint a trustee been filed. Debtor is acting as debtor-in-possession and is managing and operating the bu
+
+=== RECORD 41 of 100 ===
+id: 0001287151_2010-03-30
+name: XERIUM TECHNOLOGIES INC
+8-K report date: 2010-03-30
+text:
+Item 1.03. Bankruptcy or Receivership. On March 30, 2010 (the “Commencement Date”), Xerium Technologies, Inc. (the “Company”) and certain of its subsidiaries (together
+with the Company, the “Debtors”) filed voluntary petitions for relief under Chapter 11 of Title 11 of the United States Code (the “Bankruptcy Code”) in the United States
+Bankruptcy Court for the District of Delaware (the “Bankruptcy Court”, and the filing therein, the “Chapter 11 Filing”). The Chapter 11 cases are being jointly
+administered under the caption “In re Xerium Technologies, Inc. et al .” Case No. 10-11031. The Debtors will continue to manage their properties and operate their
+businesses as “debtors-in-possession” under the jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of the Bankruptcy Code and the
+orders of the Bankruptcy Court. A copy of the press release, dated March 30, 2010, announcing the Chapter 11 Filing is attached hereto as Exhibit 99.1 and is incorporated
+herein by reference. The Chapter 11 Filing was made with a “pre-arranged” restructuring plan with the support of the Company’s lenders. The lenders agreed in principle to
+support the terms of the proposed joint prepackaged plan of reorganization (the “Plan”) that embodies the restructuring, which Plan was filed with the Bankruptcy Court
+and a copy of which is available on the Company’s case administration website located at www.xeriuminfo.com. The Plan, among other things, provides that approximate
+
+=== RECORD 42 of 100 ===
+id: 0001640265_2023-12-08
+name: GPB Holdings II, LP
+8-K report date: 2023-12-08
+text:
+Item 1.03 Bankruptcy or Receivership. On February 11, 2021, in Securities and Exchange Commission v. GPB Capital Holdings, LLC; Ascendant Capital, LLC; Ascendant
+Alternative Strategies, LLC; David Gentile; Jeffrey Schneider; and Jeffrey Lash (the “SEC Action”), the United States District Court for the Eastern District of New York
+(the “EDNY Court”) appointed, upon consent of the Securities and Exchange Commission (the “SEC”) and GPB Capital Holdings, LLC (“GPB CH”), Joseph T. Gardemal III as
+independent monitor over GPB CH (the “Monitorship”). On June 13, 2022, the SEC filed by Order to Show Cause in the SEC Action an application to (i) convert the
+Monitorship to a receivership, and appoint Mr. Gardemal as receiver; and (ii) impose a litigation injunction on cases filed against GPB CH and GPB Holdings II, LP (the
+“Partnership”), amongst others (the “Receivership Application”). The Receivership Application was filed with the EDNY Court with consent of GPB CH’s management. On
+December 8, 2023, the EDNY Court entered an order that (i) the Monitorship be converted to a receivership over GPB CH and related entities (the “Receivership Entities”),
+including the Partnership, and (ii) a litigation injunction be entered (the “Receivership Order”). Effective the same date, the EDNY Court took exclusive jurisdiction and
+possession of all of the assets of the Receivership Entities, together with all proceeds thereof (collectively, the “Receivership Assets”). Mr. Gardemal (hereinafter, the
+
+=== RECORD 43 of 100 ===
+id: 0001582054_2016-01-13
+name: MILLENNIUM HEALTHCARE INC.
+8-K report date: 2016-01-13
+text:
+Item 1.03 Bankruptcy or Receivership On February 8, 2016, Gemini Master Fund LTD, SCS Tactical Allocation Fund, Joe Giamichael/Dimitry Shapiro, Stacy L. Giunta Revocable
+Trust and Redwood Fund III LTD (“Petitioning Creditors”) filed a Notice of Involuntary Bankruptcy Case in the United States Bankruptcy Court Eastern District of New York
+(Case 8-16-70504) against the Company seeking relief under Chapter 7 of the United States Bankruptcy Code with respect to the Company’s indebtedness to the Petitioning
+Creditors. The Company believes the Notice of Involuntary Bankruptcy is grossly incorrect and wrongfully filed and is seeking dismissal. The foregoing descriptions of the
+Notice of Involuntary Bankruptcy referred to above do not purport to be complete and are qualified in its entirety by reference to the Notice of Involuntary Bankruptcy
+Case, a copy of which are attached to this Current Report on Form 8-K and incorporated into this Item by reference. Item 2.03 Creation of a Direct Financial Obligation or
+an Obligation under an Off-Balance Sheet Arrangement of a Registrant On January 13, 2016 , Millennium Healthcare, Inc., a Delaware corporation (the “Company”), sold
+Promissory Notes (the “Notes”) in the aggregate principal amount of $40,000 (“Issuance Date”) for an aggregate of $40,000 pursuant to certain Securities Purchase
+Agreements (“Securities Purchase Agreements”). The Notes mature 36 months from the Issuance date (“Maturity Date”). The Notes bear an interest rate of 12%
+
+=== RECORD 44 of 100 ===
+id: 0000866439_2023-07-03
+name: DarkPulse, Inc.  (DPLS)
+8-K report date: 2023-07-03
+text:
+Item 1.03 Bankruptcy or Receivership. On July 3, 2023, a director of OPTILAN (UK) LIMITED (“ Optilan ”) received a letter from The Insolvency Service, an executive agency
+sponsored by the Department for Business and Trade located in the U.K. Pursuant to the letter, the director was informed that, on June 28, 2023, the court made a winding-
+up order against Optilan and that an official receiver has been appointed as liquidator to manage the winding-up. Optilan is a wholly-owned subsidiary of OPTILAN HOLDCO 3
+LIMITED which is a wholly-owned subsidiary of DarkPulse, Inc., a Delaware corporation (the “ Company ”). None of the Company’s other subsidiaries are affected by the
+winding-up order against Optilan. The winding-up order was made on an involuntary basis against Optilan.
+
+=== RECORD 45 of 100 ===
+id: 0001329069_2011-09-06
+name: NewPage CORP
+8-K report date: 2011-09-06
+text:
+Item 1.03 Bankruptcy or Receivership. U.S. and Canadian Filings for Creditor Protection On September 7, 2011, NewPage Corporation announced that the Registrants, NewPage
+Group and certain of their U.S. subsidiaries (collectively, the “Company”) commenced voluntary cases (“Chapter 11 Cases”) under Chapter 11 of the United States Bankruptcy
+Code, as amended (“Chapter 11”). The cases are being heard in the United States Bankruptcy Court for the District of Delaware (Case Nos. 11-12804 through 11-12817)
+(“Bankruptcy Court”). Consolidated Water Power Company is not a part of the Chapter 11 Cases. Separately, on September 6, 2011, the Registrants’ Canadian subsidiary,
+NewPage Port Hawkesbury Corp. (“NPPH”), brought a motion before the Supreme Court of Nova Scotia to commence proceedings to seek creditor protection (the “CCAA
+Proceedings”) under the Companies’ Creditors Arrangement Act of Canada (the “CCAA”). Initial orders were issued by the Supreme Court of the Province of Nova Scotia on
+September 9, 2011 commencing a CCAA process and approving a settlement transaction transferring certain current assets to NewPage Corporation against a settlement payment
+of $25 million. On August 22, 2011, NewPage announced that it would cease production at its Port Hawkesbury mill due to market and economic conditions as of September 16,
+2011, with the expectation that the mill will be maintained so as to allow a re-start at a future date. The Chapter 11 Cases and the CCAA Proceedings are collec
+
+=== RECORD 46 of 100 ===
+id: 0001030749_2017-05-16
+name: GULFMARK OFFSHORE INC
+8-K report date: 2017-05-16
+text:
+Item 1.03 Bankruptcy or Receivership. On May 17, 2017, GulfMark Offshore, Inc. (“ GulfMark ”, the “ Company ” or the “ Debtor ”) filed a voluntary petition for relief
+(the “ Petition ” and the case commenced thereby, the “ Bankruptcy Case ”) under chapter 11 of title 11 of the United States Code (the “ Bankruptcy Code ”) in the United
+States Bankruptcy Court for the District of Delaware (the “ Bankruptcy Court ”) to pursue a Chapter 11 Plan of the Debtor (as proposed, the “ Plan ”). The Debtor has
+filed a motion with the Bankruptcy Court seeking to administer the Bankruptcy Case under the caption In re GulfMark Offshore, Inc. No trustee has been appointed and the
+Company will continue to operate as a “debtor in possession” under the jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of the
+Bankruptcy Code and the orders of the Bankruptcy Court. To assure ordinary course operations, the Company is seeking approval from the Bankruptcy Court for a variety of
+“first day” motions, including authority to maintain bank accounts and other customary relief. A summary of the key features of the Plan are described further in the
+Company’s Quarterly Report on Form 10-Q filed on May 10, 2017 in Part I, Item 2 under the caption “Management’s Discussion and Analysis of Financial Condition and Results
+of Operations – Restructuring Support Agreement.” That description of the key terms of the Plan does not purport to be complete and is qualified in its entire
+
+=== RECORD 47 of 100 ===
+id: 0001805024_2025-09-02
+name: Amergent Hospitality Group Inc.
+8-K report date: 2025-09-02
+text:
+Item 1.03 Bankruptcy or Receivership. Plan of Liquidation On July 24-2024 Amergent Hospitality Group, Inc. (the “Company”) and certain of its affiliates filed voluntary
+petitions for relief under chapter 11 of Title 11 of the United States Code (the “Bankruptcy Code”) in the United States Bankruptcy Court for the Northern District of
+Texas, Fort Worth Division (the “Bankruptcy Court”) under Case No. 24-42483-MXM-11 (the “Chapter 11 Case”). Subsequently, on September 2, 2025, the Bankruptcy Court
+entered an entered an order [Docket No. 260] (the “Disclosure Statement Order”): (a) approving the adequacy of the Disclosure Statement Relating to the Joint Chapter 11
+Plan of Liquidation of Amergent Hospitality Group, Inc. and Its Debtor Affiliates (the “Disclosure Statement”), (b) approving the solicitation procedures (the
+“Solicitation Procedures”) with respect to confirmation of the Joint Chapter 11 Plan of Liquidation of Amergent Hospitality Group, Inc. and Its Debtor Affiliates (the
+“Plan”), (c) approving the forms of ballots and notices in connection therewith, (d) scheduling certain dates with respect thereto, and (e) granting related relief. The
+Bankruptcy Court has requested that the Company provide in this Current Report on Form 8-K the following notices: “PLEASE TAKE FURTHER NOTICE THAT because of the nature
+and treatment of Class 7 Equity Interests under the Plan, Holders of Equity Interests in Amergent Hospitality Group, Inc. are not entitled to vote on the Plan. Specif
+
+=== RECORD 48 of 100 ===
+id: 0001615817_2016-07-20
+name: C&J Energy Services Ltd.
+8-K report date: 2016-07-20
+text:
+Item 1.03 Bankruptcy or Receivership On July 20, 2016, C&J Energy Services Ltd. (“C&J” or the “Company”) and certain of its subsidiaries, namely, C&J Corporate Services
+(Bermuda) Ltd. (together with C&J, collectively the “Bermudian Entities”), C&J Energy Production Services-Canada Ltd. and Mobile Data Technologies Ltd. (together, the
+“Canadian Entities”), CJ Holding Co., Blue Ribbon Technology Inc., C&J Energy Services, Inc., C&J Spec-Rent Services, Inc., C&J VLC, LLC, C&J Well Services Inc., ESP
+Completion Technologies LLC, KVS Transportation, Inc., Tellus Oilfield Inc., Tiger Cased Hole Services Inc. and Total E&S, Inc. (collectively, the “Filing Subsidiaries”
+and, together with C&J, the “Debtors”), filed voluntary petitions (the “Bankruptcy Petitions”) for reorganization under Chapter 11 of the United States Bankruptcy Code
+(the “Bankruptcy Code”) in the United States Bankruptcy Court for the Southern District of Texas, Houston Division (the “Bankruptcy Court”). The Debtors have filed a
+motion with the Bankruptcy Court seeking joint administration of their Chapter 11 cases (the “Chapter 11 Cases”) under the caption In re CJ Holding Co., et al., Case No.
+16-33590 (DRJ) . Additionally, the Company commenced a provisional liquidation proceeding in Bermuda on behalf of the Bermudian Entities and intends to commence ancillary
+proceedings in Canada on behalf of the Canadian Entities on or before July 26, 2016. The Debtors will continue to operate their businesses as “debtors-in-
+
+=== RECORD 49 of 100 ===
+id: 0001559998_2024-11-12
+name: Gaucho Group Holdings, Inc.  (VINO)
+8-K report date: 2024-11-12
+text:
+Item 1.03 Bankruptcy or Receivership. On November 12, 2024, Gaucho Group Holdings, Inc. (the “Company”) filed a voluntary petition (the “Chapter 11 Reorganization”) in
+the United States Bankruptcy Court for the Southern District of Florida (the “Bankruptcy Court”) seeking relief under Chapter 11 of Title 11 of the United States Code
+(the “Bankruptcy Code”). The Company will continue to operate its business as a “debtor in possession” subject to the jurisdiction of the Bankruptcy Court and in
+accordance with the applicable provisions of the Bankruptcy Code, orders of the Bankruptcy Court, and applicable non-bankruptcy law. The Company will seek approval of
+various motions with the Bankruptcy Court that are intended to enable the Company to continue its ordinary course operations and facilitate an orderly transition of its
+operations into Chapter 11. Item 7.01Regulation FD Disclosure. Press Release On November 12, 2024, the Company sent out an update to stockholders, announcing, among other
+things, the commencement of the Chapter 11 Reorganization. A copy of the press release is furnished as Exhibit 99.1 to this Form 8-K. Nasdaq Delisting Notice The Company
+expects to receive a notice from The Nasdaq Stock Market (“Nasdaq”) that the Company’s shares of common stock (the “Common Stock”) are no longer suitable for listing
+pursuant to Nasdaq Listing Rule 5110(b) as a result of the Chapter 11 Reorganization. If the Company receives such notice, the Company does not intend to appeal
+
+=== RECORD 50 of 100 ===
+id: 0000314606_2013-03-11
+name: GEOKINETICS INC
+8-K report date: 2013-03-11
+text:
+Item 1.03 Bankruptcy or Receivership. On March 10, 2013, the Debtors filed voluntary petitions for relief under Chapter 11 of Title 11 of the U.S. Code (the “ Bankruptcy
+Code ”) in the Bankruptcy Court. The Debtors’ Chapter 11 cases are being jointly administered under the Company’s caption and case number, In re: Geokinetics Inc. et al.
+, Chapter 11 Case No. 13-10472. The pre-packaged Plan, which remains subject to the approval of the Bankruptcy Court, was approved by a large majority of the Company’s
+stakeholders. The Debtors plan to continue to operate their businesses as “debtors-in-possession” under the jurisdiction of the Bankruptcy Court and in accordance with
+the applicable provisions of the Bankruptcy Code and order of the Bankruptcy Court. On March 11, 2013, the Company issued a press release announcing the filing of the
+Chapter 11 petitions, a copy of which is filed as Exhibit 99.1 to this Current Report on Form 8-K. Item 2.04 Triggering Events that Accelerate or Increase a Direct
+Financial Obligation under an Off-Balance Sheet Arrangement. The filing of the Chapter 11 petitions on March 10, 2013 constituted an event of default and triggered the
+acceleration of a direct financial obligation as follows: · Under the Amended and Restated Credit Agreement, dated as of August 11, 2011, among the Company, Holdings and
+Whitebox Advisors, LLC, as administrative agent and collateral agent, and the lenders party thereto, the commitment of the lenders to make loans automatica
+
+=== RECORD 51 of 100 ===
+id: 0000018172_2017-06-16
+name: CASTLE A M & CO
+8-K report date: 2017-06-16
+text:
+Item 1.03 - Bankruptcy or Receivership On June 18, 2017, pursuant to the terms of the RSA, the Company and four of its subsidiaries commenced voluntary chapter 11
+proceedings under the United States Bankruptcy Code (the “Bankruptcy Code”) with the United States Bankruptcy Court for the District of Delaware in Wilmington, Delaware
+(the “Bankruptcy Court”). The Company has filed a motion with the Bankruptcy Court seeking to administer all of the chapter 11 cases jointly under the caption In re
+Keystone Tube Company, LLC., et al. (Case No. 17-11330) . The four subsidiaries in the chapter 11 cases are Keystone Tube Company, LLC, HY-Alloy Steels Company, Keystone
+Services, Inc. and Total Plastics, Inc. No trustee has been appointed in the chapter 11 cases, and the Company and the four named subsidiaries continue to operate their
+business as “debtors in possession” subject to the supervision and orders of the Bankruptcy Court in accordance with the Bankruptcy Code. It is expected that the Company
+and its subsidiaries will continue their respective operations without interruption during the pendency of the chapter 11 cases. To maintain and continue ordinary course
+operations without interruption, the Company is seeking approval from the Bankruptcy Court of a variety of “first day” motions seeking certain relief and authorizing the
+Company and its subsidiaries to maintain their operations in the ordinary course. Bankruptcy Court filings and other information related to the chapter 11
+
+=== RECORD 52 of 100 ===
+id: 0001126294_2017-06-12
+name: GenOn Energy, Inc.
+8-K report date: 2017-06-12
+text:
+Item 1.03. Bankruptcy or Receivership. On June 14, 2017, the GenOn Entities commenced the Chapter 11 Cases by filing voluntary petitions for relief (the “Bankruptcy
+Petitions”) under the Bankruptcy Code in the Bankruptcy Court. Subject to approval by the Bankruptcy Court, the GenOn Entities will continue in possession of their
+properties and will manage their businesses, as debtors in possession, in accordance with the applicable provisions of the Bankruptcy Code and orders of the Bankruptcy
+Court. Through the Chapter 11 Cases, the GenOn Entities will seek to implement the Plan contemplated by the RSA described above in Item 1.01. The GenOn Entities’ Chapter
+11 Cases are being administered under the caption In Re GenOn Energy, Inc. , Case No. 17-33695. Additional information is available at the GenOn Entities’ restructuring
+website: http://dm.epiq11.com/genon. The information on the GenOn Entities’ restructuring website is not incorporated by reference in this Current Report on Form 8-K.
+Item 2.04. T riggering Events That Accelerate or Increase a Direct Financial Obligation under an Off-Balance Sheet Arrangement. The filing of the Bankruptcy Petitions
+described in Item 1.03 above constitutes an event of default under the following debt instruments (collectively, the “Debt Documents”): 1. The Intercompany Secured
+Revolver; 2. The indenture governing the GenOn 7.875% Senior Notes due 2017 (as amended or supplemented from time to time); 3. The indenture governing the GenOn 9.500
+
+=== RECORD 53 of 100 ===
+id: 0001024126_2019-02-12
+name: PERNIX THERAPEUTICS HOLDINGS, INC.
+8-K report date: 2019-02-12
+text:
+Item 1.03 Bankruptcy or Receivership. On February 18, 2019 (the “Petition Date”), Pernix Therapeutics Holdings, Inc. (“Pernix” or the “Company”) and Pernix’s wholly-owned
+subsidiaries (together with Pernix, the “Debtors”) filed voluntary petitions (collectively, the “Bankruptcy Petitions”) under chapter 11 of title 11 of the United States
+Code (the “Bankruptcy Code”) in the United States Bankruptcy Court for the District of Delaware (the “Court”), for which joint administration has been sought (the
+“Chapter 11 Cases”), under the caption In re Pernix Sleep, Inc., et al. Case No. 19-10323 (lead case). Each Debtor will continue to operate its business as a “debtor in
+possession” under the jurisdiction of the Court and in accordance with the applicable provisions of the Bankruptcy Code and the orders of the Court. The Debtors expect to
+continue their operations in the ordinary course of business without interruption during the pendency of the Chapter 11 Cases, pending the sale of their assets in one or
+more going concern sales pursuant to a competitive bidding and auction process. To maintain and continue uninterrupted ordinary course operations during the Chapter 11
+Cases, the Debtors have filed a variety of “first day” motions seeking approval from the Court for various forms of customary relief. To ensure access to sufficient
+liquidity throughout their Chapter 11 Cases, the Debtors filed a motion seeking authority to execute, enter into and perform under a debtor-in-possession
+
+=== RECORD 54 of 100 ===
+id: 0001350073_2023-06-28
+name: Iconic Brands, Inc.  (ICNB)
+8-K report date: 2023-06-28
+text:
+Item 1.03 Bankruptcy or Receivership. On June 28, 2023, TopPop LLC, a wholly-owned subsidiary of Iconic Brands, Inc. (the “Company”), filed a voluntary petition for
+relief under Chapter 11, Subchapter V of 11 U.S.C. §§ 101 et seq. in the United States Bankruptcy Court for the Eastern District of New York, Case No. 12-72310 (the
+“Bankruptcy Filing”). Item 2.04 Triggering Events That Accelerate or Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement. The
+Bankruptcy Filing constitutes an event of default under all of the Company’s outstanding debt obligations. 2
+
+=== RECORD 55 of 100 ===
+id: 0001399935_2020-12-01
+name: Francesca's Holdings CORP
+8-K report date: 2020-12-01
+text:
+Item 1.03 Bankruptcy or Receivership. Voluntary Petition for Reorganization On December 3, 2020 (the “Petition Date”), Francesca’s Holding Corporation (together with its
+subsidiaries, the “Company”) filed voluntary cases (the “Chapter 11 Cases”) for relief under Chapter 11 of Title 11 of the Bankruptcy Code (the “Bankruptcy Code”) in the
+United States Bankruptcy Court for the District of Delaware (the “Bankruptcy Court”). The Company has requested joint administration of its Chapter 11 Cases under the
+caption In re: Francesca's Holdings Corporation, et al., Case No. 20-13076. The Company will continue to operate its business as a “debtor-in-possession” under the
+jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of the Bankruptcy Code and the orders of the Bankruptcy Court. To ensure its ability
+to continue operating in the ordinary course of business, the Company has filed with the Bankruptcy Court motions seeking a variety of “first day” relief, including
+authority to access cash collateral and debtor-in-possession financing to continue operations (the “DIP Motion”) continue its use of bank accounts and cash management
+systems and pay employee wages and benefits. Debtor-in-Possession Credit Agreement Subject to the Bankruptcy Court’s entry of an order approving, on an interim basis, the
+DIP Motion (the “Interim DIP Order”) , the Company will enter into a Senior Secured Superpriority Debtor-In-Possession Credit Agreement (the “DIP Credit Ag
+
+=== RECORD 56 of 100 ===
+id: 0001045425_2019-08-27
+name: RAIT Financial Trust
+8-K report date: 2019-08-27
+text:
+Item 1.03 Bankruptcy or Receivership. The information set forth in Item 1.01 of this Current Report on Form 8-K is incorporated into this Item 1.03. The Debtors intend to
+continue to operate their respective businesses during the pendency of the Chapter 11 Cases. In connection therewith, the Debtors are seeking approval from the Bankruptcy
+Court for a variety of “first day” motions seeking various relief which would authorize the Debtors to maintain their operations in the ordinary course during the sale
+process. In connection with the Chapter 11 Cases, the Debtors are seeking to sell substantially all of their assets pursuant to Section 363 of the Bankruptcy Code. Court
+filings and other information related to the Chapter 11 Cases are available at a website administered by the Debtors’ noticing and claims agent, Epiq Corporate
+Restructuring, LLC, at https://dm.epiq11.com/rait, or www.deb.uscourts,gov, the official Bankruptcy Court website. The information set forth in these websites is not
+incorporated into this Item 1.03. Item 2.04 Triggering Events That Accelerate or Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet
+Arrangement. The filing of the Chapter 11 Cases with the Bankruptcy Court constitutes an “Event of Default” under each of: (a) that certain Indenture, dated as of
+December 10, 2013, by and between RAIT and Wells Fargo Bank, National Association, as trustee, as subsequently modified by supplemental indentures setting forth the te
+[ELSEWHERE IN THE FILING]  20190903 20190903084802 ACCESSION NUMBER: 0001193125-19-235912 CONFORMED SUBMISSION TYPE: 8-K PUBLIC DOCUMENT COUNT: 2 CONFORMED PERIOD OF
+REPORT: 20190827 ITEM INFORMATION: Entry into a Material Definitive Agreement ITEM INFORMATION: Bankruptcy or Receivership ITEM INFORMATION: Triggering Events That
+Accelerate or Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement ITEM INFORMATION: Departure of Directors or Certain Officers;
+Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers ITEM INFORMATION: Regulation FD Disclosure ITEM INFORMATION: Other
+Events ITEM INFORMATION: Financial Statements and Exhibits FILED AS OF DATE: 20190903 DATE AS OF CHANGE: 20190903 FILER: COMPANY DATA: COMPANY CONFORMED NAME: RAIT
+Financial Trust CENTRAL INDEX KEY: 0001045425 STANDARD INDUSTRIAL CLASSIFICATION: REAL ESTAT
+
+=== RECORD 57 of 100 ===
+id: 0000077281_2020-11-01
+name: PENNSYLVANIA REAL ESTATE INVESTMENT TRUST
+8-K report date: 2020-11-01
+text:
+Item 1.03 Bankruptcy or Receivership. On November 1, 2020, Pennsylvania Real Estate Investment Trust (“ PREIT ”) and the other Company Parties (the “ Debtors ”) filed
+Chapter 11 Cases in the United States Bankruptcy Court for the District of Delaware and filed the Plan as a prepackaged chapter 11 plan of reorganization with the
+Bankruptcy Court. All capitalized terms used in this Current Report on Form 8-K and not otherwise defined herein have the meanings ascribed to such terms in the
+Restructuring Support Agreement, dated as of October 7, 2020, among the Company Parties and the lenders party thereto (as amended, the “ RSA ”), previously reported on
+PREIT’s Current Report on Form 8-K filed on October 14, 2020. The Debtors have filed a motion with the Bankruptcy Court seeking joint administration of the Chapter 11
+Cases under the caption In re Pennsylvania Real Estate Investment Trust, et al . The Debtors will continue to operate their businesses as “debtors-in-possession” under
+the jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of the Bankruptcy Code and orders of the Bankruptcy Court. The Plan and
+requested first-day relief anticipate the continued payment of employee wages and benefits without interruption and that trade claimants and other unsecured creditors
+that continue to work with the Debtors on existing terms will be paid in full and in the ordinary course of business. The Plan is not expected to have any impact on
+PREIT’s shar
+
+=== RECORD 58 of 100 ===
+id: 0001782627_2022-11-30
+name: Winc, Inc.
+8-K report date: 2022-11-30
+text:
+Item 1.03 Bankruptcy or Receivership. On November 30, 2022, Winc, Inc., a Delaware corporation (the “Company”), together with its subsidiaries (collectively, the
+“Debtors”), filed voluntary petitions (collectively, the “Bankruptcy Petitions”) for relief under Chapter 11 of Title 11 of the United States Bankruptcy Code in the
+United States Bankruptcy Court for the District of Delaware (the “Court”). Following the filing of the Bankruptcy Petitions, the Debtors anticipate filing a variety of
+“first day” motions for approval of various forms of customary relief, including authority to: (a) continue using their existing cash management system, (b) pay
+prepetition wages, compensation and employee benefits, (c) use cash collateral, (d) maintain existing insurance policies and pay related obligations, (e) pay certain
+prepetition taxes, (f) provide adequate assurance of payment to their utility providers, (g) pay prepetition claims of certain vendors, and (h) enter into debtor in
+possession financing. The Debtors anticipate continuing their operations in the ordinary course of business as debtors-in-possession while pursuing a sale of
+substantially all of their assets pursuant to a competitive bidding and auction process. Item 2.04 Triggering Events That Accelerate or Increase a Direct Financial
+Obligation or an Obligation under an Off-Balance Sheet Arrangement. The filing of the Bankruptcy Petitions constitutes an event of default that accelerated the
+obligations of the Company unde
+
+=== RECORD 59 of 100 ===
+id: 0001537561_2025-05-23
+name: Arch Therapeutics, Inc.
+8-K report date: 2024-12-29
+text:
+Item 1.03 – Bankruptcy or Receivership On April 18, 2025, Arch Therapeutics, Inc. (the “Company” or “Arch Therapeutics, Inc.”) and its fully owned subsidiary, Arch
+Biosurgery, Inc., filed voluntary petitions for relief under Chapter 11 of the Bankruptcy Code in the United States Bankruptcy Court, District of Massachusetts
+(Worcester) (the “Court”), case 25-40409. The Company continues to operate its business as debtor-in-possession pursuant to sections 1107(a) and 1108 of the Bankruptcy
+Code. The Company has accepted a stalking horse bid for substantially all of its assets, subject to higher or better offers. It is anticipated that the Chapter 11
+proceedings may result in the cancellation of all equity securities but with no recovery to shareholders. On May 23, 2025, the Court entered its Final Order (the
+“Financing Order”), authorizing, among other things: ● The Company to obtain postpetition secured financing pursuant to Section 364 of the Bankruptcy Code; ● Use of cash
+collateral; ● The granting of liens and superpriority administrative expense status; ● Adequate protection to the prepetition secured parties of $500,000; and ● Related
+relief. The Interim Financing Order further provides that: ● The Company will use commercially reasonable efforts to obtain confirmation of a Chapter 11 plan of
+liquidation (the “Plan”), which includes: ○ (i) a Section 363 sale of substantially all assets, free and clear of all liens, claims, and encumbrances, within seven weeks;
+○ (ii) full
+
+=== RECORD 60 of 100 ===
+id: 0001275712_2014-04-30
+name: GSE Holding, Inc.
+8-K report date: 2014-04-30
+text:
+Item 1.03 Bankruptcy or Receivership. On May 4, 2014, the Debtors filed voluntary petitions in the United States Bankruptcy Court for the District of Delaware (the
+“Bankruptcy Court”) seeking relief under the provisions of Chapter 11 of Title 11 of the United States Code (the “Bankruptcy Code”). The Chapter 11 cases are being
+jointly administered under the caption In re GSE Environmental, Inc., et al., Case No. 14-11126 (the “Chapter 11 Cases”). The Debtors will continue to operate their
+businesses and manage their properties as debtors in possession under the jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of the
+Bankruptcy Code. Item 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant. The descriptions of the
+financing facilities contemplated by the Restructuring Support Agreement and the Plan described in Item 1.01 of this Current Report on Form 8-K are hereby incorporated
+into this Item 2.03 by reference. Item 2.04 Triggering Events That Accelerate or Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet
+Arrangement. The failure to sell the Company by April 30, 2014 and the subsequent filing of the Chapter 11 Cases described in Item 1.03 of this Current Report on Form 8-K
+triggered the acceleration of financial obligations under the terms of the First Lien Credit Facility and the Debtors’ secured revolving super-priority credit facility
+(as
+
+=== RECORD 61 of 100 ===
+id: 0001579252_2020-06-22
+name: Jason Industries, Inc.
+8-K report date: 2020-06-22
+text:
+Item 1.03. Bankruptcy or Receivership As previously announced, on June 5, 2020, Jason Industries, Inc. (the “Company”) and certain of its direct and indirect subsidiaries
+(collectively, the “Company Parties”) entered into a Restructuring Support Agreement (the “Restructuring Support Agreement”) with certain creditors under its First Lien
+Credit Agreement, originally dated as of June 30, 2014. The Restructuring Support Agreement contemplates agreed-upon terms for a pre-packaged financial restructuring plan
+(the “Plan”) of the existing debt of, existing equity interests in, and certain other obligations of the Company Parties (the “Restructuring”). In connection therewith,
+on June 24, 2020 (the “Petition Date”), each of the Company Parties filed voluntary petitions for relief under chapter 11 (“Chapter 11”) of title 11 of the United States
+Code (the “Bankruptcy Code”) in the U.S. Bankruptcy Court for the Southern District of New York (the “Bankruptcy Court”) , and on the same day the Company commenced a
+solicitation of votes for the Plan . The Company Parties have requested joint administration of their Chapter 11 cases for procedural purposes only under the caption In
+re: Jason Industries, Inc., et al. , Case No. 20-22766 (the “Chapter 11 Cases”). The Company Parties continue to operate their businesses as debtors-in-possession under
+the jurisdiction of the Bankruptcy Court in accordance with the applicable provisions of the Bankruptcy Code and orders of the Bankruptcy Court.
+
+=== RECORD 62 of 100 ===
+id: 0001817511_2026-05-12
+name: SOCIETY PASS INCORPORATED.  (SOPA)
+8-K report date: 2026-05-12
+text:
+Item 1.03. Bankruptcy or Receivership. On May 12, 2026 (the “ Petition Date ”), Society Pass Incorporated, a Nevada corporation (the “ Company ”) and SoPa, Inc., a
+wholly-owned subsidiary of the Company, and a Texas corporation (“ SoPa ”) (collectively, the “ Debtors ”), filed voluntary petitions (the “ Chapter 11 Cases ”) for
+relief under chapter 11 of title 11 of the United States Code (the “ Bankruptcy Code ”) in the United States Bankruptcy Court for the Southern District of Texas (the “
+Bankruptcy Court ”). The Company’s subsidiaries, including NusaTrip Incorporated and Thoughtful Media Group Incorporated, are not debtors in the Chapter 11 Cases. The
+Bankruptcy Court has granted the Debtors’ motion to jointly administer the Chapter 11 Cases under the caption In re Society Pass Incorporated, et al . The Debtors will
+continue to operate their businesses as “debtors-in-possession” under the jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of the
+Bankruptcy Code and orders of the Bankruptcy Court. The Debtors have filed or will file a series of first day motions with the Court that seek authorization to continue
+to conduct their business without interruption. These motions are designed primarily to minimize the effect of bankruptcy on the Debtors’ business. The Company expects
+ordinary-course operations to continue substantially uninterrupted during and after the commencement of the Chapter 11 Cases. Employees of any subsidiary of the Deb
+[ELSEWHERE IN THE FILING] 152-26-023162.txt : 20260514 0001493152-26-023162.hdr.sgml : 20260514 20260514170034 ACCESSION NUMBER: 0001493152-26-023162 CONFORMED SUBMISSION
+TYPE: 8-K PUBLIC DOCUMENT COUNT: 11 CONFORMED PERIOD OF REPORT: 20260512 ITEM INFORMATION: Bankruptcy or Receivership ITEM INFORMATION: Triggering Events That Accelerate
+or Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement ITEM INFORMATION: Other Events FILED AS OF DATE: 20260514 DATE AS OF
+CHANGE: 20260514 FILER: COMPANY DATA: COMPANY CONFORMED NAME: SOCIETY PASS INCORPORATED. CENTRAL INDEX KEY: 0001817511 STANDARD INDUSTRIAL CLASSIFICATION: SERVICES-
+BUSINESS SERVICES, NEC [7389] ORGANIZATION NAME: 07 Trade & Services EIN: 831019155 STATE OF INCORPORATION: NV FISCAL YEAR END: 1231 FILING VALUES: FORM TYPE: 8-K SEC
+ACT: 1934 Act SEC FILE NUMBER: 001-41037 FILM NUMBER: 26980188 BUSINESS ADDRESS: ADDRES
+
+=== RECORD 63 of 100 ===
+id: 0001582919_2020-10-28
+name: Flitways Technology Inc.
+8-K report date: 2020-10-28
+text:
+Item 1.03 Bankruptcy or Receivership The Company has formally entered into the Chapter 11 reorganization. The Company has retained the law firm of Chad van Horm , in Fort
+Lauderdale, Florida. The Company has arranged certain pre-arranged Chapter 11 financing to allow the Company to emerge post Chapter 11 with a viable new business model.
+The current preferred shareholder, Mina Mar Group, has assigned 33.3 % of its controlling interest to Intersection Capital LLC in exchange for a one-time cash payment of
+$75,000 with an outlook to acquire the remaining 66.7% of the preferred shares in concert with the Company’s successful exit from the Chapter 11 bankruptcy protection and
+other non related matters. The Company has commenced with certain legal and accounting procedural steps to return to being an SEC reporting entity. Item 5.02 Departure of
+Directors or Certain Officers On October 28, 2020, Daniel Sobolewski resigned as CEO and any other positions held with Flitways Technology Inc. Miro Zecevic will serve as
+the interim management. Item 9.01 Financial Statements and Exhibits. (d) Exhibits. Exhibit 99.1 - Resignation Letter of Daniel Sobolewski 4
+
+=== RECORD 64 of 100 ===
+id: 0001403085_2018-06-29
+name: JRjr33, Inc.
+8-K report date: 2018-06-29
+text:
+Item 1.03 Bankruptcy or Receivership. On June 29, 2018, JRjr33, Inc. (the “ Company ”) and its subsidiary The Longaberger Company (the “ Subsidiary ” and collectively
+with the Company, the “ Debtors ”) filed petitions under Chapter 11 of the United States Bankruptcy Code in the United States Bankruptcy Court for the Northern District
+of Texas. No trustee has been appointed, and the Debtors will continue to operate their businesses as “debtors in possession” under the jurisdiction of the Court and in
+accordance with the applicable provisions of the Bankruptcy Code and orders of the Court. The Debtors expect to continue their operations without interruption during the
+pendency of the Chapter 11 Cases. To maintain and continue uninterrupted ordinary course operations during the Chapter 11 Cases, the Debtors have filed a variety of
+“first day” motions seeking approval from the Court for various forms of customary relief. Item 2.04 Triggering Events That Accelerate or Increase a Direct Financial
+Obligation or an Obligation under an Off-Balance Sheet Arrangement. The filing of the Bankruptcy Petitions described in Item 1.03, in addition to other events,
+constitutes an event of default that accelerated the Company’s obligations under the following Agreements: The Securities Purchase Agreement, the Senior Secured
+Guaranteed Convertible notes, the Security Agreement and Common Stock Purchase Warrant, and Subsidiary Guarantees dated October 19, 2017 between the Company and JGB
+Collater
+
+=== RECORD 65 of 100 ===
+id: 0001443818_2012-09-27
+name: Freedom Environmental Services, Inc.
+8-K report date: 2012-09-27
+text:
+Item 1.03 Bankruptcy or Receivership. On August 13, 2012, certain individuals (the “Filing Parties”) asserting to be the controlling officers and directors of Freedom
+Environmental Services, Inc. (“Registrant”) filed a voluntary Chapter 11 bankruptcy petition (the “Petition”) in the U.S. Bankruptcy Court for the Middle District of
+Florida, Orlando Division (“Bankruptcy Court”) (Case No. 6:12-bk-10958-KSJ). On August 17, 2012, certain other individuals (the “Objecting Parties”) also asserting to be
+the controlling officers and directors the Registrant filed a Verified Emergency Motion By Reginald M. Berthiaume, Chairman of the Board of Directors of the Debtor, and
+Michael Borish, CEO of the Debtor, to Dismiss Chapter 11 Case (the “Emergency Motion to Dismiss”) claiming the Filing Parties did not have the corporate authority
+necessary to file the Petition. On August 23, 2012, the Objecting Parties filed a Joint Motion to Suspend Case (the “Suspension Motion”) in which they argued that
+authority and control of the Registrant was a disputed fact and at issue necessitating resolution by pending litigation in State Court. On September 4, 2012, the
+Bankruptcy Court entered its Order Granting Joint Motion to Suspend Case. See Exhibit A. Item 1.03 Bankruptcy or Receivership. On September 17, 2012, the Securities and
+Exchange Commission (the “Commission”) filed a complaint against the Registrant and two of its officers, Michael Borish (“Borish”) and Michael Ciarlone (“Ciarlone”), in
+th
+
+=== RECORD 66 of 100 ===
+id: 0000732717_2012-01-11
+name: AT&T INC.  (T, TBB, TBC, T-PA, T-PC)
+8-K report date: 2012-01-11
+text:
+ruction A.2. below): Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) Soliciting material pursuant to Rule 14a-12 under the Exchange
+Act (17 CFR 240.14a-12) Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240-14d-2(b)) Pre-commencement communications pursuant to
+Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Item 1.03 Entry into a Material Definitive Agreement. On January 11, 2012, AT&T Inc. (“AT&T”) provided
+irrevocable notice to Citibank, N.A., as agent under AT&T’s $5 billion, 364-day revolving credit facility dated as of December 19, 2011 (the “Agreement”), pursuant to
+section 2.04 of the Agreement, to permanently reduce the outstanding commitments of the lenders thereunder from $5 billion to $3 billion . Signature Pursuant to the
+requirements of the Securities Exchange Act of 1934, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.
+AT&T INC. Date: January 13, 2012 By: /s/ Paul W. Stephens Paul W. Stephens Senior Vice President and Controller  [ELSEWHERE IN THE FILING] 2717-12-000006.txt : 20120113
+0000732717-12-000006.hdr.sgml : 20120113 20120113095946 ACCESSION NUMBER: 0000732717-12-000006 CONFORMED SUBMISSION TYPE: 8-K PUBLIC DOCUMENT COUNT: 1 CONFORMED PERIOD OF
+REPORT: 20120111 ITEM INFORMATION: Bankruptcy or Receivership FILED AS OF DATE: 20120113 DATE AS OF CHANGE: 20120113 FILER: COMPANY DATA: COMPANY CONFORMED NAME: AT&T
+INC. CENTRAL INDEX KEY: 0000732717 STANDARD INDUSTRIAL CLASSIFICATION: TELEPHONE COMMUNICATIONS (NO RADIO TELEPHONE) [4813] IRS NUMBER: 431301883 STATE OF INCORPORATION:
+DE FISCAL YEAR END: 1231 FILING VALUES: FORM TYPE: 8-K SEC ACT: 1934 Act SEC FILE NUMBER: 001-08610 FILM NUMBER: 12525400 BUSINESS ADDRESS: STREET 1: 208 S. AKARD ST
+STREET 2: ATTN : JAMES LACY CITY: DALLAS STATE: TX ZIP: 75202 BUSINESS PHONE: 2108214105 MAIL ADDRESS: STREET 1: 208 S. AKARD ST STREET 2: ATTN : JAMES LACY CITY: DALLAS
+STATE: TX ZIP: 75202 FORME
+
+=== RECORD 67 of 100 ===
+id: 0000912365_2012-01-23
+name: EVERGREEN ENERGY INC
+8-K report date: 2012-01-23
+text:
+Item 1.03 Bankruptcy or Receivership. On January 23, 2012, Evergreen Energy, Inc. (”Evergreen”) and nine of its subsidiaries (together with Evergreen, the “Company”)
+filed a voluntary petition for relief under Chapter 7 of the United States Bankruptcy Code (the “Code”) in the United States Bankruptcy Court for the District of Delaware
+(the “Bankruptcy Filing”). The chapter 7 cases are being administered under case Nos. 12-10289, 12-10290, 12-10291, 12-10292, 12-10293, 12-10294, 12-10295, 12-10296,
+12-10297, and 12-10298 . Effective as of the date of the Bankruptcy Filing, a chapter 7 trustee assumed control of the Company. The assets of the Company will be
+liquidated in accordance with the Code. The Company also owns and/or controls interests in several non-operating, dormant companies. These companies were formed in the
+normal course of business, but do not currently have any material assets, liabilities and/or operations. As a consequence, these subsidiaries did not file for relief
+under the Code. Item 2.04. Triggering Events that Accelerate or Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement. The
+Bankruptcy Filing triggers Events of Default under all of Evergreen’s and certain subsidiaries’ outstanding debt obligations having an outstanding balance, as of January
+23, 2012, of approximately $4.6 million. Item 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Ar
+
+=== RECORD 68 of 100 ===
+id: 0001452476_2015-07-13
+name: Sebring Software, Inc.
+8-K report date: 2015-07-13
+text:
+Item 1.03 Bankruptcy or Receivership. On August 23, 2015, the Company and its subsidiaries, Sebring Management FL, LLC, Sebring Dental of Arizona, L.L.C., and AAR
+Acquisition, L.L.C. filed for protection under Chapter 11 of the U.S. Bankruptcy Code in the Middle District of Florida, Tampa Division. The Company determined that the
+filing was in the best interests of the Company and its shareholders as the negotiations with MidMarket Capital Partners, LLC (“MidMarket”), in its capacity as agent for
+certain lenders under that certain Loan and Purchase Agreement dated April 25, 2013 (the “Loan Agreement”) to extend and/or amend the payment terms of the Loan Agreement
+had been unsuccessful. Item 2.04 Triggering Events That Accelerate or Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement. On
+July 13, 2015 the Company received a letter of default from MidMarket, in its capacity as agent for certain lenders under the Loan Agreement, that the Company is in
+default under the Loan Agreement for failure to make the required installment payments due under the Loan Agreement on June 30, 2014, September 30, 2014, December 31,
+2014, March 31, 2015, and June 30, 2015. Further, on July 24, 2014 the Company received a letter of acceleration from MidMarket that a total of $16,478,595.83 is
+immediately due and payable and demanded payment in full. MidMarket has initiated a lawsuit against the Company to collect this outstanding amount and for related re
+
+=== RECORD 69 of 100 ===
+id: 0001775625_2023-09-25
+name: SmileDirectClub, Inc.  (SDCCQ)
+8-K report date: 2023-09-25
+text:
+Item 1.03. Bankruptcy or Receivership. Voluntary Petition for Bankruptcy On September 29, 2023 (the “Petition Date”), SmileDirectClub, Inc. (the “Company” or “SDC”) and
+certain of its direct and indirect subsidiaries (collectively, the “Company Parties”) filed voluntary petitions (the “Chapter 11 Cases”) under Chapter 11 of the U.S.
+Bankruptcy Code (the “Bankruptcy Code”) in the U.S. Bankruptcy Court for the Southern District of Texas, Houston Division (the “Bankruptcy Court”). On the Petition Date,
+the Company Parties filed a motion with the Bankruptcy Court seeking to jointly administer the Chapter 11 Cases under the caption “In re: SMILEDIRECTCLUB, INC., et al.”.
+Certain of the Company’s subsidiaries were not included in the Chapter 11 filing. The Company Parties continue to operate their business and manage their properties as
+“debtors-in-possession” under the jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of the Bankruptcy Code and orders of the
+Bankruptcy Court. The Company Parties filed with the Bankruptcy Court motions seeking a variety of “first day” relief, including authority to pay certain prepetition
+claims. In addition, the Company filed with the Bankruptcy Court a motion seeking approval of debtor-in-possession financing. The transactions contemplated by the debtor-
+in-possession financing are expected to result in a significant or total loss of the Company’s equity value. Trading in the Company’s securities at this time is
+
+=== RECORD 70 of 100 ===
+id: 0001839341_2022-12-15
+name: Core Scientific, Inc./tx  (CORZ, CORZR, CORZW, CORZZ)
+8-K report date: 2022-12-15
+text:
+Item 1.03 Bankruptcy or Receivership Chapter 11 Filing On December 21, 2022, Core Scientific, Inc. (the “Company”) and certain of its affiliates (collectively, the
+“Debtors”) filed voluntary petitions (the “Chapter 11 Cases”) in the United States Bankruptcy Court for the Southern District of Texas (the “Bankruptcy Court”) seeking
+relief under Chapter 11 of the United States Code (the “Bankruptcy Code”). The Company is seeking to have the Chapter 11 Cases jointly administered under Case No.
+22-90341. The Debtors continue to operate their business and manage their properties as “debtors-in-possession” under the jurisdiction of the Bankruptcy Court and in
+accordance with the applicable provisions of the Bankruptcy Code and orders of the Bankruptcy Court. The Debtors have filed various “first day” motions with the
+Bankruptcy Court requesting customary relief that will enable the Company to transition into Chapter 11 protection without material disruption to their ordinary course
+operations. The Company expects to enter into a restructuring support agreement (the “Restructuring Support Agreement”) with the Ad Hoc Noteholder Group, representing
+more than 70% of the holders of its convertible notes. In connection with the Restructuring Support Agreement, the Ad Hoc Noteholder Group has agreed to provide
+commitments for a debtor-in-possession facility (the “DIP Facility”) of more than $57 million and has agreed to support the syndication of up to an additional $18 million
+in new mone
+
+=== RECORD 71 of 100 ===
+id: 0001800682_2024-01-31
+name: Cano Health, Inc.
+8-K report date: 2024-01-31
+text:
+Item 1.03 Bankruptcy or Receivership Chapter 11 Filing On February 4, 2024, the Debtors commenced filing voluntary petitions (the “ Chapter 11 Cases ”) in the U.S.
+Bankruptcy Court for the District of Delaware (the “ Bankruptcy Court ”) seeking relief under Chapter 11 of the U.S. Code (the “ Bankruptcy Code ”). The Company is
+seeking to have the Chapter 11 Cases jointly administered under Case No. 24-10164. The Debtors continue to operate their business and manage their properties as “debtors-
+in-possession” under the jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of the Bankruptcy Code and orders of the Bankruptcy Court.
+The Debtors have filed various “first day” motions with the Bankruptcy Court requesting customary relief that will enable the Company to transition into Chapter 11
+protection without material disruption to its ordinary course operations. Item 2.03. Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet
+Arrangement of a Registrant. The information regarding the DIP Credit Agreement included in Item 1.01 of this Current Report on Form 8-K is incorporated by reference into
+this Item 2.03 of this Current Report on Form 8-K. Item 2.04 Triggering Events That Accelerate or Increase a Direct Financial Obligation of an Obligation under an Off-
+Balance Sheet Arrangement The filing of the Chapter 11 Cases constitutes an event of default that permits acceleration of the Company’s obligations under the f
+
+=== RECORD 72 of 100 ===
+id: 0001254699_2026-04-16
+name: QVC INC  (QVCC, QVCD)
+8-K report date: 2026-04-16
+text:
+Item 1.03 Bankruptcy or Receivership. Voluntary Petition for Reorganization On April 16, 2026 (the “Petition Date”), the Company Parties commenced the Chapter 11 Cases
+under Chapter 11 of Title 11 of the United States Code (the “Bankruptcy Code”) in the Bankruptcy Court to implement the Restructuring Transactions and the Plan, in
+accordance with the Restructuring Support Agreement. Concurrently, QVC Group filed the Plan with the Bankruptcy Court. QVC Group has requested that the Bankruptcy Court
+administer the Chapter 11 Cases jointly for administrative purposes only under the caption, In re QVC Group, Inc. et al . The Company Parties expect to continue to
+operate their businesses as “debtors-in-possession” under the jurisdiction of the Bankruptcy Court in accordance with the applicable provisions of the Bankruptcy Code and
+the orders of the Bankruptcy Court. QVC Group and the Company are requesting approval from the Bankruptcy Court for a variety of “first day” motions to continue their
+ordinary course operations during the Chapter 11 Cases. The Plan and requested first day relief anticipate that non-funded debt, general unsecured claims, including
+trade, contract and lease claims, will be unimpaired and paid in full in the ordinary course of business. Subject to Bankruptcy Court approval with respect to the
+solicitation of votes necessary to approve the Plan (the “Solicitation”), as well as the scheduling of a combined hearing to approve the adequacy of the proposed Disclos
+
+=== RECORD 73 of 100 ===
+id: 0000896985_2019-10-21
+name: Destination Maternity Corp
+8-K report date: 2019-10-21
+text:
+Item 1.03 Bankruptcy or Receivership. On October 21, 2019, Destination Maternity Corporation (the “ Company ”) and certain of its subsidiaries (collectively, the “
+Debtors ”) filed voluntary petitions (the “ Bankruptcy Petitions ”) for reorganization under Chapter 11 of the United States Bankruptcy Code (the “ Bankruptcy Code ”) in
+the United States Bankruptcy Court for the District of Delaware (the “ Bankruptcy Court ”). The Debtors’ Bankruptcy Petitions are jointly administered under the caption
+In re: Destination Maternity Corporation, et al. The Company will continue its marketing process for the sale of the Company and/or its assets. The Debtors will continue
+to operate their businesses as “debtors-in-possession” under the jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of the Bankruptcy
+Code and orders of the Bankruptcy Court. To maintain and continue uninterrupted ordinary course operations during the Bankruptcy Petition proceedings, the Debtors have
+filed a variety of “first day” motions seeking approval from the Bankruptcy Court for various forms of customary relief. These motions are designed primarily to minimize
+the effect of bankruptcy on the Company’s operations, customers and employees. Bankruptcy Court filings and other information related to the Bankruptcy Petitions is
+available at a website administered by the Company’s claims agent, Prime Clerk, LLC, at: http://cases.primeclerk.com/DestinationMaternity. On October 22, 2
+
+=== RECORD 74 of 100 ===
+id: 0001568079_2019-09-04
+name: PetroShare Corp.
+8-K report date: 2019-09-04
+text:
+Item 1.03 Bankruptcy or Receivership On September 4, 2019 (the “ Petition Date ”), PetroShare Corp. (the “ Company ”) and its wholly-owned subsidiary, CFW Resources, LLC
+(collectively, with the Company, the “ Debtors ”), filed voluntary petitions for reorganization (the “ Bankruptcy Petitions ” and the cases commenced thereby, the “
+Chapter 11 Cases ”) under chapter 11 of the United States Bankruptcy Code (the “ Bankruptcy Code ”) in the United States Bankruptcy Court for the District of Colorado
+(the “ Court ”). The Debtors have filed a motion with the Court seeking to administer all of the Debtors’ Chapter 11 Cases jointly under the caption In re PetroShare
+Corp., et al. (Case No. 19-17633). The Debtors have also filed motions with the Court seeking authorization to continue to operate their businesses as “debtors-in-
+possession” under the jurisdiction of the Court and in accordance with the applicable provisions of the Bankruptcy Code and orders of the Court. The Debtors expect to
+continue their existing operations without interruption during the pendency of the Chapter 11 Cases. To maintain and continue uninterrupted ordinary course operations
+during the Chapter 11 Cases, the Debtors have filed a variety of “first day” motions seeking approval from the Court for various forms of customary relief. These motions
+are designed primarily to minimize the effect of bankruptcy on the Company’s operations, customers and employees. Court filings and other information relating to the
+
+=== RECORD 75 of 100 ===
+id: 0001391127_2024-09-09
+name: Edgio, Inc.  (EGIO)
+8-K report date: 2024-09-09
+text:
+Item 1.03. Bankruptcy or Receivership. Voluntary Petition for Bankruptcy On September 9, 2024 (the “ Petition Date ”), Edgio, Inc. (the “ Company ”) and certain of its
+direct and indirect subsidiaries (collectively, the “ Company Parties ”) filed voluntary petitions (the “ Chapter 11 Cases ”) under Chapter 11 of the U.S. Bankruptcy Code
+(the “ Bankruptcy Code ”) in the U.S. Bankruptcy Court for the District of Delaware (the “ Bankruptcy Court ”). On the Petition Date, the Company Parties filed a motion
+with the Bankruptcy Court seeking to jointly administer the Chapter 11 Cases under the caption In re: Edgio, Inc. , et al . The Company Parties intend to use this court-
+supervised process to pursue a value-maximizing sale of their businesses and assets and to address their financial obligations. The Company Parties continue to operate
+their businesses and manage their properties as “debtors-in-possession” under the jurisdiction of the Bankruptcy Court and in accordance with the Bankruptcy Code and
+orders of the Bankruptcy Court. The Company Parties have filed a number of customary “first day” motions seeking the Bankruptcy Court’s authorization to support their
+operations during the court-supervised process, including a motion to approve the DIP Financing (as defined below), a motion to pay certain employee wages and benefit
+obligations and a motion to enable payments to critical vendors. The Company Parties expect that the Bankruptcy Court will approve the relief sought in the
+
+=== RECORD 76 of 100 ===
+id: 0000716006_2023-08-06
+name: Yellow Corp  (YELLQ)
+8-K report date: 2023-08-06
+text:
+Item 1.03. Bankruptcy or Receivership. Voluntary Petition for Bankruptcy On August 6, 2023 (the “ Petition Date ”), Yellow Corporation (the “ Company ”) and certain of
+its direct and indirect subsidiaries (collectively, the “ Company Parties ”) filed a voluntary petition (the “ Chapter 11 Cases ”) under Chapter 11 of the U.S. Bankruptcy
+Code (the “ Bankruptcy Code ”) in the U.S. Bankruptcy Court for the District of Delaware (the “ Bankruptcy Court ”). On the Petition Date, the Company Parties filed a
+motion with the Bankruptcy Court seeking to jointly administer the Chapter 11 Cases under the caption “ In re: Yellow Corporation, et al. ” The Company Parties will
+continue to manage their business and properties as “debtors-in-possession” under the jurisdiction of the Bankruptcy Court and in accordance with the applicable
+provisions of the Bankruptcy Code and orders of the Bankruptcy Court. On the Petition Date, the Company Parties filed certain motions with the Court generally designed to
+facilitate the Company Parties’ transition into Chapter 11. These motions seek authority from the Court for the Company Parties to obtain debtor-in-possession financing
+and make payments upon, or otherwise honor, certain obligations that arose prior to the Petition Date, including obligations related to employee wages, salaries and
+benefits, taxes, and certain vendors and other providers of goods and services that were, and in some cases continue to be, essential to the Company Parties’ busin
+
+=== RECORD 77 of 100 ===
+id: 0001341293_2012-07-19
+name: Neogenix Oncology Inc
+8-K report date: 2012-07-19
+text:
+Item 1.03. Bankruptcy or Receivership. On July 23, 2012, the Company filed a voluntary Chapter 11 bankruptcy petition with the Bankruptcy Court. The proceeding has been
+assigned Case No. 12-23557 (TJC). The Company intends to continue its ordinary course business operations and to operate as a debtor-in-possession within the bankruptcy
+proceeding. The Company hopes to use the protections provided by the Chapter 11 process to consummate the transactions contemplated by the APA. - 2 - Item 8.01. Other
+Events. On July 25, 2012, the Company issued a letter to its shareholders from James Feldman, Chairman of the Board of Directors of the Company, and made available to the
+public, regarding, among other things, the matters disclosed in Items 1.01 and 1.03 of this Current Report on Form 8-K. A copy of the letter is furnished as Exhibit 99.1
+to this Form 8-K. Item 9.01. Financial Statements and Exhibits. (d) Exhibits Exhibit 2.1* Asset Purchase Agreement between the Company and Precision Biologics, dated July
+23, 2012 Exhibit 10.1 Bridge Loan Note, dated July 19, 2012 Exhibit 99.1 Letter to Shareholders, dated July 25, 2012 * The Company hereby agrees to provide the
+Commission, upon request, copies of any omitted exhibits or schedules to this exhibit required by Item 601(b)(2) of Regulation S-K. - 3 - Signature Pursuant to the
+requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned thereunder duly a
+
+=== RECORD 78 of 100 ===
+id: 0001675634_2024-10-27
+name: ShiftPixy, Inc.  (PIXY)
+8-K report date: 2024-10-27
+text:
+Item 1.03 Bankruptcy or Receivership. On October 28, 2024, ShiftPixy, Inc. (the “Company”) filed a voluntary petition in the United States Bankruptcy Court for the
+Southern District of Florida seeking relief under Chapter 11 of Title 11 of the United States Code. Item 5.02 Departure of Directors or Certain Officers; Election of
+Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. On October 27, 2024, Whitney White, Christopher Sebes, and Martin Scott
+resigned as directors of the Company. 2
+
+=== RECORD 79 of 100 ===
+id: 0001699683_2018-11-21
+name: Longfin Corp
+8-K report date: 2018-04-12
+text:
+Item 1.03 Bankruptcy or Receivership. Item 2.01 Completion of Acquisition or Disposition of Assets. Following the unsuccessful efforts of Longfin Corp., (the “Company”)
+to restructure outstanding debt and to otherwise satisfy creditor obligations that would enable the Company to continue operations, the Company’s Board of Directors
+determined it was in the best interests of the Company’s stockholders, creditors and other interested parties to cease operations and to provide for an orderly
+liquidation of its assets by entering into an irrevocable Assignment for the Benefit of Creditors (the “Assignment”). The Assignment is a common law business liquidation
+mechanism under New Jersey law that is an alternative to a formal bankruptcy proceeding. On November 14, 2018, the Company entered into the Assignment which was filed on
+November 19, 2018 with the Monmouth County Clerk, Freehold NJ, on behalf of the Company. At the time of filing, the Company’s liabilities exceeded its assets and its
+current cash flow was insufficient to meet the obligations of the Company and its subsidiaries. Anthony Sodono, III, Esquire, with an address of 75 Livingston Avenue,
+Roseland, New Jersey 07068 (“Assignee”) has been designated Assignee and will serve in a fiduciary capacity in connection with the Assignment effective immediately. Under
+the terms of the Assignment, the Company transferred to the Assignee, in trust for the benefit of each of the Company’s creditors, all property, including but not
+
+=== RECORD 80 of 100 ===
+id: 0001603923_2019-07-01
+name: Weatherford International plc  (WFRD)
+8-K report date: 2019-07-01
+text:
+Item 1.03 Bankruptcy or Receivership. On July 1, 2019, the Weatherford Parties commenced voluntary cases under the Bankruptcy Code in the Bankruptcy Court (the “ Cases ”)
+and filed the Plan with the Bankruptcy Court. As previously disclosed, on June 28, 2019, the Company commenced a solicitation to seek acceptance of the Plan by certain of
+the Company’s creditors. The Company expects the solicitation period to end on August 1, 2019. Copies of the Plan, then in effect, and the disclosure statement related to
+the solicitation were furnished as Exhibit 99.1 to the Company’s Current Report on Form 8-K filed on June 28, 2019. The Company has filed a motion with the Bankruptcy
+Court seeking joint administration of the Cases under the caption In re Weatherford International plc, et al . The Company will continue to operate its businesses as
+“debtors-in-possession” under the jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of the Bankruptcy Code and orders of the
+Bankruptcy Court. The Plan and requested first day relief anticipate that vendors and other unsecured creditors who continue to work with the Company on existing terms
+will be paid in full and in the ordinary course of business. All existing customer and vendor contracts are expected to remain in place and be serviced in the ordinary
+course of business. Additional information about the Cases may be obtained by visiting http://www.primeclerk.com/Weatherford or by calling 844-233-5155 (Toll
+
+=== RECORD 81 of 100 ===
+id: 0001422109_2016-03-21
+name: Blue Earth, Inc.
+8-K report date: 2016-03-21
+text:
+Item 1.03 Bankruptcy or Receivership Blue Earth, Inc. (the “Company”) and its wholly-owned subsidiary, Blue Earth Tech, Inc., which employs the Company’s operating
+personnel (together with the Company, the “Debtors”) filed voluntary petitions (the “Bankruptcy Petition”) for reorganization under Chapter 11 of the United States
+Bankruptcy Code (the “Bankruptcy Code”) in the U.S. Bankruptcy Court for the Northern District of California, San Francisco Division (the “Bankruptcy Court”) on March 21,
+2016. The Chapter 11 filing was made after an agreement was reached with Jackson Investment Group, LLC (“JIG”), a senior lender and a principal shareholder of the
+Company, which declared a default on March 1, 2016 now equal to approximately $21,747,056 principal amount of secured indebtedness (plus all accrued and unpaid default
+principal amounts, interest (including default interest), expenses and fees (including late fees)), to provide necessary financing in order to restructure the Company’s
+operations. The Debtors have filed a motion with the Bankruptcy Court seeking joint administration of their Chapter 11 cases under the caption: In re: BLUE EARTH, INC.,
+et. al. Case No. 16-30296-DM. The Debtors will continue to operate their businesses as debtors-in-possession under the jurisdiction of the Bankruptcy Court, and in
+accordance with the applicable provisions of the Bankruptcy Code and orders of the Bankruptcy Court. Management intends to continue to run day-to-day business operation
+
+=== RECORD 82 of 100 ===
+id: 0000278041_2016-08-04
+name: INTERNATIONAL SHIPHOLDING CORP
+8-K report date: 2016-08-04
+text:
+Item 1.03 . Bankruptcy or Receivership On July 31, 2016, ISH and Central Gulf Lines, Inc., Coastal Carriers, Inc., Dry Bulk Americas LTD, Dry Bulk Australia LTD,
+Enterprise Ship Co., Frascati Shops, Inc ., Gulf South Shipping PTE LTD , LCI Shipholdings, Inc., LMS Shipmanagement, Inc., Marco Shipping (PTE) Ltd., Mary Ann Hudson,
+LLC, N.W. Johnsen & Co., Inc., Sheila McDevitt, LLC, Sulphur Carriers, Inc., Tower LLC, U.S. United Ocean Services, LLC, and Waterman Steamship Corporation each filed
+voluntary petitions for relief under Chapter 11 of Title 11 of the United States Code (the “ Bankruptcy Code”) in the Bankruptcy Court . The Chapter 11 Cases are being
+jointly administered under ISH’s caption and case number, In re: International Shipholding Corporation, et. al., Chapter 11 Case No 16-12220 (SMB) . The Debtors plan to
+continue to operate their businesses as “debtors-in-possession” under the jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of the
+Bankruptcy Code and orders of the Bankruptcy Court. ISH currently intends to continue operating in the normal course of business without interruption. On August 1 , 2016,
+ISH issued a press release related to the filing of the Chapter 11 petition s described above, a copy of which is attached hereto as Exhibit 99.1 and is incorporated
+herein by reference. Section 2 – Financial Information Item 2.03. Creation of a Direct Financial Obligation o r an Obligation under an Off- Balance She et Arrange
+
+=== RECORD 83 of 100 ===
+id: 0001526689_2019-11-15
+name: Generation NEXT Franchise Brands, Inc.
+8-K report date: 2019-11-15
+text:
+Item 1.03 Bankruptcy or Receivership . On December 15, 2019, Generation Next Franchise Brands, Inc. (the “Company”) filed a voluntary petition (the “Bankruptcy Petition”)
+for reorganization under Chapter 11 of the U.S. Bankruptcy Code (the “Bankruptcy Code”) in the U.S. Bankruptcy Court for the District of Nevada (the “Court”). The Company
+intends to use this court-supervised process to continue its review of a range of options to maximize value and address its financial obligations The Company continues to
+operate its business and manage its properties as a “debtor-in-possession” under the jurisdiction of the Court and in accordance with the Bankruptcy Code and orders of
+the Court. The Company has filed a number of customary “first day” motions seeking Court authorization to support its operations during the court-supervised process. The
+Company expects to receive Court approval for these requests shortly. Item 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet
+Arrangement of a Registrant The Company, Reis & Irvy’s, Inc., 19 Degrees, Inc., and Generation Next Vending Robots, Inc. (collectively, jointly and severally, the
+“Borrower”) entered into a Business Loan and Security Loan Agreement (“Loan Agreement”) with Genext Loan LLC (“Lender”). Pursuant to the Loan Agreement, entered into
+November 15, 2019 and funded November 21, 2019, the Lender agreed to loan the Company an aggregate of $300,000.00 in principal amount. The loan bears inte
+
+=== RECORD 84 of 100 ===
+id: 0001335236_2016-07-26
+name: Atlas America Public #15-2005 (A) L.P.
+8-K report date: 2016-07-26
+text:
+Item 1.03. Bankruptcy or Receivership On July 27, 2016, Atlas Resource Partners, L.P. (“ARP”) and certain of its subsidiaries (collectively with ARP, the “Debtors”) filed
+voluntary petitions for relief under Chapter 11 of Title 11 of the United States Code (“Chapter 11”) in the United States Bankruptcy Court for the Southern District of
+New York (the “Bankruptcy Court,” and the cases commenced thereby, the “Chapter 11 Filings”). The Chapter 11 Filings are expected to be jointly administered under the
+caption In re: ATLAS RESOURCE PARTNERS, L.P., et al., and are further described in the Current Report on Form 8-K filed by ARP on July 27, 2016 (File Number 001-35317).
+The Debtors include Atlas Resources, LLC, which is the Managing General Partner (the “Managing General Partner”) of ATLAS AMERICA PUBLIC #15-2005(A) L.P. (the
+“Partnership”). The Debtors intend to continue to operate their businesses as “debtors-in-possession” under the jurisdiction of the Bankruptcy Court and in accordance
+with the applicable provisions of Chapter 11 and the orders of the Bankruptcy Court. The Debtors expect to consummate the plan of reorganization and emerge from Chapter
+11 before the end of the third quarter of 2016. Item 5.03. Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year. Effective July 26, 2016, the Managing
+General Partner adopted Amendment No. 1 (the “Amendment”) to the Partnership’s Amended and Restated Certificate and Agreement of Limited Partnership (the “Part
+
+=== RECORD 85 of 100 ===
+id: 0001324759_2014-02-10
+name: Cereplast Inc  (HGYN)
+8-K report date: 2014-02-10
+text:
+Item 1.03 Bankruptcy or Receivership. On February 10, 2014, (the “ Petition Date ” ) Cereplast, Inc. (the “ Company”) filed a voluntary petition in the United States
+Bankruptcy court for the Southern District Of Indiana (the “Bankruptcy Court”) seeking relief under Chapter 11 of Title 11 of the United States Code (the “Bankruptcy
+Code”). The Chapter 11 cases are being administered under the caption “In re Cereplast, Inc.”, Case No. 14-90200-BHL-11 (the “Chapter 11 Case”). The Debtors intend to
+continue to operate their businesses as “debtors-in-possession” under the jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of the
+Bankruptcy Code and orders of the Bankruptcy Court. In connection with the Chapter 11 Case, the Debtors intend to file motions seeking Bankruptcy Court approval of
+debtor-in-possession financing. Item 2.04 Triggering Events That Accelerate or Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet
+Arrangement. The commencement of the Chapter 11 Case described in Item 1.03 above constitutes an event of default under each of the following debt instruments, if said
+instrument is deemed to be a valid instrument:” (i) The Horizon Technology Venture Loan (ii) The 7% Senior Subordinated Convertible Notes (iii) The JMJ Financial
+Promissory Note Agreement (iv) The Magna Group Agreement (v) The Hanover Holdings Agreement (vi) The IronRidge Global IV Agreement(s) (vii) The Whittymore, LLC Lease
+agreement (v
+
+=== RECORD 86 of 100 ===
+id: 0001405073_2019-11-18
+name: Approach Resources Inc
+8-K report date: 2019-11-18
+text:
+Item 1.03 Bankruptcy or Receivership. On November 18, 2019 (the “Petition Date”), Approach Resources Inc. (“Approach,” the “Company” or “we”) and all of its subsidiaries
+(the “Filing Subsidiaries and, together with Approach, the “Debtors”) filed voluntary petitions (collectively, the “Bankruptcy Petitions”) under chapter 11 (“Chapter
+11”), of Title 11 of the U.S. Code (the “Bankruptcy Code”) in the United States Bankruptcy Court for the Southern District of Texas (the “Court”). The Debtors have filed
+a motion to have their Chapter 11 cases (collectively, the “Chapter 11 Cases”) jointly administered under the caption In re Approach Resources Inc., et al . Each Debtor
+will continue to operate its business and manage its properties as a “debtor in possession” under the jurisdiction of the Court and in accordance with the applicable
+provisions of the Bankruptcy Code and the orders of the Court. On the Petition Date, the Debtors filed a number of motions with the Court generally designed to stabilize
+their operations and facilitate the Debtors’ transition into Chapter 11. Certain of these motions seek authority from the Court for the Debtors to make payments upon, or
+otherwise honor, certain obligations that arose prior to the Petition Date, including obligations related to employee wages, salaries and benefits, taxes, and certain
+holders of royalty, working and other mineral interests as required by the Debtors’ various leases and related agreements essential to the Debtors’ busi
+
+=== RECORD 87 of 100 ===
+id: 0001357361_2016-07-26
+name: Atlas America Public #15-2006 (B) L.P.
+8-K report date: 2016-07-26
+text:
+Item 1.03. Bankruptcy or Receivership On July 27, 2016, Atlas Resource Partners, L.P. (“ARP”) and certain of its subsidiaries (collectively with ARP, the “Debtors”) filed
+voluntary petitions for relief under Chapter 11 of Title 11 of the United States Code (“Chapter 11”) in the United States Bankruptcy Court for the Southern District of
+New York (the “Bankruptcy Court,” and the cases commenced thereby, the “Chapter 11 Filings”). The Chapter 11 Filings are expected to be jointly administered under the
+caption In re: ATLAS RESOURCE PARTNERS, L.P., et al., and are further described in the Current Report on Form 8-K filed by ARP on July 27, 2016 (File Number 001-35317).
+The Debtors include Atlas Resources, LLC, which is the Managing General Partner (the “Managing General Partner”) of ATLAS AMERICA PUBLIC #15-2006(B) L.P. (the
+“Partnership”). The Debtors intend to continue to operate their businesses as “debtors-in-possession” under the jurisdiction of the Bankruptcy Court and in accordance
+with the applicable provisions of Chapter 11 and the orders of the Bankruptcy Court. The Debtors expect to consummate the plan of reorganization and emerge from Chapter
+11 before the end of the third quarter of 2016. Item 5.03. Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year. Effective July 26, 2016, the Managing
+General Partner adopted Amendment No. 1 (the “Amendment”) to the Partnership’s Amended and Restated Certificate and Agreement of Limited Partnership (the “Part
+
+=== RECORD 88 of 100 ===
+id: 0000886835_2020-12-04
+name: SUPERIOR ENERGY SERVICES INC
+8-K report date: 2020-12-04
+text:
+Item 1.03 Bankruptcy or Receivership. On December 7, 2020, the Debtors filed voluntary petitions for relief (collectively, the “ Petitions ”) under the Bankruptcy Code in
+the United States Bankruptcy Court for the Southern District of Texas (Houston) (the “ Bankruptcy Court ”). In addition to the Petitions, the Debtors have filed, among
+other things, a motion with the Bankruptcy Court seeking to jointly administer the Cases under the caption “ In re: Superior Energy Services, Inc., et al. ” Concurrently,
+the Debtors also filed with the Bankruptcy Court the Plan, as contemplated by the Amended RSA. The Debtors will continue to operate their businesses as “debtors-in-
+possession” under the jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of the Bankruptcy Code and orders of the Bankruptcy Court. 5
+The Cases were filed in order to effectuate the Debtors’ Plan. Copies of the Plan and further information about the Cases can be found at https://www.kccllc.net/superior
+. Item 2.04 Triggering Events That Accelerate or Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement. The filing of the Cases
+described above in Item 1.03 constitutes an event of default under the following debt instruments (the “ Debt Instruments ”). Any efforts to enforce such payment
+obligations under the Debt Instruments are automatically stayed as a result of the filing of the Petitions and the holders’ rights of enforcement in respect
+
+=== RECORD 89 of 100 ===
+id: 0001068874_2016-10-10
+name: IMPLANT SCIENCES CORP
+8-K report date: 2016-10-10
+text:
+Item 1.03 Bankruptcy or Receivership On October 10, 2016, Implant Sciences Corporation (the “ Company ” ) and each of its subsidiaries IMX Acquisition Corp., C
+Acquisition Corp. and Accurel Systems International Corporation (collectively with the Company, the “Debtors”) filed a voluntary petition for relief under Chapter 11 of
+Title 11 of the United States Code (the “Bankruptcy Code”). The cases are pending joint administration under Case No. 16-12238 before the Honorable Brendan Linehan
+Shannon in the United States Bankruptcy Court for the District of Delaware (the “Bankruptcy Court”). The Debtors continue to operate their businesses and manage their
+properties as “debtors-in-possession” under the jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of the Bankruptcy Code and orders of
+the Bankruptcy Court. Item 7.01 Regulation FD Disclosure On October 10, 2016, the Company issued a press release announcing that the Company has entered into an asset
+purchase agreement (the “Purchase Agreement”) to sell the Company’s explosives trace detection (ETD) assets (the “Transaction”) to L-3 Communications (“L-3”) pursuant to
+a sale conducted under Section 363 of the Bankruptcy Code, and that in connection with the Purchase Agreement, the Debtors have filed voluntary petitions under Chapter 11
+of the Bankruptcy Code in the Bankruptcy Court and obtained commitments for debtor-in-possession financing of approximately $5.7 million, subject to court approv
+
+=== RECORD 90 of 100 ===
+id: 0001135906_2016-07-13
+name: EPIRUS Biopharmaceuticals, Inc.
+8-K report date: 2016-07-13
+text:
+Item 1.03. Bankruptcy or Receivership. On July 25, 2016, the Company filed a voluntary petition for relief under the provisions of Chapter 7 of Title 11 of the United
+States Code, 11 U.S.C. §§ 101 et seq. (the “Code”) in the United States Bankruptcy Court for the District of Massachusetts (the “Bankruptcy Court”). As a result of this
+filing, a Chapter 7 trustee will be appointed by the Bankruptcy Court and will assume control of the Company. The assets of the Company will be liquidated and claims paid
+in accordance with the Code. 1 Item 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangement of
+Certain Officers. In connection with the bankruptcy filing, the Chapter 7 trustee will assume control over the assets and liabilities of the Company. Accordingly, on July
+25, 2016, all of the Company’s directors have resigned from their positions as directors of the Company. As of such date, the directors of the Company were Mark H.N.
+Corrigan, M.D., J. Kevin Buchi, Daotian Fu, Ph.D., Geoffrey Duyk, M.D., Ph.D., William Hunter, M.D., Julie McHugh and Scott Rocklage, Ph.D. who also concurrently resigned
+from his position as the Company’s Chief Executive Officer. Item 8.01. Other Events. In connection with the bankruptcy filing, the Company’s Board of Directors terminated
+the employment of the Company’s remaining employees, effective as of July 25, 2016. 2
+
+=== RECORD 91 of 100 ===
+id: 0001166126_2020-05-15
+name: J C PENNEY CO INC
+8-K report date: 2020-05-15
+text:
+Item 1.03. Bankruptcy or Receivership. Voluntary Petition for Reorganization On May 15, 2020 (the “Petition Date”), J. C. Penney Company, Inc. (“J. C. Penney” or the
+“Company”) and certain of its subsidiaries (together with J. C. Penney, the “Debtors”) commenced voluntary cases (the “Chapter 11 Cases”) under chapter 11 of title 11 of
+the United States Code (the “Bankruptcy Code”) in the United States Bankruptcy Court for the Southern District of Texas (the “Bankruptcy Court”). The Bankruptcy Court has
+granted a motion seeking joint administration of the Chapter 11 Cases under the caption In re: J. C. Penney Company, Inc., et al., Case No. 20-20182 (DRJ) . The Debtors
+will continue to operate their businesses as “debtors-in-possession” under the jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of
+the Bankruptcy Code and the orders of the Bankruptcy Court. To ensure their ability to continue operating in the ordinary course of business, the Debtors have filed with
+the Bankruptcy Court motions seeking, and the Bankruptcy Court has entered, a variety of “first day” relief, including authority to access cash collateral, pay employee
+wages and benefits, honor customer programs and pay vendors and suppliers in the ordinary course for all goods and services provided after the Petition Date. On May 16,
+2020, the Bankruptcy Court entered the Order Approving Notification and Hearing Procedures for Certain Transfers of and Declarations of Worthlessnes
+
+=== RECORD 92 of 100 ===
+id: 0001561551_2018-01-26
+name: Enumeral Biomedical Holdings, Inc.
+8-K report date: 2018-01-26
+text:
+Item 1.03 Bankruptcy or Receivership. On January 29, 2018, the Company and its wholly-owned subsidiaries, Enumeral Biomedical Corp. (“EBC”) and Enumeral Securities
+Corporation, filed voluntary petitions for relief under Chapter 11 of the United States Bankruptcy Code (the “Code”) in the Bankruptcy Court. The Chapter 11 case is being
+administered under Case No. 18-10280 (the “Case”). The Company and its subsidiaries continue to operate their business as debtors in possession under the jurisdiction of
+the Bankruptcy Court and in accordance with the applicable provisions of the Code and the orders of the Bankruptcy Court. Item 2.04 Triggering Events That Accelerate or
+Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement. The filing of the Case created an event of default under the 12% Senior
+Secured Convertible Promissory Notes (the “Notes”), dated as of May 19, 2017 (the “Offering Date”), that the Company issued to certain accredited investors (the “Buyers”)
+pursuant to a Subscription Agreement between the Company and the Buyers, dated as of the Offering Date (the “Subscription Agreement”). Pursuant to the terms of the
+Subscription Agreement, the Buyers purchased 668 Units (the “Units”) of the Company’s securities, at a purchase price of $1,000 per Unit. Each Unit consists of (i) a
+Note, with a face value of $1,150, and (ii) a warrant to purchase 11,500 shares of the Company’s common stock, exercisable for a period of five years and hav
+
+=== RECORD 93 of 100 ===
+id: 0000804154_2014-12-11
+name: LITHIUM TECHNOLOGY CORP
+8-K report date: 2014-12-11
+text:
+Item 1.03 Bankruptcy or Receivership On December 5, 2014 (the "Petition Date"), Lithium Technology Corporation (the “Company”) filed a voluntary petition for relief (the
+"Chapter 11 Petition") in the United States Bankruptcy Court for the Eastern District of Texas, Alexandria Division (the "Bankruptcy Court") seeking relief under the
+provisions of Chapter 11 of Title 11 of the United States Code (the "Bankruptcy Code"). The Debtor expects to continue to operate its business as "debtor-in-possession"
+under the jurisdiction of the Bankruptcy Court and in accordance with the applicable provisions of the Bankruptcy Code during the pendency of the case under Chapter 11 of
+the Bankruptcy Code (the "Chapter 11 Case"). The Chapter 11 Case has been assigned Case No. 14-14527. About LTC: LTC is a global provider of power solutions for diverse
+applications. The company’s product consists of large lithium-ion format cylindrical cells that deliver high power and high energy density. The company designs,
+engineers, builds, and customizes lithium-ion rechargeable batteries, complete with battery management system in the fast growing markets of vehicle traction and starter
+batteries. For additional information, please visit www.lithiumtech.com.
+
+=== RECORD 94 of 100 ===
+id: 0001433833_2016-07-26
+name: Atlas Resources Public #18-2009 (C) L.P.
+8-K report date: 2016-07-26
+text:
+Item 1.03. Bankruptcy or Receivership On July 27, 2016, Atlas Resource Partners, L.P. (“ARP”) and certain of its subsidiaries (collectively with ARP, the “Debtors”) filed
+voluntary petitions for relief under Chapter 11 of Title 11 of the United States Code (“Chapter 11”) in the United States Bankruptcy Court for the Southern District of
+New York (the “Bankruptcy Court,” and the cases commenced thereby, the “Chapter 11 Filings”). The Chapter 11 Filings are expected to be jointly administered under the
+caption In re: ATLAS RESOURCE PARTNERS, L.P., et al., and are further described in the Current Report on Form 8-K filed by ARP on July 27, 2016 (File Number 001-35317).
+The Debtors include Atlas Resources, LLC, which is the Managing General Partner (the “Managing General Partner”) of ATLAS RESOURCES PUBLIC #18-2009(C) L.P. (the
+“Partnership”). The Debtors intend to continue to operate their businesses as “debtors-in-possession” under the jurisdiction of the Bankruptcy Court and in accordance
+with the applicable provisions of Chapter 11 and the orders of the Bankruptcy Court. The Debtors expect to consummate the plan of reorganization and emerge from Chapter
+11 before the end of the third quarter of 2016. Item 5.03. Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year. Effective July 26, 2016, the Managing
+General Partner adopted Amendment No. 1 (the “Amendment”) to the Partnership’s Amended and Restated Certificate and Agreement of Limited Partnership (the “Pa
+
+=== RECORD 95 of 100 ===
+id: 0001175028_2016-07-26
+name: ATLAS AMERICA PUBLIC #11-2002 LTD.
+8-K report date: 2016-07-26
+text:
+Item 1.03. Bankruptcy or Receivership On July 27, 2016, Atlas Resource Partners, L.P. (“ARP”) and certain of its subsidiaries (collectively with ARP, the “Debtors”) filed
+voluntary petitions for relief under Chapter 11 of Title 11 of the United States Code (“Chapter 11”) in the United States Bankruptcy Court for the Southern District of
+New York (the “Bankruptcy Court,” and the cases commenced thereby, the “Chapter 11 Filings”). The Chapter 11 Filings are expected to be jointly administered under the
+caption In re: ATLAS RESOURCE PARTNERS, L.P., et al., and are further described in the Current Report on Form 8-K filed by ARP on July 27, 2016 (File Number 001-35317).
+The Debtors include Atlas Resources, LLC, which is the Managing General Partner (the “Managing General Partner”) of ATLAS AMERICA PUBLIC #11-2002 LTD. (the
+“Partnership”). The Debtors intend to continue to operate their businesses as “debtors-in-possession” under the jurisdiction of the Bankruptcy Court and in accordance
+with the applicable provisions of Chapter 11 and the orders of the Bankruptcy Court. The Debtors expect to consummate the plan of reorganization and emerge from Chapter
+11 before the end of the third quarter of 2016. Item 5.03. Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year. Effective July 26, 2016, the Managing
+General Partner adopted Amendment No. 1 (the “Amendment”) to the Partnership’s Amended and Restated Certificate and Agreement of Limited Partnership (the “Partner
+
+=== RECORD 96 of 100 ===
+id: 0000739708_2018-03-14
+name: iHeartCommunications, Inc.
+8-K report date: 2018-03-14
+text:
+Item 1.03 Bankruptcy or Receivership. On March 14, 2018, iHeartMedia, Inc. (“iHeartMedia”), the indirect parent of iHeartCommunications, Inc. (the “Company”), and certain
+of its subsidiaries listed on Exhibit 99.1 hereto, including the Company (collectively, the “Debtors”), filed voluntary petitions (the “Bankruptcy Petitions”) for
+reorganization under Chapter 11 of the United States Bankruptcy Code (the “Bankruptcy Code”) in the United States Bankruptcy Court for the Southern District of Texas,
+Houston Division (the “Court”). iHeartMedia’s Chapter 11 case is being administered under the caption In re: iHeartMedia, Inc. , Case No. 18-31274 (MI). The Debtors have
+filed a motion with the Court seeking to jointly administer all of the Debtors’ Chapter 11 cases under the caption In re: iHeartMedia, Inc., et al . The Debtors will
+continue to operate their businesses as “debtors-in-possession” under the jurisdiction of the Court and in accordance with the applicable provisions of the Bankruptcy
+Code and orders of the Court. Clear Channel Outdoor Holdings, Inc. and its direct and indirect subsidiaries did not file Chapter 11 cases. Exhibit 99.1 hereto is
+incorporated by reference herein. Item 2.02 Results of Operations and Financial Condition. On March 14, 2018, in connection with the Bankruptcy Petitions, iHeartMedia
+disclosed certain information regarding its preliminary financial results for the year ended December 31, 2017 and certain other financial information, which informati
+
+=== RECORD 97 of 100 ===
+id: 0001574300_2017-05-26
+name: Content Checked Holdings, Inc.
+8-K report date: 2017-01-23
+text:
+Item 1.03. Bankruptcy or Receivership Appointment of Receiver over the Company’s Assets In connection with the Action referenced in Item 1.01 hereinabove, on or about
+January 27, 2017 the Court appointed Joel B. Weinberg (the “Receiver”) as receiver over the Assets. In appointing the Receiver, the Court granted the Receiver, among
+other matters, the duty and power to take possession, custody and control of the Assets, including without limitation all related documents, books, records and accounts
+of the Company, and the power to operate the business of the Company as a going concern, operate the business of the Company for purposes of facilitating a sale or
+liquidation of the Company and the Assets, or shutdown and cease the Company’s operations. On May 16, 2017, the Receiver sold, transferred and assigned the Assets to
+Hillair. Pursuant to the terms of the Settlement Agreement referenced in Item 1.01 hereinabove, and as more particularly described in Item 1.01 hereinabove, the Assets
+are to be transferred by Hillair to Newco, seventy percent (70%) of whose equity is to be owned by Hillair, and thirty percent (30%) of whose equity is to be owned by the
+Company. Item 5.02. Departure of Directors or Certain Officers; Election of Director; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers
+Resignation of Chief Financial Officer On February 8, 2017, John Ballard resigned as Chief Financial Officer of the Company and any of its affiliates. Item 9.01. Fi
+
+=== RECORD 98 of 100 ===
+id: 0001471261_2017-12-13
+name: Cobalt International Energy, Inc.
+8-K report date: 2017-12-13
+text:
+Item 1.03 Bankruptcy or Receivership. Commencement of Bankruptcy Cases On December 14, 2017, Cobalt International Energy, Inc. (the “ Company ”) and its affiliates listed
+on Exhibit 99.1 hereto (such affiliates, together with the Company, the “ Debtors ”), which Exhibit is incorporated herein by reference, filed voluntary petitions for
+relief (collectively, the “ Petitions ” and, the cases commenced thereby, the “ Chapter 11 Cases ”) under chapter 11 of the United States Bankruptcy Code (the “
+Bankruptcy Code ”) in the United States Bankruptcy Court for the Southern District of Texas (the “ Bankruptcy Court ”). The Debtors have filed a motion with the
+Bankruptcy Court seeking to jointly administer the Chapter 11 Cases under the caption “ In re Cobalt International Energy, Inc., et al. ” No trustee has been appointed
+and the Company will continue to manage itself and its affiliates and operate their businesses as “debtors in possession” subject to the jurisdiction of the Bankruptcy
+Court and in accordance with the applicable provisions of the Bankruptcy Code and the orders of the Bankruptcy Court. To assure ordinary course operations, the Debtors
+are seeking approval from the Bankruptcy Court of a variety of “first day” motions, including motions that authorize the Debtors to use the cash collateral (as defined in
+Section 363(a) of the Bankruptcy Code), maintain their existing cash management system and other customary relief. Item 2.04 Triggering Events That Accelerate or Inc
+[ELSEWHERE IN THE FILING] 3125-17-368742.txt : 20171214 0001193125-17-368742.hdr.sgml : 20171214 20171214061534 ACCESSION NUMBER: 0001193125-17-368742 CONFORMED
+SUBMISSION TYPE: 8-K PUBLIC DOCUMENT COUNT: 4 CONFORMED PERIOD OF REPORT: 20171213 ITEM INFORMATION: Bankruptcy or Receivership ITEM INFORMATION: Triggering Events That
+Accelerate or Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement ITEM INFORMATION: Notice of Delisting or Failure to Satisfy a
+Continued Listing Rule or Standard; Transfer of Listing ITEM INFORMATION: Financial Statements and Exhibits FILED AS OF DATE: 20171214 DATE AS OF CHANGE: 20171214 FILER:
+COMPANY DATA: COMPANY CONFORMED NAME: Cobalt International Energy, Inc. CENTRAL INDEX KEY: 0001471261 STANDARD INDUSTRIAL CLASSIFICATION: CRUDE PETROLEUM & NATURAL GAS
+[1311] IRS NUMBER: 270821169 FISCAL YEAR END: 1231 FILING VALUES: FORM TYPE: 8-K SEC AC
+
+=== RECORD 99 of 100 ===
+id: 0000029834_2015-11-02
+name: Escalera Resources Co.
+8-K report date: 2015-11-02
+text:
+Item 1.03. Bankruptcy or Receivership. On November 5, 2015, Escalera Resources Co. (“Escalera” or the “Company”) filed a voluntary petition in the United States
+Bankruptcy Court for the District of Colorado (the “Court”) seeking relief under the provisions of Chapter 11 of Title 11 of the United States Code. The Company’s Chapter
+11 case is being administered as, In re: Escalera Resources Co. , Case No. 15-22395-TBM (the “Bankruptcy Case”). Escalera will continue to operate the business as
+debtors-in-possession under the jurisdiction of the Court. The Company has filed a series of first day motions with the Court that will allow it to continue to conduct
+business without interruption. These motions are designed primarily to minimize the impact on the Company’s operations, customers and employees. On November 5, 2015, the
+Company issued a press release announcing the filing of the Bankruptcy Case. A copy of the press release is filed herewith as Exhibit 99.1 and is incorporated herein by
+reference. Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 2, 2015, the Company received a
+staff deficiency letter from The Nasdaq Stock Market (“Nasdaq”) notifying the Company that it is no longer in compliance with the minimum stockholders’ equity requirement
+for continued listing of its Series A Preferred Stock on The Nasdaq Capital Market. Nasdaq Listing Rule 5550(b)(1) requires listed companies to maintain stockhol
+
+=== RECORD 100 of 100 ===
+id: 0001681941_2022-08-31
+name: iFresh Inc
+8-K report date: 2022-08-31
+text:
+Item 1.03 Bankruptcy or Receivership. On August 31, 2022, in the matter KEYBANK NATIONAL ASSOCIATION vs. NYM HOLDING, INC., IFRESH, INC., NEW YORK MART 8 AVE., INC., NEW
+YORK MART EAST BROADWAY INC., NEW YORK SUPERMARKET EAST BROADWAY INC., NEW YORK MART GROUP INC., MING’S SUPERMARKET, INC., NEW YORK MART MOTT ST., INC., NEW YORK MART
+ROOSEVELT, INC., NEW YORK MART SUNRISE, INC., ZEN MKT QUINCY, INC., STRONG AMERICA LIMITED, IFRESH E. COLONIAL INC., IFRESH GLEN COVE INC., IFRESH BELLAIRE, INC., NEW
+YORK MART AVE U 2ND INC., NEW YORK MART CT, INC., NEW YORK MART N. MIAMI INC., and NYM MILFORD, LLC (C.A. No. 22-1134 (UNA)), the United States District Court of District
+of Delaware (the “Court”) issued an Order Appointing Receiver (the “Order”), upon a motion made by Keybank National Association (“Keybank”) which was consented to by all
+the above-captioned defendants (the “Defendants”), for the appointment and creation of a receiver to take exclusive custody, control and management of certain collateral
+(the “Receivership Assets”) made by the Defendants in favor of KeyBank pursuant to a certain pledge agreement and security agreement in connection with a loan arrangement
+with Keybank (the “Loan”). Pursuant to the Order, effective as of September 6, 2022 (the “Effective Date”), the Court appointed Cynthia Romano, acting on behalf of
+CohnReznick LLP, as receiver (the “Receiver”) to take exclusive custody, control, and management of the Receivership Assets, which include: (i) all th
+

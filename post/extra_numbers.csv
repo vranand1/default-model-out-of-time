@@ -1,0 +1,42 @@
+count,value,note,share_percent
+registrants in the statement panel,13929.0,,
+registrants whose last annual report was filed before 1 June 2024,7889.0,,
+"of these, with no default event (rule A: no distinct default event)",7270.0,52.2% of all registrants,52.2
+"of these, with no default event (rule B: no row marked as a default)",7257.0,52.1% of all registrants,52.1
+distinct default events,787.0,,
+rows of the sample,54810.0,,
+rows of the sample with equity at or below zero,6690.0,12.2% of the sample's rows,12.2
+development rows,28093.0,,
+development rows that are flagged,218.0,"7.8 per 1,000 development rows",
+registrants with a development row,6262.0,,
+test rows,23027.0,,
+registrants with a test row,5250.0,,
+rows of observation year 2025,3522.0,,
+rows of observation year 2025 with interest cover missing,2488.0,70.6% of the rows of 2025,70.6
+"interest cover missing, lowest share in a year before 2025 (per cent)",33.0,33.3% in 2013,33.3
+"interest cover missing, highest share in a year before 2025 (per cent)",42.0,42.2% in 2024,42.2
+test rows of registrants with no development row,6645.0,28.9% of test rows,28.9
+registrants with a test row and no development row,1983.0,,
+share of the test rows of 2020 from registrants with no development row (per cent),13.0,13.3%,13.3
+share of the test rows of 2025 from registrants with no development row (per cent),37.0,37.3%,37.3
+dispersion of the six yearly counts around the model's predictions,13.3,computed after the opening,
+dispersion of the six yearly counts around a flat rate,12.2,computed after the opening,
+flagged test rows the model predicted,192.7,"8.4 per 1,000 test rows",
+test rows that are flagged,219.0,"9.5 per 1,000 test rows; from the output of the one logged opening",
+flagged rows of the sample,478.0,,
+distinct default events behind the flagged rows of the sample,477.0,,
+default events with an annual report filed in the 365 days before,552.0,70.1% of distinct default events,70.1
+default events with no such report,235.0,29.9% of distinct default events,29.9
+default events whose report the naive clock flags although it was filed on or after the event,81.0,10.3% of distinct default events,10.3
+"pooled bands, bands 1 to 8: test rows",18072.0,from the output of the one logged opening,
+"pooled bands, bands 1 to 8: flagged rows",62.0,,
+"pooled bands, bands 1 to 8: predicted flagged rows",39.6,,
+"pooled bands, bands 1 to 8: flagged per 1,000 rows",3.4,,
+"pooled bands, bands 1 to 8: predicted per 1,000 rows",2.2,,
+"pooled bands, bands 9 and 10: test rows",4955.0,from the output of the one logged opening,
+"pooled bands, bands 9 and 10: flagged rows",157.0,,
+"pooled bands, bands 9 and 10: predicted flagged rows",153.1,,
+"pooled bands, bands 9 and 10: flagged per 1,000 rows",31.7,,
+"pooled bands, bands 9 and 10: predicted per 1,000 rows",30.9,,
+first fit on seven inputs: coefficient of the indicator for equity at or below zero,-0.167,development rows only,
+"first fit on seven inputs: its standard error, clustered by registrant",0.105,,

@@ -1,0 +1,50 @@
+[
+{
+"id": "0000931336_2019-11-12",
+"debtor": "registrant",
+"proceeding": "chapter11",
+"stage": "commencement",
+"petition_date": "2019-11-12",
+"evidence": "Dean Foods Company (“Dean Foods” or the “Company”) and substantially all of its wholly-owned subsidiaries"
+},
+{
+"id": "0001464865_2018-02-07",
+"debtor": "registrant",
+"proceeding": "receivership",
+"stage": "commencement",
+"petition_date": "2017-11-06",
+"evidence": "appointed Angela Collette the receiver (“Receiver”) over the Company and its property"
+},
+{
+"id": "0001541354_2015-01-13",
+"debtor": "not_an_event",
+"proceeding": "none",
+"stage": "unclear",
+"petition_date": null,
+"evidence": "Item 1.03. Entry into a Material Definitive Agreement. On January 13, 2015, Apollo Energy Services"
+},
+{
+"id": "0000941020_2014-04-22",
+"debtor": "registrant",
+"proceeding": "chapter11",
+"stage": "commencement",
+"petition_date": "2014-04-18",
+"evidence": "GeneLink, Inc. (“GeneLink”) filed a voluntary petition for reorganization for itself and its subsidiaries"
+},
+{
+"id": "0000028823_2023-05-30",
+"debtor": "unclear",
+"proceeding": "chapter11",
+"stage": "commencement",
+"petition_date": "2023-06-01",
+"evidence": "the Debtors commenced the Chapter 11 Cases in the U.S. Bankruptcy Court"
+},
+{
+"id": "0001496268_2020-01-14",
+"debtor": "registrant",
+"proceeding": "chapter11",
+"stage": "commencement",
+"petition_date": "2020-01-14",
+"evidence": "REVA Medical, Inc. (the “Company,” or the “Debtor”) filed a voluntary petition for relief under"
+}
+]

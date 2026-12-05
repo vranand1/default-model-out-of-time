@@ -1,0 +1,11 @@
+step,rows,flagged_rows,registrants,rows_removed
+all rows of the statement panel (as-of clock),93789,554,13929,0
+filed on or before the last observation date (outcome window complete),88314,536,13475,5475
+filed on or after 2012-01-01 (every registrant files machine-readable statements),86021,532,13372,2293
+not 0-730 days after own default event (report of a firm already in default),85732,532,13364,289
+not 365 days before to 730 days after a set-aside event (outcome unknowable),85702,532,13360,30
+"not 365 days before to 730 days after a second registrant's event (one bankruptcy, one flag)",85673,532,13356,29
+industry code recorded (population must be shown non-financial),85275,532,13176,398
+"industry code outside 6000-6799 (banks, insurers, property trusts)",64379,494,9722,20896
+"total assets at least $1,000,000 (no shells)",55333,481,8309,9046
+full-year income statement (comparable flows),54810,478,8269,523

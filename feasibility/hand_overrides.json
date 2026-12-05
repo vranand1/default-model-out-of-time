@@ -1,0 +1,282 @@
+[
+ {
+  "id": "0001379895_2016-12-09",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2016-12-09",
+  "evidence": "Illinois Power Generating Company (Genco or the Debtor) filed a voluntary petition"
+ },
+ {
+  "id": "0001055454_2013-01-28",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2013-01-28",
+  "evidence": "School Specialty, Inc. (the Company) and certain of its wholly-owned subsidiaries ... filed voluntary petitions"
+ },
+ {
+  "id": "0001275712_2014-04-30",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2014-05-04",
+  "evidence": "GSE Holding, Inc. (the Company) and certain of its affiliates ... the Debtors filed voluntary petitions"
+ },
+ {
+  "id": "0001549756_2016-05-10",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2016-05-11",
+  "evidence": "LinnCo, LLC ... (the Company) ... the Debtors, filed voluntary petitions"
+ },
+ {
+  "id": "0001490636_2017-03-13",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2017-03-13",
+  "evidence": "Gordmans Stores, Inc. (the Company) and its subsidiaries ... filed voluntary petitions"
+ },
+ {
+  "id": "0001013871_2017-06-12",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2017-06-14",
+  "evidence": "the GenOn Entities commenced the Chapter 11 Cases"
+ },
+ {
+  "id": "0001281774_2020-09-08",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2020-09-14",
+  "evidence": "Town Sports International, LLC, TSI Holdings II, LLC and certain subsidiaries ... the Debtors"
+ },
+ {
+  "id": "0000850261_2023-02-13",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2023-02-13",
+  "evidence": "the Company and its wholly-owned direct subsidiary ... commenced voluntary proceedings under Chapter 11"
+ },
+ {
+  "id": "0001592058_2023-01-17",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2023-01-17",
+  "evidence": "Party City Holdco Inc. (the Company) and certain of its subsidiaries ... filed voluntary petitions"
+ },
+ {
+  "id": "0000028823_2023-05-30",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2023-06-01",
+  "evidence": "On June 1, 2023, the Debtors commenced the Chapter 11 Cases in the U.S. Bankruptcy Court"
+ },
+ {
+  "id": "0001377630_2023-04-11",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2023-04-11",
+  "evidence": "National CineMedia, LLC, the operating company for National CineMedia Inc., filed a voluntary petition"
+ },
+ {
+  "id": "0001459417_2024-07-24",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2024-07-25",
+  "evidence": "on July 25, 2024 (the Petition Date), the Company commenced voluntary cases under chapter 11 (from the full 8-K, read 23 Nov 2026; the excerpt did not reach this sentence)"
+ },
+ {
+  "id": "0001506928_2025-02-04",
+  "debtor": "registrant",
+  "proceeding": "assignment_or_liquidation",
+  "stage": "commencement",
+  "petition_date": "2025-02-10",
+  "evidence": "The Company entered into the Assignment Agreement on February 10, 2025"
+ },
+ {
+  "id": "0001220754_2025-08-14",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2025-08-20",
+  "evidence": "On August 20, 2025 (the Petition Date), the Company commenced voluntary cases under chapter 11 (from the full 8-K, read 23 Nov 2026; the excerpt did not reach this sentence)"
+ },
+ {
+  "id": "0001721741_2025-11-26",
+  "debtor": "registrant",
+  "proceeding": "assignment_or_liquidation",
+  "stage": "commencement",
+  "petition_date": "2025-11-28",
+  "evidence": "on November 28, 2025 ... the Company entered into a general assignment ... for the benefit of the Company's creditors"
+ },
+ {
+  "id": "0001347242_2026-03-30",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": null,
+  "evidence": "[Company Name, Inc.] (the Company) ... filed voluntary petitions (unfilled template in the filing)"
+ },
+ {
+  "id": "0001590695_2026-08-21",
+  "debtor": "subsidiary_only",
+  "proceeding": "assignment_or_liquidation",
+  "stage": "commencement",
+  "petition_date": null,
+  "evidence": "The Company did not make an assignment for the benefit of creditors"
+ },
+ {
+  "id": "0001583077_2021-05-13",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2021-05-19",
+  "evidence": "On May 19, 2021 (the Petition Date), the Debtors filed voluntary petitions (Debtors defined outside the excerpt; inferred)"
+ },
+ {
+  "id": "0001205181_2017-01-19",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2012-09-11",
+  "evidence": "same case as this firm's 2012 event (final decree)"
+ },
+ {
+  "id": "0001045309_2014-02-03",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2001-04-02",
+  "evidence": "emergence 8-K; petition date from public record, not from the excerpt"
+ },
+ {
+  "id": "0001023291_2015-12-07",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2014-04-29",
+  "evidence": "plan confirmation 8-K; petition date from public record, not from the excerpt"
+ },
+ {
+  "id": "0001698113_2023-12-19",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2023-12-26",
+  "evidence": "on December 26, 2023 (the Petition Date), the Debtors filed voluntary petitions (from the full filing; the excerpt was cut before this sentence)"
+ },
+ {
+  "id": "0000885322_2013-08-12",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2013-08-12",
+  "evidence": "On August 12, 2013 (the Petition Date), Anchor BanCorp Wisconsin Inc. filed a voluntary petition for relief (from the full 8-K, read 23 Nov 2026; the excerpt did not reach this sentence)"
+ },
+ {
+  "id": "0001508677_2015-06-14",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2015-06-14",
+  "evidence": "On June 14, 2015, Colt Defense LLC ... and certain of their subsidiaries and affiliates filed voluntary petitions (from the full 8-K, read 23 Nov 2026; the excerpt did not reach this sentence)"
+ },
+ {
+  "id": "0000728249_2015-09-30",
+  "debtor": "registrant",
+  "proceeding": "chapter7",
+  "stage": "commencement",
+  "petition_date": "2015-09-30",
+  "evidence": "On September 30, 2015, Interphase Corporation ceased operations and commenced bankruptcy proceedings by filing a voluntary petition (from the full 8-K, read 23 Nov 2026; the excerpt did not reach this sentence)"
+ },
+ {
+  "id": "0001367311_2016-12-20",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2016-12-20",
+  "evidence": "On December 20, 2016, Dakota Plains Holdings, Inc. and its wholly-owned subsidiaries filed a voluntary petition (from the full 8-K, read 23 Nov 2026; the excerpt did not reach this sentence)"
+ },
+ {
+  "id": "0001093207_2017-08-11",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2017-08-13",
+  "evidence": "On August 13, 2017, Crossroads Systems, Inc. filed a voluntary petition for relief under Chapter 11 (from the full 8-K, read 23 Nov 2026; the excerpt did not reach this sentence)"
+ },
+ {
+  "id": "0001178104_2017-12-11",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2017-12-11",
+  "evidence": "On December 11, 2017, Dextera Surgical filed a voluntary petition for reorganization under Chapter 11 (from the full 8-K, read 23 Nov 2026; the excerpt did not reach this sentence)"
+ },
+ {
+  "id": "0001586105_2018-10-29",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2018-10-30",
+  "evidence": "On October 30, 2018, the Debtors filed the Bankruptcy Petitions (from the full 8-K, read 23 Nov 2026; the excerpt did not reach this sentence)"
+ },
+ {
+  "id": "0001265572_2019-04-30",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2019-04-30",
+  "evidence": "On April 30, 2019, the Company filed the chapter 11 cases (from the full 8-K, read 23 Nov 2026; the excerpt did not reach this sentence)"
+ },
+ {
+  "id": "0001045425_2019-08-27",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2019-08-30",
+  "evidence": "On August 30, 2019, RAIT Financial Trust and its affiliates filed voluntary bankruptcy cases under chapter 11 (from the full 8-K, read 23 Nov 2026; the excerpt did not reach this sentence)"
+ },
+ {
+  "id": "0001315255_2021-10-27",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2021-10-31",
+  "evidence": "on October 31, 2021, the Company and its direct and indirect subsidiaries filed voluntary petitions for relief (from the full 8-K, read 23 Nov 2026; the excerpt did not reach this sentence)"
+ },
+ {
+  "id": "0000866609_2022-04-10",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2022-04-12",
+  "evidence": "On April 12, 2022, the Company Parties filed the Chapter 11 Cases in the Bankruptcy Court (from the full 8-K, read 23 Nov 2026; the excerpt did not reach this sentence)"
+ },
+ {
+  "id": "0001870997_2023-03-09",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2023-03-10",
+  "evidence": "On March 10, 2023 (the Petition Date), Loyalty Ventures Inc. and certain of its direct and indirect subsidiaries filed voluntary petitions (from the full 8-K, read 23 Nov 2026; the excerpt did not reach this sentence)"
+ },
+ {
+  "id": "0001761510_2025-11-03",
+  "debtor": "registrant",
+  "proceeding": "chapter15_or_foreign",
+  "stage": "commencement",
+  "petition_date": "2025-11-07",
+  "evidence": "Initial Order made November 7, 2025 (exhibit list of the full 8-K, read 23 Nov 2026); the Supreme Court of British Columbia has issued an initial order granting the Company protection under the CCAA"
+ }
+]

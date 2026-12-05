@@ -1,0 +1,68 @@
+REHEARSAL on development rows (left-out probabilities); the test years stay sealed
+plan: {"headline": "model, all rows", "secondary": ["by year", "new registrants", "lease step"], "reps": 2000, "seed": 5, "confidence": 0.95, "bands": 10, "level_holds": [0.5, 1.5], "cost": "reported minus delivered"}
+
+1. the rows scored: 28,093 rows, 218 flagged (7.76 per 1,000), 6,262 registrants, 217 with a flagged row
+   naive sample, same years: 28,127 rows, 193 flagged
+
+2. accuracy ratios, with 95% intervals from 2,000 resamples (seed 5)
+                                          result   rows flagged  estimate   low  high    se  resamples_used
+                                 model, all rows 28,093     218     0.745 0.705 0.782 0.020            2000
+              model, rows with a benchmark score 23,635     195     0.756 0.717 0.792 0.019            2000
+          benchmark, rows with a benchmark score 23,635     195     0.606 0.558 0.650 0.023            2000
+   benchmark with the lease step, rows with both 23,635     195     0.606 0.558 0.650 0.023            2000
+benchmark without the lease step, rows with both 23,635     195     0.606 0.558 0.650 0.023            2000
+            naive fit on its own rows (reported) 28,127     193     0.779 0.741 0.814 0.019            2000
+         naive fit on the as-of rows (delivered) 28,093     218     0.761 0.726 0.794 0.018            2000
+
+3. differences, each computed on the same resamples
+                        result  estimate    low  high    se  resamples_used
+         model minus benchmark     0.151  0.107 0.193 0.022            2000
+      reported minus delivered     0.017 -0.006 0.044 0.013            2000
+     naive fit minus as-of fit     0.017  0.008 0.027 0.005            2000
+lease step: with minus without     0.000 -0.000 0.000 0.000            2000
+   In a rehearsal the lines about the naive fit use rows that fit has seen, and only 16 development rows have a lease
+   liability, so the two benchmark lines agree. These lines show that the code runs and nothing more.
+
+   headline, fixed in the plan: model, all rows
+   cuts the plan says your section will show whatever they are: by year, new registrants, lease step
+   cost of the naive clock, as the plan names it: reported minus delivered
+
+4. share of flagged rows in the riskiest tenth and fifth of the 23,635 rows with a benchmark score (195 flagged; 4,458 rows have none, 23 flagged)
+   model      riskiest tenth  55.9%   riskiest fifth  82.6%
+   benchmark  riskiest tenth  24.6%   riskiest fifth  58.5%
+
+5. the level: predicted 217.8 flagged rows, observed 218; observed / predicted 1.001 (95% interval 0.873 to 1.134)
+   the plan calls the level held between 0.5 and 1.5: the ratio is inside that range
+   That interval resamples registrants and holds the years fixed, so it is too narrow to judge the level by (lesson 5.7).
+   Dispersion on the 7 development years: 2.03 (a 95% range for it: 0.8 to 9.8). With 2.03, a right model's level on these rows would
+   fall between 0.81 and 1.19 in 95% of periods of this length.
+
+6. calibration by band (10 bands cut at equal counts of development rows; a band holds probabilities above 'from' and up to 'to')
+ band  from_per_1000  to_per_1000  rows flagged  predicted  observed_per_1000  predicted_per_1000
+    1           0.00         0.17  2550       1       0.31               0.39                0.12
+    2           0.17         0.31  2961       1       0.69               0.34                0.23
+    3           0.31         0.53  3081       0       1.26               0.00                0.41
+    4           0.53         0.87  2618       1       1.79               0.38                0.68
+    5           0.87         1.71  2896       4       3.58               1.38                1.24
+    6           1.71         2.84  2694       4       6.07               1.48                2.25
+    7           2.84         4.78  3002      11      11.17               3.66                3.72
+    8           4.78         9.46  2653      19      17.84               7.16                6.72
+    9           9.46        23.51  2792      60      43.05              21.49               15.42
+   10          23.51      1000.00  2846     117     132.07              41.11               46.41
+   calibration fit: constant -0.228 (standard error 0.204), slope 0.939 (standard error 0.050); right probabilities give 0 and 1
+
+7. by observation year. range_low and range_high: the independence range, where the count of flagged rows would fall
+   95% of the time if the model were right and rows defaulted independently
+ obs_year  rows flagged predicted  observed_over_predicted range_low range_high  outside_range  accuracy_ratio  ar_low  ar_high  resamples_used
+     2012 4,286      30      28.3                    1.062        18         39          False           0.772   0.635    0.872            2000
+     2013 4,141      17      31.6                    0.538        21         43           True           0.840   0.781    0.890            2000
+     2014 4,144      34      31.3                    1.086        21         43          False           0.721   0.613    0.805            2000
+     2015 4,136      39      31.6                    1.234        21         43          False           0.685   0.598    0.766            2000
+     2016 3,952      44      34.5                    1.275        24         46          False           0.772   0.676    0.850            2000
+     2017 3,737      27      31.1                    0.869        21         42          False           0.689   0.568    0.794            2000
+     2018 3,697      27      29.4                    0.917        19         40          False           0.765   0.646    0.866            2000
+   A year with few flagged rows can come up with none in a resample; resamples_used says how many gave an accuracy ratio.
+
+8. (registrants with and without a development row: printed only with --open; every development row has one)
+
+wrote results_rehearsal.csv, calibration_rehearsal.csv, by_year_rehearsal.csv, fig_test_rehearsal.png

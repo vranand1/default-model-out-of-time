@@ -1,0 +1,58 @@
+{
+ "events_read": 912,
+ "debtor": {
+  "registrant": 797,
+  "subsidiary_only": 69,
+  "not_an_event": 12,
+  "affiliate_only": 25,
+  "unclear": 9
+ },
+ "proceeding_defaults": {
+  "chapter11": 663,
+  "chapter15_or_foreign": 15,
+  "receivership": 34,
+  "chapter7": 68,
+  "unclear": 3,
+  "assignment_or_liquidation": 14
+ },
+ "stage_defaults": {
+  "commencement": 770,
+  "later_stage": 26,
+  "unclear": 1
+ },
+ "defaults": 797,
+ "dup_same_firm": 6,
+ "dup_coregistrant": 10,
+ "dup_family": 9,
+ "label_source": {
+  "reader": 881,
+  "hand": 31
+ },
+ "distinct_defaults": 772,
+ "date_moved_gt30d": 21,
+ "date_uncertain": 2,
+ "usable": 540,
+ "usable_date_uncertain": 2,
+ "lookahead_events": 81,
+ "usable_by_obs_year": {
+  "2011": 4,
+  "2012": 36,
+  "2013": 21,
+  "2014": 35,
+  "2015": 41,
+  "2016": 46,
+  "2017": 32,
+  "2018": 29,
+  "2019": 42,
+  "2020": 51,
+  "2021": 9,
+  "2022": 32,
+  "2023": 69,
+  "2024": 51,
+  "2025": 26,
+  "2026": 16
+ },
+ "usable_dev_le_2019": 286,
+ "usable_test_2021_2025": 187,
+ "same_date_groups": 39
+}

@@ -1,0 +1,174 @@
+{
+  "cik": 9999999,
+  "entityName": "Example Widgets Corp (synthetic test document, not a real registrant)",
+  "_comment": [
+    "Written by hand for tests/test_edgar.py, in the shape of the SEC companyfacts API. All figures are made up.",
+    "Fiscal 2021: its only annual report arrived 546 days after the period end, so the panel rules drop it.",
+    "Fiscal 2022: one 10-K (filing -23-000010), which also repeats the 2021 balance sheet as a comparative.",
+    "Fiscal 2023: a 10-K (-24-000012), then a 10-K/A (-24-000030) with restated figures. The first report wins.",
+    "Fiscal 2024: one 10-K (-25-000011). It restates the 2023 comparatives; those must not reach the 2023 row.",
+    "A 10-Q, a quarterly income figure and a fact in euros are present and must all be ignored.",
+    "In fiscal 2024 total liabilities, D&A, interest and borrowings are tagged only through fallback tags."
+  ],
+  "facts": {
+    "dei": {
+      "EntityCommonStockSharesOutstanding": {
+        "label": "Entity Common Stock, Shares Outstanding",
+        "units": {
+          "shares": [
+            {"end": "2025-02-14", "val": 250000000, "accn": "0009999999-25-000011", "fy": 2024, "fp": "FY", "form": "10-K", "filed": "2025-02-25"}
+          ]
+        }
+      }
+    },
+    "us-gaap": {
+      "Assets": {
+        "label": "Assets",
+        "units": {
+          "USD": [
+            {"end": "2021-12-31", "val": 4000000000, "accn": "0009999999-23-000010", "fy": 2022, "fp": "FY", "form": "10-K", "filed": "2023-02-20"},
+            {"end": "2022-12-31", "val": 4200000000, "accn": "0009999999-23-000010", "fy": 2022, "fp": "FY", "form": "10-K", "filed": "2023-02-20"},
+            {"end": "2021-12-31", "val": 4000000000, "accn": "0009999999-23-000020", "fy": 2021, "fp": "FY", "form": "10-K", "filed": "2023-06-30"},
+            {"end": "2022-12-31", "val": 4200000000, "accn": "0009999999-24-000012", "fy": 2023, "fp": "FY", "form": "10-K", "filed": "2024-02-22"},
+            {"end": "2023-12-31", "val": 4500000000, "accn": "0009999999-24-000012", "fy": 2023, "fp": "FY", "form": "10-K", "filed": "2024-02-22"},
+            {"end": "2023-12-31", "val": 4550000000, "accn": "0009999999-24-000030", "fy": 2023, "fp": "FY", "form": "10-K/A", "filed": "2024-05-10"},
+            {"end": "2023-12-31", "val": 4600000000, "accn": "0009999999-25-000011", "fy": 2024, "fp": "FY", "form": "10-K", "filed": "2025-02-25"},
+            {"end": "2024-12-31", "val": 5000000000, "accn": "0009999999-25-000011", "fy": 2024, "fp": "FY", "form": "10-K", "filed": "2025-02-25"},
+            {"end": "2025-03-31", "val": 5100000000, "accn": "0009999999-25-000040", "fy": 2025, "fp": "Q1", "form": "10-Q", "filed": "2025-05-05"}
+          ],
+          "EUR": [
+            {"end": "2024-12-31", "val": 1, "accn": "0009999999-25-000011", "fy": 2024, "fp": "FY", "form": "10-K", "filed": "2025-02-25"}
+          ]
+        }
+      },
+      "Liabilities": {
+        "label": "Liabilities",
+        "units": {
+          "USD": [
+            {"end": "2022-12-31", "val": 2600000000, "accn": "0009999999-23-000010", "fy": 2022, "fp": "FY", "form": "10-K", "filed": "2023-02-20"},
+            {"end": "2023-12-31", "val": 2900000000, "accn": "0009999999-24-000012", "fy": 2023, "fp": "FY", "form": "10-K", "filed": "2024-02-22"}
+          ]
+        }
+      },
+      "LiabilitiesAndStockholdersEquity": {
+        "label": "Liabilities and Equity",
+        "units": {
+          "USD": [
+            {"end": "2024-12-31", "val": 5000000000, "accn": "0009999999-25-000011", "fy": 2024, "fp": "FY", "form": "10-K", "filed": "2025-02-25"}
+          ]
+        }
+      },
+      "StockholdersEquity": {
+        "label": "Equity, Attributable to Parent",
+        "units": {
+          "USD": [
+            {"end": "2024-12-31", "val": 1700000000, "accn": "0009999999-25-000011", "fy": 2024, "fp": "FY", "form": "10-K", "filed": "2025-02-25"}
+          ]
+        }
+      },
+      "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest": {
+        "label": "Equity, Including Portion Attributable to Noncontrolling Interest",
+        "units": {
+          "USD": [
+            {"end": "2024-12-31", "val": 1800000000, "accn": "0009999999-25-000011", "fy": 2024, "fp": "FY", "form": "10-K", "filed": "2025-02-25"}
+          ]
+        }
+      },
+      "AssetsCurrent": {
+        "label": "Assets, Current",
+        "units": {
+          "USD": [
+            {"end": "2023-12-31", "val": 1750000000, "accn": "0009999999-25-000011", "fy": 2024, "fp": "FY", "form": "10-K", "filed": "2025-02-25"},
+            {"end": "2024-12-31", "val": 1900000000, "accn": "0009999999-25-000011", "fy": 2024, "fp": "FY", "form": "10-K", "filed": "2025-02-25"}
+          ]
+        }
+      },
+      "LiabilitiesCurrent": {
+        "label": "Liabilities, Current",
+        "units": {
+          "USD": [
+            {"end": "2024-12-31", "val": 1200000000, "accn": "0009999999-25-000011", "fy": 2024, "fp": "FY", "form": "10-K", "filed": "2025-02-25"}
+          ]
+        }
+      },
+      "LongTermDebtNoncurrent": {
+        "label": "Long-term Debt, Excluding Current Maturities",
+        "units": {
+          "USD": [
+            {"end": "2024-12-31", "val": 1400000000, "accn": "0009999999-25-000011", "fy": 2024, "fp": "FY", "form": "10-K", "filed": "2025-02-25"}
+          ]
+        }
+      },
+      "LongTermDebtCurrent": {
+        "label": "Long-term Debt, Current Maturities",
+        "units": {
+          "USD": [
+            {"end": "2024-12-31", "val": 100000000, "accn": "0009999999-25-000011", "fy": 2024, "fp": "FY", "form": "10-K", "filed": "2025-02-25"}
+          ]
+        }
+      },
+      "ShortTermBorrowings": {
+        "label": "Short-term Debt",
+        "units": {
+          "USD": [
+            {"end": "2024-12-31", "val": 50000000, "accn": "0009999999-25-000011", "fy": 2024, "fp": "FY", "form": "10-K", "filed": "2025-02-25"}
+          ]
+        }
+      },
+      "OperatingLeaseLiabilityNoncurrent": {
+        "label": "Operating Lease, Liability, Noncurrent",
+        "units": {
+          "USD": [
+            {"end": "2024-12-31", "val": 240000000, "accn": "0009999999-25-000011", "fy": 2024, "fp": "FY", "form": "10-K", "filed": "2025-02-25"}
+          ]
+        }
+      },
+      "OperatingLeaseLiabilityCurrent": {
+        "label": "Operating Lease, Liability, Current",
+        "units": {
+          "USD": [
+            {"end": "2024-12-31", "val": 60000000, "accn": "0009999999-25-000011", "fy": 2024, "fp": "FY", "form": "10-K", "filed": "2025-02-25"}
+          ]
+        }
+      },
+      "NetIncomeLoss": {
+        "label": "Net Income (Loss) Attributable to Parent",
+        "units": {
+          "USD": [
+            {"start": "2022-01-01", "end": "2022-12-31", "val": 150000000, "accn": "0009999999-23-000010", "fy": 2022, "fp": "FY", "form": "10-K", "filed": "2023-02-20"},
+            {"start": "2023-01-01", "end": "2023-12-31", "val": 180000000, "accn": "0009999999-24-000012", "fy": 2023, "fp": "FY", "form": "10-K", "filed": "2024-02-22"},
+            {"start": "2023-01-01", "end": "2023-12-31", "val": 170000000, "accn": "0009999999-24-000030", "fy": 2023, "fp": "FY", "form": "10-K/A", "filed": "2024-05-10"},
+            {"start": "2023-01-01", "end": "2023-12-31", "val": 185000000, "accn": "0009999999-25-000011", "fy": 2024, "fp": "FY", "form": "10-K", "filed": "2025-02-25"},
+            {"start": "2024-01-01", "end": "2024-12-31", "val": 210000000, "accn": "0009999999-25-000011", "fy": 2024, "fp": "FY", "form": "10-K", "filed": "2025-02-25"},
+            {"start": "2024-10-01", "end": "2024-12-31", "val": 55000000, "accn": "0009999999-25-000011", "fy": 2024, "fp": "FY", "form": "10-K", "filed": "2025-02-25"},
+            {"start": "2025-01-01", "end": "2025-03-31", "val": 60000000, "accn": "0009999999-25-000040", "fy": 2025, "fp": "Q1", "form": "10-Q", "filed": "2025-05-05"}
+          ]
+        }
+      },
+      "OperatingIncomeLoss": {
+        "label": "Operating Income (Loss)",
+        "units": {
+          "USD": [
+            {"start": "2024-01-01", "end": "2024-12-31", "val": 400000000, "accn": "0009999999-25-000011", "fy": 2024, "fp": "FY", "form": "10-K", "filed": "2025-02-25"}
+          ]
+        }
+      },
+      "DepreciationAndAmortization": {
+        "label": "Depreciation, Depletion and Amortization",
+        "units": {
+          "USD": [
+            {"start": "2024-01-01", "end": "2024-12-31", "val": 150000000, "accn": "0009999999-25-000011", "fy": 2024, "fp": "FY", "form": "10-K", "filed": "2025-02-25"}
+          ]
+        }
+      },
+      "InterestAndDebtExpense": {
+        "label": "Interest and Debt Expense",
+        "units": {
+          "USD": [
+            {"start": "2024-01-01", "end": "2024-12-31", "val": 90000000, "accn": "0009999999-25-000011", "fy": 2024, "fp": "FY", "form": "10-K", "filed": "2025-02-25"}
+          ]
+        }
+      }
+    }
+  }
+}

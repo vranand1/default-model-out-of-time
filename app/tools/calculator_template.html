@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<!-- The browser enforces the privacy line below: no script on this page may open a connection or submit a form. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; base-uri 'none'; form-action 'none'">
+<title>Default probability calculator: a research demonstration</title>
+<meta name="description" content="Type an annual report's line items and see the 12-month default probability a research model gives them, input by input. Research demonstration, not credit advice.">
+<!-- The one external request of this page: the typefaces. The page works without it (fallback fonts). -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<style>
+  :root {
+    --paper: #F6F2E9;
+    --surface: #FCFAF5;
+    --inset: #EEE8DA;
+    --ink: #15171B;
+    --ink-2: #4D5259;
+    --rule: rgba(21, 23, 27, 0.18);
+    --action: #1D4ED8;
+    --attention: #8C5A0E;
+    --positive: #1F7A4D;
+    --negative: #B42318;
+    --serif: Fraunces, Georgia, 'Times New Roman', serif;
+    --sans: 'IBM Plex Sans', Helvetica, Arial, sans-serif;
+    --mono: 'IBM Plex Mono', ui-monospace, Menlo, monospace;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { color-scheme: only light; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 400 16px/1.55 var(--sans);
+  }
+  .page { max-width: 960px; margin: 0 auto; padding: 32px 16px 64px; }
+  .prose { max-width: 68ch; }
+  h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.2; margin: 0; }
+  h1 { font-size: 40px; }
+  h2 { font-size: 24px; }
+  h3 { font-size: 18px; }
+  p { margin: 0 0 12px; }
+  a { color: var(--action); text-underline-offset: 2px; }
+  :focus-visible { outline: 2px solid var(--action); outline-offset: 3px; }
+  .num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+  .secondary { color: var(--ink-2); }
+
+  .skip { position: absolute; left: 16px; top: -64px; background: var(--surface); color: var(--ink);
+          padding: 8px 12px; border: 1px solid var(--ink); border-radius: 2px; }
+  .skip:focus { top: 8px; }
+
+  .page-head { padding-bottom: 24px; border-bottom: 1px solid var(--rule); margin-bottom: 24px; }
+  .eyebrow { font-weight: 600; font-size: 14px; letter-spacing: 0.04em; text-transform: uppercase;
+             color: var(--attention); margin-bottom: 8px; }
+  .lede { font-size: 18px; margin: 12px 0 16px; }
+  .links { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 0; padding: 0; font-weight: 500; }
+
+  .caveat { background: var(--inset); border: 1px solid var(--rule); border-left: 4px solid var(--attention);
+            border-radius: 2px; padding: 16px 24px; margin-bottom: 16px; }
+  .caveat h2 { color: var(--attention); font-size: 24px; margin-bottom: 8px; }
+  .caveat p { max-width: 68ch; }
+  .caveat p:last-child { margin-bottom: 0; }
+  .privacy { font-weight: 500; margin-bottom: 32px; }
+
+  .card { background: var(--surface); border: 1px solid var(--rule); border-radius: 2px; padding: 24px;
+          margin-bottom: 24px; }
+  .card > h2 { margin-bottom: 12px; }
+
+  fieldset { border: 0; padding: 0; margin: 0 0 24px; min-width: 0; }
+  legend { font-family: var(--serif); font-weight: 500; font-size: 18px; line-height: 1.2; padding: 0;
+           margin-bottom: 12px; }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 24px; }
+  .field label { display: block; font-weight: 500; margin-bottom: 4px; }
+  .field input {
+    width: 100%; min-height: 44px; padding: 8px 12px;
+    background: var(--surface); color: var(--ink);
+    border: 1px solid var(--rule); border-radius: 2px;
+    font: 400 16px/1.55 var(--mono); font-variant-numeric: tabular-nums;
+  }
+  .field input[aria-invalid="true"] { border-color: var(--negative); }
+  .hint { font-size: 14px; color: var(--ink-2); margin: 4px 0 0; }
+  .field-error { font-size: 14px; color: var(--negative); font-weight: 500; margin: 4px 0 0; }
+
+  .actions { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: center; }
+  button {
+    min-height: 44px; padding: 12px 18px; border-radius: 2px; cursor: pointer;
+    font: 600 16px/1.2 var(--sans);
+  }
+  .primary { background: var(--action); color: var(--surface); border: 0; box-shadow: 3px 3px 0 var(--ink); }
+  .primary:active { box-shadow: 1px 1px 0 var(--ink); transform: translate(2px, 2px); }
+  .secondary-button { background: var(--surface); color: var(--ink); border: 1px solid var(--ink); font-weight: 500; }
+
+  .readout { background: var(--inset); border: 1px solid var(--rule); border-radius: 2px; padding: 16px 24px;
+             margin-bottom: 16px; }
+  .readout-label { font-weight: 500; margin-bottom: 4px; }
+  .readout-value { font: 500 48px/1.2 var(--mono); font-variant-numeric: tabular-nums; margin: 0 0 4px; }
+  .readout-sub { margin: 0; }
+  .notice { border-left: 4px solid var(--attention); padding: 4px 0 4px 12px; margin-bottom: 16px; }
+  .notice strong { color: var(--attention); }
+
+  .table-wrap { overflow-x: auto; border: 1px solid var(--rule); border-radius: 2px; margin-bottom: 16px; }
+  table { border-collapse: collapse; width: 100%; min-width: 640px; background: var(--surface); }
+  .table-title { font-weight: 500; margin-bottom: 8px; }
+  th, td { padding: 8px 12px; text-align: left; vertical-align: top; border-top: 1px solid var(--rule); }
+  thead th { background: var(--inset); font-weight: 600; font-size: 14px; }
+  th.n, td.n { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  thead th.n { font-family: var(--sans); }
+  tbody th, tfoot th { font-weight: 500; }
+  td small, th small { display: block; font: 400 14px/1.55 var(--sans); color: var(--ink-2); white-space: normal; }
+  td.g, td.g small { white-space: nowrap; }
+  tfoot td, tfoot th { background: var(--inset); }
+  .up { color: var(--negative); }
+  .down { color: var(--positive); }
+
+  details { border-top: 1px solid var(--rule); padding: 12px 0; }
+  summary { cursor: pointer; font-weight: 500; min-height: 44px; display: flex; align-items: center; gap: 8px;
+            list-style: none; color: var(--action); text-decoration: underline; text-underline-offset: 2px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: "+"; font: 500 18px/1 var(--mono); width: 16px; text-align: center; }
+  details[open] > summary::before { content: "\2212"; }
+  .formulas { margin: 0 0 16px; padding-left: 24px; }
+  .formulas li { margin-bottom: 8px; }
+  .lookup h3 { margin: 16px 0 8px; }
+  .lookup table { min-width: 480px; }
+
+  footer { border-top: 1px solid var(--rule); padding-top: 16px; margin-top: 32px; font-size: 14px; color: var(--ink-2); }
+
+  @media (max-width: 640px) {
+    h1 { font-size: 32px; }
+    .page { padding-top: 24px; }
+    .grid { grid-template-columns: minmax(0, 1fr); }
+    .card { padding: 16px; }
+    .caveat { padding: 16px; }
+    .readout-value { font-size: 40px; }
+    .actions button { width: 100%; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#calculator">Skip to the calculator</a>
+<div class="page">
+
+<header class="page-head">
+  <p class="eyebrow">Research demonstration</p>
+  <h1>Default probability calculator</h1>
+  <p class="lede prose">A 12-month corporate default model built from public SEC filings, by Vivek Raj Anand. Type the line items of an annual report and see what the model makes of them, input by input.</p>
+  <nav aria-label="The article, the paper and the code">
+    <ul class="links">
+      <li><a href="__ARTICLE_URL__">Read the article</a></li>
+      <li><a href="__PAPER_URL__">Read the paper</a></li>
+      <li><a href="__REPO_URL__">Code and data</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<section class="caveat" aria-labelledby="caveat-title">
+  <h2 id="caveat-title">Research demonstration, not credit advice</h2>
+  <p>__CAVEAT_DETAIL__</p>
+  <p>__DEFINITION__ __POPULATION__</p>
+</section>
+
+<p class="privacy prose">Your numbers stay in your browser: the arithmetic runs on this page and nothing you type is sent anywhere.</p>
+
+<form id="calculator" class="card" novalidate aria-labelledby="form-title">
+  <h2 id="form-title">Line items of one annual report</h2>
+  <p class="prose">Use one unit throughout (dollars, thousands or millions): only the ratios matter. Leave a box blank when the report gives no figure; the model then uses its value for a missing input. Write a loss as a negative number, &minus;45 or (45).</p>
+
+  <fieldset>
+    <legend>Balance sheet</legend>
+    <div class="grid">
+      <div class="field">
+        <label for="f-ta">Total assets</label>
+        <input id="f-ta" name="ta" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="h-ta e-ta">
+        <p class="hint" id="h-ta">The balance-sheet total.</p>
+        <p class="field-error" id="e-ta" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-tl">Total liabilities</label>
+        <input id="f-tl" name="tl" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="h-tl e-tl">
+        <p class="hint" id="h-tl">Everything owed, current and long-term.</p>
+        <p class="field-error" id="e-tl" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-ca">Current assets</label>
+        <input id="f-ca" name="ca" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="h-ca e-ca">
+        <p class="hint" id="h-ca">Cash, receivables, inventory and the like.</p>
+        <p class="field-error" id="e-ca" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-cl">Current liabilities</label>
+        <input id="f-cl" name="cl" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="h-cl e-cl">
+        <p class="hint" id="h-cl">What falls due within a year.</p>
+        <p class="field-error" id="e-cl" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-debt">Borrowings</label>
+        <input id="f-debt" name="debt" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="h-debt e-debt">
+        <p class="hint" id="h-debt">Short-term plus long-term debt. Type 0 if there is none; leave blank if unknown.</p>
+        <p class="field-error" id="e-debt" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-oll">Operating lease liabilities, total</label>
+        <input id="f-oll" name="oll" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="h-oll e-oll">
+        <p class="hint" id="h-oll">Taken out of assets and liabilities. Blank is read as no leases.</p>
+        <p class="field-error" id="e-oll" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-oll_cur">Operating lease liabilities, current part</label>
+        <input id="f-oll_cur" name="oll_cur" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="h-oll_cur e-oll_cur">
+        <p class="hint" id="h-oll_cur">The part due within a year. Blank is read as none.</p>
+        <p class="field-error" id="e-oll_cur" hidden></p>
+      </div>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Income statement</legend>
+    <div class="grid">
+      <div class="field">
+        <label for="f-ni">Net income</label>
+        <input id="f-ni" name="ni" type="text" autocomplete="off" spellcheck="false" aria-describedby="h-ni e-ni">
+        <p class="hint" id="h-ni">For the full year. A loss is negative.</p>
+        <p class="field-error" id="e-ni" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-ni_prev">Net income, previous year</label>
+        <input id="f-ni_prev" name="ni_prev" type="text" autocomplete="off" spellcheck="false" aria-describedby="h-ni_prev e-ni_prev">
+        <p class="hint" id="h-ni_prev">As last year's report first stated it.</p>
+        <p class="field-error" id="e-ni_prev" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-ebit">Operating profit</label>
+        <input id="f-ebit" name="ebit" type="text" autocomplete="off" spellcheck="false" aria-describedby="h-ebit e-ebit">
+        <p class="hint" id="h-ebit">Operating income, before interest and tax.</p>
+        <p class="field-error" id="e-ebit" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-da">Depreciation and amortisation</label>
+        <input id="f-da" name="da" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="h-da e-da">
+        <p class="hint" id="h-da">Usually on the cash-flow statement.</p>
+        <p class="field-error" id="e-da" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-intexp">Interest expense</label>
+        <input id="f-intexp" name="intexp" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="h-intexp e-intexp">
+        <p class="hint" id="h-intexp">For the full year. Type 0 if there is none; leave blank if unknown.</p>
+        <p class="field-error" id="e-intexp" hidden></p>
+      </div>
+    </div>
+  </fieldset>
+
+  <div class="actions">
+    <button type="submit" class="primary">Calculate</button>
+    <button type="button" class="secondary-button" data-example="steady">Load example: steady manufacturer</button>
+    <button type="button" class="secondary-button" data-example="stretched">Load example: stretched retailer</button>
+    <button type="button" class="secondary-button" id="clear">Clear</button>
+  </div>
+  <p class="hint">The two examples are made-up round numbers, not real companies.</p>
+</form>
+
+<section class="card" aria-labelledby="result-title">
+  <h2 id="result-title" tabindex="-1">What the model says</h2>
+  <div class="readout" role="status" aria-live="polite" aria-atomic="true">
+    <p class="readout-label">12-month probability of a default event</p>
+    <p class="readout-value" id="out-pct">&ndash;</p>
+    <p class="readout-sub" id="out-sub">Type figures above, or load an example.</p>
+  </div>
+  <p class="notice" id="out-warning" hidden></p>
+  <p class="notice prose"><strong>Research demonstration, not credit advice.</strong> __CAVEAT_DETAIL__</p>
+
+  <div id="out-detail" hidden>
+    <!-- The title sits outside the scrolling box so that it wraps on a narrow screen instead of scrolling away. -->
+    <p class="table-title" id="detail-caption">How each input moves the score. The contributions and the constant add up to the log-odds.</p>
+    <div class="table-wrap" role="region" aria-labelledby="detail-caption" tabindex="0">
+      <table aria-labelledby="detail-caption">
+        <thead>
+          <tr>
+            <th scope="col">Input</th>
+            <th scope="col" class="n">Ratio</th>
+            <th scope="col">Group</th>
+            <th scope="col" class="n">Transform value</th>
+            <th scope="col" class="n">Coefficient</th>
+            <th scope="col" class="n">Contribution</th>
+          </tr>
+        </thead>
+        <tbody id="out-rows"></tbody>
+        <tfoot>
+          <tr><th scope="row" colspan="5">Constant</th><td class="n" id="out-const"></td></tr>
+          <tr><th scope="row" colspan="5">Log-odds: the constant plus the six contributions</th><td class="n" id="out-logodds"></td></tr>
+          <tr><th scope="row" colspan="5">Probability: 1 / (1 + e<sup>&minus;log-odds</sup>)</th><td class="n" id="out-prob"></td></tr>
+        </tfoot>
+      </table>
+    </div>
+    <p class="secondary prose">A positive contribution raises the probability and a negative one lowers it, each measured against an average report of the years the model was built on.</p>
+  </div>
+</section>
+
+<section class="card" aria-labelledby="method-title">
+  <h2 id="method-title">How the number is made</h2>
+  <div class="prose">
+    <p>The model works in two steps. First, six ratios are computed from the line items, and each ratio is placed in one of five groups of equal size, lowest to highest, or in a sixth group if it cannot be computed. Every group has a transform value: how much more or less often reports in that group were followed by a default event than the average report, as a log-odds. Second, a logit weights the six transform values and adds a constant.</p>
+    <ol class="formulas" id="formulas"></ol>
+    <p>A ratio with a denominator that is zero or negative is treated as missing. A ratio outside the range of the reports the model was built on is scored as the lowest or highest group.</p>
+  </div>
+  <details>
+    <summary>The lookup tables and coefficients</summary>
+    <div class="lookup" id="lookup"></div>
+  </details>
+</section>
+</main>
+
+<footer>
+  <p>Generated on <time datetime="__GENERATED_ISO__">__GENERATED_DATE__</time> from <code>model/transforms.csv</code> and <code>model/coefficients.csv</code> by <code>app/tools/build_calculator.py</code>. The tables were learned from __DEVELOPMENT_ROWS__ annual reports, of which __DEVELOPMENT_FLAGGED__ were followed by a default event within 365 days.</p>
+</footer>
+</div>
+
+<script type="application/json" id="pd-model">__MODEL_JSON__</script>
+<script>
+__CORE_JS__
+</script>
+<script>
+(function () {
+  "use strict";
+
+  var model = JSON.parse(document.getElementById("pd-model").textContent);
+  var form = document.getElementById("calculator");
+  var names = PDCalc.ITEM_NAMES;
+  var MINUS = "−";
+
+  var EXAMPLES = PDCalc.EXAMPLES;      /* made-up round numbers, in millions; not real companies */
+
+  function field(name) { return document.getElementById("f-" + name); }
+
+  function readItems() {
+    var items = {};
+    var typed = 0;
+    names.forEach(function (name) {
+      var input = field(name);
+      var parsed = PDCalc.parseAmount(input.value);   /* an empty box is a missing figure */
+      var error = document.getElementById("e-" + name);
+      if (parsed.ok) {
+        input.removeAttribute("aria-invalid");
+        error.hidden = true;
+        error.textContent = "";
+      } else {
+        input.setAttribute("aria-invalid", "true");
+        error.hidden = false;
+        error.textContent = "Not a number, so it is read as missing. Use digits with a decimal point, for example 1250.5 or -45.";
+      }
+      if (parsed.value !== null) { typed += 1; }
+      items[name] = parsed.value;
+    });
+    return { items: items, typed: typed };
+  }
+
+  function significant(value, digits) {
+    if (value === 0) { return "0"; }
+    var decimals = Math.max(0, digits - 1 - Math.floor(Math.log10(Math.abs(value))));
+    return value.toFixed(Math.min(decimals, 12));
+  }
+  function fixed(value, decimals) { return value.toFixed(decimals).replace("-", MINUS); }
+  function signed(value, decimals) { return (value > 0 ? "+" : "") + fixed(value, decimals); }
+
+  function cell(tag, className, text, small) {
+    var el = document.createElement(tag);
+    if (className) { el.className = className; }
+    el.textContent = text;
+    if (small) {
+      var s = document.createElement("small");
+      s.textContent = small;
+      el.appendChild(s);
+    }
+    return el;
+  }
+
+  function render() {
+    var read = readItems();
+    var pct = document.getElementById("out-pct");
+    var sub = document.getElementById("out-sub");
+    var warning = document.getElementById("out-warning");
+    var detail = document.getElementById("out-detail");
+    if (read.typed === 0) {
+      pct.textContent = "–";
+      sub.textContent = "Type figures above, or load an example.";
+      warning.hidden = true;
+      detail.hidden = true;
+      return;
+    }
+    var result = PDCalc.scoreItems(model, read.items);
+    var average = 1000 * model.development_flagged / model.development_rows;
+    pct.textContent = significant(100 * result.probability, 3) + "%";
+    sub.textContent = significant(1000 * result.probability, 3) + " per 1,000 reports like this one. " +
+      "Average of the reports the model was built on: " + significant(average, 3) + " per 1,000.";
+
+    var missing = result.inputs.filter(function (part) { return part.ratio === null; });
+    if (missing.length === result.inputs.length) {
+      warning.hidden = false;
+      warning.textContent = "None of the six inputs can be computed from these figures. The number above is the " +
+        "model's value for a report with every input missing: it says nothing about this company.";
+    } else if (missing.length > 0) {
+      warning.hidden = false;
+      warning.textContent = missing.length + " of the six inputs cannot be computed from these figures and " +
+        "took the model's value for a missing input: " +
+        missing.map(function (part) { return part.label.charAt(0).toLowerCase() + part.label.slice(1); }).join("; ") + ".";
+    } else {
+      warning.hidden = true;
+    }
+
+    var rows = document.getElementById("out-rows");
+    rows.textContent = "";
+    result.inputs.forEach(function (part) {
+      var tr = document.createElement("tr");
+      var head = cell("th", "", part.label, model.formulas[part.name]);
+      head.scope = "row";
+      tr.appendChild(head);
+      var note = part.outOfRange === null ? "" :
+        (part.outOfRange === "below" ? "below" : "above") + " the range the model was built on; scored as the end group";
+      tr.appendChild(cell("td", "n", part.ratio === null ? "missing" : fixed(part.ratio, 3), note));
+      var range = part.group === "missing" ? "cannot be computed" :
+        fixed(part.groupLow, 3) + " to " + fixed(part.groupHigh, 3);
+      tr.appendChild(cell("td", "g", part.group === "missing" ? "missing" : part.group + " of " + part.groupCount, range));
+      tr.appendChild(cell("td", "n", signed(part.transform, 3)));
+      tr.appendChild(cell("td", "n", fixed(part.coefficient, 3)));
+      var effect = part.contribution > 0 ? "raises" : (part.contribution < 0 ? "lowers" : "no effect");
+      var contribution = cell("td", "n " + (part.contribution > 0 ? "up" : (part.contribution < 0 ? "down" : "")),
+                              signed(part.contribution, 3), effect);
+      tr.appendChild(contribution);
+      rows.appendChild(tr);
+    });
+    document.getElementById("out-const").textContent = signed(result.constant, 3);
+    document.getElementById("out-logodds").textContent = signed(result.logOdds, 3);
+    document.getElementById("out-prob").textContent = significant(100 * result.probability, 3) + "%";
+    detail.hidden = false;
+  }
+
+  function fill(values) {
+    names.forEach(function (name) {
+      var value = values ? values[name] : null;
+      field(name).value = (value === null || value === undefined) ? "" : String(value);
+    });
+    render();
+  }
+
+  function describeModel() {
+    var formulas = document.getElementById("formulas");
+    var lookup = document.getElementById("lookup");
+    model.inputs.forEach(function (name) {
+      var li = document.createElement("li");
+      var strong = document.createElement("strong");
+      strong.textContent = model.labels[name] + ": ";
+      li.appendChild(strong);
+      li.appendChild(document.createTextNode(model.formulas[name] + "."));
+      formulas.appendChild(li);
+
+      var table = model.tables[name];
+      var heading = document.createElement("h3");
+      heading.textContent = model.labels[name] + " (coefficient " + fixed(model.coefficients[name], 3) + ")";
+      lookup.appendChild(heading);
+      var wrap = document.createElement("div");
+      wrap.className = "table-wrap";
+      wrap.tabIndex = 0;
+      wrap.setAttribute("role", "region");
+      wrap.setAttribute("aria-label", "Lookup table: " + model.labels[name]);
+      var t = document.createElement("table");
+      var thead = document.createElement("thead");
+      var hr = document.createElement("tr");
+      [["Group", ""], ["From", "n"], ["To", "n"], ["Reports", "n"], ["Followed by default", "n"],
+       ["Transform value", "n"]].forEach(function (h) {
+        var th = cell("th", h[1], h[0]);
+        th.scope = "col";
+        hr.appendChild(th);
+      });
+      thead.appendChild(hr);
+      t.appendChild(thead);
+      var tbody = document.createElement("tbody");
+      table.groups.concat(table.missing ? [table.missing] : []).forEach(function (g) {
+        var tr = document.createElement("tr");
+        var th = cell("th", "", g.label);
+        th.scope = "row";
+        tr.appendChild(th);
+        tr.appendChild(cell("td", "n", g.label === "missing" ? "" : fixed(g.low, 3)));
+        tr.appendChild(cell("td", "n", g.label === "missing" ? "" : fixed(g.high, 3)));
+        tr.appendChild(cell("td", "n", g.rows.toLocaleString("en-US")));
+        tr.appendChild(cell("td", "n", String(g.flagged)));
+        tr.appendChild(cell("td", "n", signed(g.value, 3)));
+        tbody.appendChild(tr);
+      });
+      t.appendChild(tbody);
+      wrap.appendChild(t);
+      lookup.appendChild(wrap);
+    });
+    var constant = document.createElement("p");
+    constant.textContent = "Constant: " + fixed(model.constant, 3) + ".";
+    lookup.appendChild(constant);
+  }
+
+  form.addEventListener("input", render);
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    render();
+    document.getElementById("result-title").focus();
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-example]"), function (button) {
+    button.addEventListener("click", function () { fill(EXAMPLES[button.getAttribute("data-example")]); });
+  });
+  document.getElementById("clear").addEventListener("click", function () { fill(null); field("ta").focus(); });
+
+  describeModel();
+  render();
+}());
+</script>
+</body>
+</html>

@@ -1,0 +1,692 @@
+[
+ {
+  "adsh": "0001193125-11-320992",
+  "id": "0000935724_2011-11-23_later",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2011-11-23",
+  "evidence": "The PMI Group, Inc. filed a voluntary petition for relief under Chapter 11",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001193125-13-305444",
+  "id": "0000935724_2013-07-29_later",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2011-11-23",
+  "evidence": "on November 23, 2011, The PMI Group, Inc. filed a voluntary petition",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001104659-12-047881",
+  "id": "0001379895_2012-07-06_later",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2012-07-06",
+  "evidence": "on July 6, 2012, Dynegy filed a voluntary petition for relief under Chapter 11",
+  "wider_excerpt": true
+ },
+ {
+  "adsh": "0001104659-12-063317",
+  "id": "0001379895_2012-09-13_later",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2012-07-06",
+  "evidence": "on July 6, 2012, Dynegy Inc. filed a voluntary petition for relief",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001104659-17-004962",
+  "id": "0001379895_2017-01-30_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2016-12-09",
+  "evidence": "Illinois Power Generating Company, an indirect wholly-owned subsidiary of Dynegy Inc., filed",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001193125-13-339519",
+  "id": "0001144834_2013-08-19_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": null,
+  "evidence": "In October 2011 Mine Reclamation filed a voluntary petition for relief under Chapter 11",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001193125-15-195594",
+  "id": "0000913144_2015-05-21_later",
+  "debtor": "not_an_event",
+  "proceeding": "none",
+  "stage": "unclear",
+  "petition_date": null,
+  "evidence": "Item 1.03 Termination of a Material Definitive Agreement",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001144204-13-047227",
+  "id": "0000312065_2013-08-21_later",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2013-08-19",
+  "evidence": "Florida Gaming Corporation and its wholly-owned subsidiary each filed voluntary petitions",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001144204-14-017965",
+  "id": "0000312065_2014-03-26_later",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": null,
+  "evidence": "Committee of Unsecured Creditors of the Company and Centers in their respective bankruptcy cases",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001144204-14-021902",
+  "id": "0000312065_2014-04-10_later",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": null,
+  "evidence": "the Debtors will be obligated to pay $4,000,000 to Silvermark as a break-up fee",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001144204-14-045226",
+  "id": "0000312065_2014-07-28_later",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2013-08-19",
+  "evidence": "on August 19, 2013, the Company and its subsidiary filed voluntary petitions",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001144204-13-007584",
+  "id": "0000764897_2013-02-12_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter7",
+  "stage": "later_stage",
+  "petition_date": "2013-01-11",
+  "evidence": "the operating subsidiary of Banyan Rail Services Inc., The Wood Energy Group, Inc., filed",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001104659-13-044331",
+  "id": "0001556739_2013-05-23_later",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2013-03-18",
+  "evidence": "Dex One and all of its subsidiaries, including the Company, filed voluntary petitions",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0000721748-14-000669",
+  "id": "0000928375_2014-07-07_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter7",
+  "stage": "commencement",
+  "petition_date": "2014-06-11",
+  "evidence": "filed a voluntary petition for its subsidiary Dutch Mining, LLC relief under Chapter 7",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001003297-15-000145",
+  "id": "0000928375_2015-03-12_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter7",
+  "stage": "later_stage",
+  "petition_date": null,
+  "evidence": "Discharging Trustee and Closing Estate relative to the petition for its subsidiary",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001185185-14-002583",
+  "id": "0001140414_2014-09-26_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter15_or_foreign",
+  "stage": "commencement",
+  "petition_date": null,
+  "evidence": "its wholly-owned Canadian subsidiary, Legend Energy Canada, Ltd., had filed an Assignment",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001387131-14-003286",
+  "id": "0001554594_2014-09-22_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "receivership",
+  "stage": "commencement",
+  "petition_date": "2014-09-16",
+  "evidence": "Goudas, a wholly-owned subsidiary of A.C. Simmonds and Sons Inc. ... appointing receiver",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001193125-15-088374",
+  "id": "0000840889_2015-03-12_later",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2015-03-11",
+  "evidence": "Doral Financial Corporation (the Company or the Debtor) filed a voluntary petition",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001615774-15-001654",
+  "id": "0001494214_2015-06-29_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter15_or_foreign",
+  "stage": "later_stage",
+  "petition_date": "2015-04-07",
+  "evidence": "one of InterCore, Inc.'s wholly-owned Canadian subsidiaries, filed a Notice of Intention",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001564590-15-008409",
+  "id": "0001282543_2015-10-15_later",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2015-10-14",
+  "evidence": "Affirmative Insurance Holdings, Inc. (Registrant), and certain of its subsidiaries filed voluntary petitions",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001104659-17-073701",
+  "id": "0001013871_2017-12-18_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2017-06-14",
+  "evidence": "GenOn Energy, Inc., GenOn Americas Generation, LLC and certain subsidiaries filed voluntary petitions",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001496631-17-000017",
+  "id": "0001496631_2017-05-12_later",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2017-05-11",
+  "evidence": "First NBC Bank Holding Company commenced a voluntary bankruptcy case under Chapter 11",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001494448-19-000047",
+  "id": "0001494448_2019-06-24_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2018-11-14",
+  "evidence": "its wholly-owned indirect Irish subsidiary, and White Eagle General Partner, filed voluntary petitions",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001494448-20-000061",
+  "id": "0001494448_2020-10-15_later",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2020-10-15",
+  "evidence": "Emergent Capital, Inc. and its wholly-owned subsidiary Red Reef filed voluntary petitions",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001104659-20-118634",
+  "id": "0001494448_2020-10-28_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2020-10-26",
+  "evidence": "Imperial Premium Finance, LLC, a wholly-owned subsidiary of Emergent Capital, Inc., filed",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001104659-19-038422",
+  "id": "0000827809_2019-07-01_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2019-05-20",
+  "evidence": "Aegerion Pharmaceuticals, each a subsidiary of Novelion Therapeutics Inc., filed voluntary petitions",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001104659-19-040380",
+  "id": "0000827809_2019-07-15_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2019-05-20",
+  "evidence": "Aegerion Pharmaceuticals, each a subsidiary of Novelion Therapeutics Inc., filed voluntary petitions",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001104659-19-049780",
+  "id": "0000827809_2019-09-11_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2019-05-20",
+  "evidence": "Aegerion, each a subsidiary of the Company, filed voluntary petitions under chapter 11",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001104659-19-051294",
+  "id": "0000827809_2019-09-25_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2019-05-20",
+  "evidence": "Aegerion, each a subsidiary of Novelion Therapeutics Inc., filed voluntary petitions",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001104659-20-005619",
+  "id": "0000827809_2020-01-21_later",
+  "debtor": "not_an_event",
+  "proceeding": "none",
+  "stage": "unclear",
+  "petition_date": null,
+  "evidence": "special resolution authorizing the voluntary liquidation and dissolution of the Company ... distributions to shareholders",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001104659-19-045605",
+  "id": "0001437106_2019-08-13_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2019-06-30",
+  "evidence": "Monitronics International, Inc., a wholly owned subsidiary of Ascent Capital Group, Inc., filed",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001493152-19-018672",
+  "id": "0000727346_2019-12-03_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "receivership",
+  "stage": "commencement",
+  "petition_date": "2019-11-21",
+  "evidence": "Order Appointing Receiver requested by the Company's subsidiary Dodge NH, LLC",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001213900-19-025431",
+  "id": "0001561880_2019-12-05_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter15_or_foreign",
+  "stage": "later_stage",
+  "petition_date": "2019-11-15",
+  "evidence": "Legacy UK, one of the Company's UK subsidiaries ... Administration Order of November 15, 2019",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001213900-21-002525",
+  "id": "0001561880_2021-01-15_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter15_or_foreign",
+  "stage": "commencement",
+  "petition_date": "2021-01-11",
+  "evidence": "creditors of ELE UK, a wholly owned subsidiary, approved a Company Voluntary Arrangement",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001213900-21-006144",
+  "id": "0001561880_2021-02-02_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter15_or_foreign",
+  "stage": "commencement",
+  "petition_date": "2021-01-27",
+  "evidence": "LEA Australia, a wholly owned subsidiary, appointed Joint and Several Liquidators",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001213900-21-013732",
+  "id": "0001561880_2021-03-05_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter15_or_foreign",
+  "stage": "commencement",
+  "petition_date": "2021-03-02",
+  "evidence": "resolution to wind up voluntarily the affairs of LEA Hong Kong, a subsidiary",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001213900-21-014830",
+  "id": "0001561880_2021-03-11_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter15_or_foreign",
+  "stage": "commencement",
+  "petition_date": "2021-03-07",
+  "evidence": "Tigrent Canada, a wholly owned subsidiary, filed an assignment in bankruptcy",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0000950142-20-000757",
+  "id": "0001540729_2020-03-10_later",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2020-03-10",
+  "evidence": "the Company filed the Chapter 11 Cases ... In re Foresight Energy LP",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0000950142-20-000759",
+  "id": "0001540729_2020-03-10_later",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2020-03-10",
+  "evidence": "the Company filed the Chapter 11 Cases ... In re Foresight Energy LP",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001564590-20-030501",
+  "id": "0001540729_2020-06-25_later",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": null,
+  "evidence": "Foresight Energy LP and its debtor affiliates filed voluntary petitions for relief",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001564590-20-031377",
+  "id": "0001540729_2020-07-01_later",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": null,
+  "evidence": "Foresight Energy LP and its debtor affiliates filed voluntary petitions for relief",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001562762-20-000137",
+  "id": "0000920448_2020-03-30_later",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2020-03-30",
+  "evidence": "BroadVision, Inc. (the Company, or the Debtor) filed a voluntary petition for relief",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001199835-22-000085",
+  "id": "0001375618_2022-02-09_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2020-04-06",
+  "evidence": "filed Chapter 11 Bankruptcy petitions for three of its wholly owned subsidiaries",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001814974-21-000040",
+  "id": "0001814974_2021-06-17_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2020-09-22",
+  "evidence": "IT'SUGAR filed voluntary petitions to reorganize under Chapter 11",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001213900-21-013217",
+  "id": "0000711665_2021-03-03_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2021-02-25",
+  "evidence": "FHDC, a wholly-owned subsidiary of Gadsden Properties Inc., filed a voluntary petition",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001213900-21-016579",
+  "id": "0000711665_2021-03-19_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2021-02-25",
+  "evidence": "FHDC, a wholly-owned subsidiary of Gadsden Properties Inc., filed a voluntary petition",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001213900-21-020402",
+  "id": "0000711665_2021-04-06_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2021-02-25",
+  "evidence": "FHDC, a wholly-owned subsidiary of Gadsden Properties Inc., filed a voluntary petition",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001654954-22-008831",
+  "id": "0001692144_2022-06-27_later",
+  "debtor": "affiliate_only",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": null,
+  "evidence": "the Trust filed a motion to re-enter bankruptcy ... IN RE: LIFE PARTNERS HOLDINGS, INC.",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001193125-23-073665",
+  "id": "0000719739_2023-03-17_later",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2023-03-17",
+  "evidence": "SVB Financial Group (the Company) announced that it had filed a voluntary petition",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001193125-24-206174",
+  "id": "0000719739_2024-08-23_later",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2023-03-17",
+  "evidence": "on March 17, 2023, SVB Financial Group (the Company) filed a voluntary petition",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001193125-24-254186",
+  "id": "0000719739_2024-11-08_later",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": null,
+  "evidence": "On the Effective Date, Claims and Interests in the Company were treated as follows",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001377630-23-000087",
+  "id": "0001377630_2023-06-27_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2023-04-11",
+  "evidence": "National CineMedia, LLC, the operating company for National CineMedia, Inc., filed a voluntary petition",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001377630-23-000124",
+  "id": "0001377630_2023-08-07_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": null,
+  "evidence": "related to the NCM LLC's emergence from Chapter 11",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001654954-23-007910",
+  "id": "0000100716_2023-06-12_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "receivership",
+  "stage": "commencement",
+  "petition_date": "2023-06-07",
+  "evidence": "appointed Conservator of its principal and only operating subsidiary, Crusader Insurance Company",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001864448-23-000138",
+  "id": "0001864448_2023-06-20_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter15_or_foreign",
+  "stage": "commencement",
+  "petition_date": null,
+  "evidence": "Wejo Limited, an indirect, wholly-owned subsidiary of Wejo Group Limited, filed a notice",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001864448-23-000140",
+  "id": "0001864448_2023-06-28_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter15_or_foreign",
+  "stage": "commencement",
+  "petition_date": null,
+  "evidence": "Wejo Limited, an indirect, wholly-owned subsidiary of Wejo Group Limited, filed a notice",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001864448-23-000143",
+  "id": "0001864448_2023-07-18_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter15_or_foreign",
+  "stage": "commencement",
+  "petition_date": null,
+  "evidence": "Wejo Limited, an indirect, wholly-owned subsidiary of Wejo Group Limited, filed a notice",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001864448-23-000151",
+  "id": "0001864448_2023-09-18_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter15_or_foreign",
+  "stage": "later_stage",
+  "petition_date": null,
+  "evidence": "Wejo Limited, an indirect, wholly-owned subsidiary, appointed joint administrators of Wejo Limited",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001193125-23-259732",
+  "id": "0001770141_2023-10-20_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2023-09-19",
+  "evidence": "UpHealth Holdings, a wholly-owned direct subsidiary of UpHealth, Inc., filed a voluntary petition",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001446687-24-000058",
+  "id": "0001446687_2024-03-01_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": null,
+  "evidence": "SPE, a subsidiary of Operating Partnership",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001446687-24-000069",
+  "id": "0001446687_2024-04-02_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2023-09-13",
+  "evidence": "SPE filed a voluntary petition for relief under Chapter 11",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001104659-23-110536",
+  "id": "0001739426_2023-10-20_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2023-10-12",
+  "evidence": "each an indirect subsidiary of RVL Pharmaceuticals plc, filed voluntary petitions",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001104659-23-121234",
+  "id": "0001739426_2023-11-27_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2023-10-12",
+  "evidence": "each an indirect subsidiary of RVL Pharmaceuticals plc, filed voluntary petitions",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001493152-24-002344",
+  "id": "0001855631_2024-01-16_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter15_or_foreign",
+  "stage": "later_stage",
+  "petition_date": "2023-12-27",
+  "evidence": "A.L.I., a wholly owned indirect subsidiary of the Company ... filed a voluntary bankruptcy petition",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001104659-24-097413",
+  "id": "0000834285_2024-09-05_later",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2024-08-27",
+  "evidence": "On August 27, 2024, the Company filed a voluntary petition ... under Chapter 11",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001876945-25-000010",
+  "id": "0001876945_2025-03-27_later",
+  "debtor": "registrant",
+  "proceeding": "receivership",
+  "stage": "commencement",
+  "petition_date": "2025-03-27",
+  "evidence": "Gold Flora Corporation (the Company) filed an application for receivership",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001876945-25-000018",
+  "id": "0001876945_2025-04-03_later",
+  "debtor": "registrant",
+  "proceeding": "receivership",
+  "stage": "later_stage",
+  "petition_date": "2025-03-27",
+  "evidence": "appointed Stone Blossom Capital, LLC as the receiver of the Company",
+  "wider_excerpt": false
+ },
+ {
+  "adsh": "0001493152-25-008512",
+  "id": "0001886799_2025-02-27_later",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2025-02-22",
+  "evidence": "on February 22, 2025 (the Petition Date), the Company filed a voluntary petition",
+  "wider_excerpt": true
+ },
+ {
+  "adsh": "0001493152-26-047256",
+  "id": "0001743745_2026-10-15_later",
+  "debtor": "subsidiary_only",
+  "proceeding": "assignment_or_liquidation",
+  "stage": "later_stage",
+  "petition_date": "2026-09-30",
+  "evidence": "each a direct or indirect subsidiary of the Company, each executed an irrevocable assignment",
+  "wider_excerpt": false
+ }
+]

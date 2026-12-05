@@ -1,0 +1,27 @@
+{
+ "name": "as_read",
+ "note": "The list as the readers' codebook gave it, before the decisions of 23 Nov 2026 (785 events, 550 usable).",
+ "DEFAULT_IF": {
+  "debtor": [
+   "registrant"
+  ],
+  "proceeding": [
+   "chapter11",
+   "chapter7",
+   "chapter15_or_foreign",
+   "receivership",
+   "assignment_or_liquidation",
+   "unclear"
+  ]
+ },
+ "RULES": {
+  "intention_only": "count",
+  "later_stage_old_start": "report_date",
+  "later_stage_no_start": "report_date",
+  "subsidiary_only": "never",
+  "subsidiary_fall_threshold": 0.8,
+  "subsidiary_untestable": "survivor",
+  "involuntary_petition": "as_labelled",
+  "scheme_outside_insolvency": "count"
+ }
+}

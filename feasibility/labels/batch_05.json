@@ -1,0 +1,802 @@
+[
+ {
+  "id": "0000776008_2016-09-28",
+  "debtor": "registrant",
+  "proceeding": "chapter7",
+  "stage": "commencement",
+  "petition_date": "2016-09-27",
+  "evidence": "Rock Creek Pharmaceuticals, Inc., together with its two wholly owned subsidiaries"
+ },
+ {
+  "id": "0001650445_2020-04-06",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2020-04-07",
+  "evidence": "Quorum Health Corporation (“ QHC ”) and certain of its direct and indirect subsidiaries"
+ },
+ {
+  "id": "0001310527_2010-05-20",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2010-05-20",
+  "evidence": "Anpath Group, Inc. (the “Company”) filed a voluntary petition for reorganization under chapter 11"
+ },
+ {
+  "id": "0001669812_2020-04-13",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2020-04-13",
+  "evidence": "LSC Communications, Inc. (the “Company”) and certain of its subsidiaries"
+ },
+ {
+  "id": "0001450416_2023-02-24",
+  "debtor": "registrant",
+  "proceeding": "chapter7",
+  "stage": "commencement",
+  "petition_date": "2023-02-24",
+  "evidence": "LexaGene Holdings Inc. (the “ Company ”) filed for liquidation under Chapter 7"
+ },
+ {
+  "id": "0000030419_2013-03-18",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2013-03-18",
+  "evidence": "Dex One Corporation, a Delaware corporation (the “Company”), and all of its subsidiaries"
+ },
+ {
+  "id": "0001281922_2016-06-24",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2016-06-29",
+  "evidence": "each a wholly-owned subsidiary of Triangle Petroleum Corporation (the “Company”)"
+ },
+ {
+  "id": "0001376812_2012-07-09",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2012-07-09",
+  "evidence": "Patriot Coal Corporation (“Patriot”) and its wholly owned subsidiaries"
+ },
+ {
+  "id": "0001013871_2017-06-12",
+  "debtor": "unclear",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2017-06-14",
+  "evidence": "the GenOn Entities commenced the Chapter 11 Cases by filing voluntary petitions"
+ },
+ {
+  "id": "0001127993_2024-12-12",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2024-05-09",
+  "evidence": "Galaxy Next Generation, Inc. (the \"Company\" or the “Debtor”) filed a voluntary petition"
+ },
+ {
+  "id": "0001275229_2020-11-16",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2020-11-18",
+  "evidence": "General Moly, Inc. (the “Company” or the “Debtor”) filed a voluntary petition"
+ },
+ {
+  "id": "0001088162_2017-03-30",
+  "debtor": "registrant",
+  "proceeding": "chapter15_or_foreign",
+  "stage": "commencement",
+  "petition_date": "2017-03-30",
+  "evidence": "Mad Catz Interactive, Inc. (the “Company”), and its Canadian subsidiary, 1328158 Ontario Inc."
+ },
+ {
+  "id": "0000918581_2017-04-09",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2017-04-09",
+  "evidence": "Ciber, Inc. (the “Company”) and its subsidiaries Ciber International LLC and Ciber"
+ },
+ {
+  "id": "0001656328_2019-09-11",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2019-09-16",
+  "evidence": "Sienna Biopharmaceuticals, Inc. (the “Company”) filed a voluntary petition"
+ },
+ {
+  "id": "0000887150_2016-11-18",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2016-11-23",
+  "evidence": "Hampshire Group, Limited (the “Company”) and two of its subsidiaries"
+ },
+ {
+  "id": "0001477472_2015-12-11",
+  "debtor": "not_an_event",
+  "proceeding": "none",
+  "stage": "unclear",
+  "petition_date": null,
+  "evidence": "the company may file a possible Chapter 11 Bankruptcy"
+ },
+ {
+  "id": "0000076321_2018-12-12",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2018-12-12",
+  "evidence": "Parker Drilling Company (“ Parker ”) and certain of its U.S. subsidiaries"
+ },
+ {
+  "id": "0001659352_2023-03-23",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2023-03-27",
+  "evidence": "Codiak BioSciences, Inc. (the “Company”) filed a voluntary petition"
+ },
+ {
+  "id": "0001538495_2021-09-01",
+  "debtor": "registrant",
+  "proceeding": "receivership",
+  "stage": "later_stage",
+  "petition_date": "2019-01-11",
+  "evidence": "was discharged and removed as receiver and was replaced by William A. Leonard"
+ },
+ {
+  "id": "0001349436_2016-05-11",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2016-05-16",
+  "evidence": "the Debtors filed the Bankruptcy Petitions in the Bankruptcy Court"
+ },
+ {
+  "id": "0000878726_2020-05-22",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2020-05-27",
+  "evidence": "Tuesday Morning Corporation (the “Company”) and certain of its direct and indirect subsidiaries"
+ },
+ {
+  "id": "0001636509_2020-06-15",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2020-06-15",
+  "evidence": "Vitalibis, Inc. (the “Company”) filed a voluntary petition"
+ },
+ {
+  "id": "0001498710_2024-11-12",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2024-11-18",
+  "evidence": "Spirit filed a petition under chapter 11 of title 11"
+ },
+ {
+  "id": "0001584754_2024-12-15",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2024-12-16",
+  "evidence": "Akoustis Technologies, Inc. (the “ Company ”) and certain of its subsidiaries"
+ },
+ {
+  "id": "0001289480_2011-10-04",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2011-10-04",
+  "evidence": "Real Mex Restaurants, Inc. (the “Company”), all of its subsidiaries"
+ },
+ {
+  "id": "0001429386_2017-12-11",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2017-12-11",
+  "evidence": "PhaseRx, Inc. (the “Company”) filed a voluntary petition under Chapter 11"
+ },
+ {
+  "id": "0001140310_2019-03-12",
+  "debtor": "registrant",
+  "proceeding": "receivership",
+  "stage": "commencement",
+  "petition_date": "2019-03-12",
+  "evidence": "it intends to initiate insolvency proceedings though the filing or a voluntary petition for receivership"
+ },
+ {
+  "id": "0001392902_2013-01-22",
+  "debtor": "unclear",
+  "proceeding": "unclear",
+  "stage": "unclear",
+  "petition_date": null,
+  "evidence": "Tecton Corporation (“Tecton” or the “Company”) was organized on January 19, 2006"
+ },
+ {
+  "id": "0001171014_2016-09-28",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2016-09-28",
+  "evidence": "Cosi, Inc. (the “Company”) and its direct and indirect subsidiaries"
+ },
+ {
+  "id": "0001432985_2016-07-26",
+  "debtor": "affiliate_only",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2016-07-27",
+  "evidence": "The Debtors include Atlas Resources, LLC, which is the Managing General Partner"
+ },
+ {
+  "id": "0001496818_2020-01-30",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter7",
+  "stage": "commencement",
+  "petition_date": "2020-01-27",
+  "evidence": "wholly owned subsidiary, Stealth Technologies, Inc. (the “Debtor”), a Florida corporation, filed a voluntary petition"
+ },
+ {
+  "id": "0000844985_2016-05-04",
+  "debtor": "registrant",
+  "proceeding": "unclear",
+  "stage": "later_stage",
+  "petition_date": null,
+  "evidence": "the Company filed with the Bankruptcy Court a Motion to Determine Adequate Notice Procedures"
+ },
+ {
+  "id": "0001058767_2013-11-25",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2013-11-20",
+  "evidence": "Biomoda, Inc. (the “Company”) filed a voluntary petition for relief under chapter 11"
+ },
+ {
+  "id": "0001522690_2022-04-20",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2022-04-20",
+  "evidence": "GWG Holdings, Inc. (the “Company”) and certain of its subsidiaries"
+ },
+ {
+  "id": "0001162461_2025-03-04",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2025-03-05",
+  "evidence": "Cutera, Inc., a Delaware corporation (“ Cutera ”) and Crystal Sub, LLC"
+ },
+ {
+  "id": "0001022646_2016-04-29",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2016-04-29",
+  "evidence": "Ultra Petroleum Corp. (the “ Company ”) and certain of its subsidiaries"
+ },
+ {
+  "id": "0001864448_2023-05-30",
+  "debtor": "subsidiary_only",
+  "proceeding": "chapter15_or_foreign",
+  "stage": "commencement",
+  "petition_date": "2023-05-30",
+  "evidence": "Wejo Limited, an indirect, wholly-owned subsidiary of Wejo Group Limited (the “Company”)"
+ },
+ {
+  "id": "0001137204_2015-01-20",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2015-01-20",
+  "evidence": "the Company filed a voluntary petition for reorganization relief"
+ },
+ {
+  "id": "0001416712_2011-08-24",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2011-08-24",
+  "evidence": "Iron Mining Group, Inc., a Florida corporation (the “Company”)"
+ },
+ {
+  "id": "0001805087_2023-10-30",
+  "debtor": "registrant",
+  "proceeding": "chapter7",
+  "stage": "commencement",
+  "petition_date": "2023-10-30",
+  "evidence": "Gelesis Holdings, Inc. (the \"Company\"), together with its U. S. subsidiaries"
+ },
+ {
+  "id": "0001037016_2014-09-15",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2014-09-15",
+  "evidence": "NII Holdings, Inc. (the “Company”) and eight of its U.S. and Luxembourg domiciled subsidiaries"
+ },
+ {
+  "id": "0001575599_2017-01-30",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2017-01-30",
+  "evidence": "the Partnership and the Partnership’s direct and indirect subsidiaries"
+ },
+ {
+  "id": "0001772695_2025-06-08",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2025-06-08",
+  "evidence": "Sunnova Energy International Inc.’s (the “Company”), Sunnova Energy Corporation (“SEC”)"
+ },
+ {
+  "id": "0001104358_2012-08-22",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2012-08-22",
+  "evidence": "Broadview Networks Holdings, Inc. (the “Company”) and each of its direct and indirect subsidiaries"
+ },
+ {
+  "id": "0001731289_2025-02-18",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2025-02-19",
+  "evidence": "Nikola Corporation (the “Company”) and certain of its direct domestic subsidiaries"
+ },
+ {
+  "id": "0001459417_2024-07-24",
+  "debtor": "unclear",
+  "proceeding": "unclear",
+  "stage": "unclear",
+  "petition_date": null,
+  "evidence": "2U, Inc. (“ 2U ”) and certain of its subsidiaries"
+ },
+ {
+  "id": "0001819438_2026-11-13",
+  "debtor": "registrant",
+  "proceeding": "chapter7",
+  "stage": "commencement",
+  "petition_date": "2026-11-13",
+  "evidence": "ESS Tech, Inc. (the “Company”) ceased operations and filed a voluntary petition"
+ },
+ {
+  "id": "0001353538_2024-04-30",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2024-05-06",
+  "evidence": "Appgate and certain of its subsidiaries (collectively, the “ Debtors ”) filed voluntary petitions"
+ },
+ {
+  "id": "0001893311_2025-09-14",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2025-09-14",
+  "evidence": "LuxUrban Hotels Inc. (the “Company”) and certain of its direct and indirect subsidiaries"
+ },
+ {
+  "id": "0001435181_2020-08-07",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2020-08-07",
+  "evidence": "Pharmagreen Biotech, Inc., Inc. (the “Company” or the “Debtors”), filed voluntary petitions"
+ },
+ {
+  "id": "0000742112_2023-01-27",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2023-01-31",
+  "evidence": "the Company and certain of its direct and indirect subsidiaries"
+ },
+ {
+  "id": "0001808220_2026-06-05",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2026-06-07",
+  "evidence": "GoHealth, Inc. (the “Company”), GoHealth Holdings, LLC"
+ },
+ {
+  "id": "0001123647_2012-08-17",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2012-08-17",
+  "evidence": "ATP Oil & Gas Corporation (“ATP”) filed a voluntary petition for reorganization"
+ },
+ {
+  "id": "0001580063_2024-12-27",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2024-12-27",
+  "evidence": "Biora Therapeutics, Inc. (the “Company” or the “Debtor”) filed a voluntary petition"
+ },
+ {
+  "id": "0001091596_2016-01-26",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2016-01-26",
+  "evidence": "Nuo Therapeutics, Inc. (the “Company” or \"Debtor\") filed a voluntary petition"
+ },
+ {
+  "id": "0001506928_2025-02-04",
+  "debtor": "unclear",
+  "proceeding": "unclear",
+  "stage": "unclear",
+  "petition_date": null,
+  "evidence": "relating to the Assignment Agreement and the Assignment is hereby incorporated"
+ },
+ {
+  "id": "0001116521_2017-01-19",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": null,
+  "evidence": "the Company, together with certain of its affiliates, namely, Avaya CALA Inc."
+ },
+ {
+  "id": "0001446687_2026-05-28",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2026-05-28",
+  "evidence": "Silver Star Properties REIT, Inc. (“Silver Star” or the “Company”), filed a voluntary petition"
+ },
+ {
+  "id": "0001720893_2026-08-27",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2026-08-27",
+  "evidence": "BioXcel Therapeutics, Inc. (the “Company”) and its subsidiaries OnkosXcel Therapeutics, LLC"
+ },
+ {
+  "id": "0000846475_2025-12-15",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2025-12-15",
+  "evidence": "Zynex, Inc. (the “Company”) and certain of its subsidiaries"
+ },
+ {
+  "id": "0001592057_2024-03-12",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": null,
+  "evidence": "the Company and certain subsidiaries of the Company (collectively, the “ Debtors ”) filed"
+ },
+ {
+  "id": "0001490165_2016-11-02",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2016-11-08",
+  "evidence": "Erickson Incorporated (the “Company”) and its subsidiaries"
+ },
+ {
+  "id": "0001397516_2018-05-18",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2018-05-18",
+  "evidence": "Rex Energy Corporation (“Rex Energy” or the “Company”) and certain of its wholly owned subsidiaries"
+ },
+ {
+  "id": "0001418115_2016-05-16",
+  "debtor": "registrant",
+  "proceeding": "receivership",
+  "stage": "commencement",
+  "petition_date": "2016-05-03",
+  "evidence": "appointed Robert Stevens as Receiver for Verity Corp. on May 3, 2016"
+ },
+ {
+  "id": "0001399542_2016-07-26",
+  "debtor": "affiliate_only",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2016-07-27",
+  "evidence": "The Debtors include Atlas Resources, LLC, which is the Managing General Partner"
+ },
+ {
+  "id": "0000840264_2012-08-09",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2012-08-09",
+  "evidence": "Capitol Bancorp Ltd. (\"Capitol\") and Financial Commerce Corporation"
+ },
+ {
+  "id": "0001319009_2015-06-19",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2015-06-22",
+  "evidence": "Midway Gold Corp., a British Columbia corporation (the “ Registrant ”), and certain"
+ },
+ {
+  "id": "0001004980_2019-01-13",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": null,
+  "evidence": "The Corporation and the Utility currently expect that they will file for reorganization"
+ },
+ {
+  "id": "0000821483_2011-12-16",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2011-12-16",
+  "evidence": "the Debtors filed the Chapter 11 Petitions under the Bankruptcy Code"
+ },
+ {
+  "id": "0001401708_2024-02-04",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2024-02-04",
+  "evidence": "NanoString Technologies, Inc. (the “Company”), NanoString Technologies International, Inc."
+ },
+ {
+  "id": "0001084577_2023-02-20",
+  "debtor": "registrant",
+  "proceeding": "chapter15_or_foreign",
+  "stage": "commencement",
+  "petition_date": null,
+  "evidence": "The Company intends to commence a voluntary bankruptcy proceeding in Israel"
+ },
+ {
+  "id": "0001402281_2018-04-26",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2018-04-25",
+  "evidence": "Erin Energy Corporation and certain of its subsidiaries (together “Erin Energy” or the “Company”)"
+ },
+ {
+  "id": "0000050957_2013-09-09",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2013-09-09",
+  "evidence": "Furniture Brands International, Inc. (the “Company”) and its direct and indirect domestic subsidiaries"
+ },
+ {
+  "id": "0000075208_2012-11-15",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2012-11-14",
+  "evidence": "Overseas Shipholding Group, Inc. (“OSG”) filed voluntary petitions for reorganization for itself"
+ },
+ {
+  "id": "0000002034_2019-09-18",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "later_stage",
+  "petition_date": "2019-02-19",
+  "evidence": "Aceto Corporation, a New York corporation (the “Company”), and certain of its U.S. subsidiaries"
+ },
+ {
+  "id": "0001020475_2017-04-14",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2017-04-14",
+  "evidence": "Grandparents.com, Inc. (the “Company”) filed a voluntary petition for relief under Chapter 11"
+ },
+ {
+  "id": "0000840889_2015-02-26",
+  "debtor": "subsidiary_only",
+  "proceeding": "receivership",
+  "stage": "commencement",
+  "petition_date": "2015-02-27",
+  "evidence": "appointed the Federal Deposit Insurance Corporation (the “FDIC”) as receiver for Doral Bank"
+ },
+ {
+  "id": "0001265572_2019-04-30",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": null,
+  "evidence": "The filing of the bankruptcy petitions described above in Item 1.03 constituted a default"
+ },
+ {
+  "id": "0001563298_2020-05-01",
+  "debtor": "registrant",
+  "proceeding": "receivership",
+  "stage": "commencement",
+  "petition_date": "2020-05-01",
+  "evidence": "appointing a receiver over the Company’s assets"
+ },
+ {
+  "id": "0000724571_2019-09-03",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2019-09-09",
+  "evidence": "Fred’s, Inc. (the “Company”) and certain of its subsidiaries"
+ },
+ {
+  "id": "0001396838_2014-03-18",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2014-03-23",
+  "evidence": "The Dolan Company (the “Company”) and certain of its subsidiaries filed voluntary petitions"
+ },
+ {
+  "id": "0000945436_2016-04-21",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2016-04-21",
+  "evidence": "SunEdison, Inc. (the “Company”) and certain of its subsidiaries"
+ },
+ {
+  "id": "0001504167_2023-11-14",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2023-11-17",
+  "evidence": "the Company and its affiliates, Timber Pharmaceuticals LLC"
+ },
+ {
+  "id": "0000911002_2013-01-27",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2013-01-27",
+  "evidence": "the Company and all of its direct and indirect domestic subsidiaries filed a voluntary petition"
+ },
+ {
+  "id": "0001088787_2017-12-07",
+  "debtor": "registrant",
+  "proceeding": "chapter7",
+  "stage": "commencement",
+  "petition_date": "2017-12-07",
+  "evidence": "CD International Enterprises, Inc. (the \"Company\"), and its subsidiaries, ceased operations and made voluntary petition"
+ },
+ {
+  "id": "0001410056_2016-03-01",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": null,
+  "evidence": "GreenHunter Resources, Inc. (the “Company”) and certain of its subsidiaries"
+ },
+ {
+  "id": "0000014195_2020-07-19",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2020-07-20",
+  "evidence": "Briggs & Stratton Corporation (the “Company”) and certain of its subsidiaries"
+ },
+ {
+  "id": "0000930835_2012-12-16",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2012-12-17",
+  "evidence": "EME and sixteen of its wholly-owned domestic subsidiaries"
+ },
+ {
+  "id": "0001516479_2019-06-10",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2019-06-10",
+  "evidence": "Insys Therapeutics, Inc. (the “Company”) and its subsidiaries"
+ },
+ {
+  "id": "0001534287_2018-05-04",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2018-05-04",
+  "evidence": "BioAmber Inc. (“BioAmber”) (the “Debtor”), filed a voluntary petition"
+ },
+ {
+  "id": "0001555177_2019-07-15",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2019-07-15",
+  "evidence": "Emerge Energy Services LP (the “Partnership”), along with certain of the Partnership’s subsidiaries"
+ },
+ {
+  "id": "0001826671_2023-12-08",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2023-12-08",
+  "evidence": "Near Intelligence, Inc. (the “ Company ”) and certain of its subsidiaries"
+ },
+ {
+  "id": "0000867773_2024-08-02",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2024-08-05",
+  "evidence": "SunPower Corporation (the “ Company ”) and certain of its direct and indirect subsidiaries"
+ },
+ {
+  "id": "0001297720_2014-04-07",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2014-04-07",
+  "evidence": "James River Coal Company (the “ Company ”) and its wholly owned subsidiaries"
+ },
+ {
+  "id": "0000945764_2020-07-30",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2020-07-30",
+  "evidence": "Denbury Resources Inc. (the “Company”) and all of the Company’s wholly owned direct"
+ },
+ {
+  "id": "0000034115_2018-03-19",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2018-03-19",
+  "evidence": "Claire’s Stores, Inc. (the “Company”) and certain of its subsidiaries"
+ },
+ {
+  "id": "0001114605_2012-02-27",
+  "debtor": "registrant",
+  "proceeding": "chapter7",
+  "stage": "commencement",
+  "petition_date": "2012-02-27",
+  "evidence": "an involuntary Petition under Chapter 7 of the United States Bankruptcy Code was filed"
+ },
+ {
+  "id": "0001555492_2016-05-02",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2016-05-02",
+  "evidence": "Fairway Group Holdings Corp. (the “ Company ”) and its subsidiaries"
+ },
+ {
+  "id": "0001335190_2015-12-15",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2015-12-15",
+  "evidence": "Magnum Hunter Resources Corporation (the “ Company ”) and certain of its subsidiaries"
+ },
+ {
+  "id": "0001368148_2024-01-05",
+  "debtor": "registrant",
+  "proceeding": "chapter11",
+  "stage": "commencement",
+  "petition_date": "2024-01-05",
+  "evidence": "Athersys, Inc. (the “Company”) and its direct and indirect subsidiaries"
+ }
+]

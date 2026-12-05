@@ -1,0 +1,12 @@
+# intermediate tables: each is rewritten by the script of its folder (see README, "In what order do I run things?")
+sample/*.parquet
+ratios/*.parquet
+model/*.parquet
+# the raw pull behind the statement panel (431 MB): remade by panel/pull_all_facts.py
+panel/data/facts_10k.jsonl
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+.DS_Store
+paper/paper.html

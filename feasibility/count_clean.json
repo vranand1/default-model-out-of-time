@@ -1,0 +1,83 @@
+{
+ "events_read": 912,
+ "debtor": {
+  "registrant": 797,
+  "subsidiary_only": 69,
+  "not_an_event": 12,
+  "affiliate_only": 25,
+  "unclear": 9
+ },
+ "proceeding_defaults": {
+  "chapter11": 676,
+  "chapter15_or_foreign": 16,
+  "receivership": 35,
+  "chapter7": 68,
+  "unclear": 2,
+  "assignment_or_liquidation": 15
+ },
+ "stage_defaults": {
+  "commencement": 786,
+  "later_stage": 25,
+  "unclear": 1
+ },
+ "defaults_first_filing": 793,
+ "later_filings_read": 69,
+ "defaults_recovered_from_later_filing": 19,
+ "defaults": 812,
+ "dup_same_firm": 5,
+ "dup_coregistrant": 10,
+ "dup_family": 10,
+ "label_source": {
+  "reader": 867,
+  "hand": 64
+ },
+ "distinct_defaults": 787,
+ "date_moved_gt30d": 25,
+ "date_uncertain": 0,
+ "usable": 552,
+ "usable_date_uncertain": 0,
+ "lookahead_events": 81,
+ "usable_by_obs_year": {
+  "2011": 4,
+  "2012": 38,
+  "2013": 21,
+  "2014": 36,
+  "2015": 42,
+  "2016": 47,
+  "2017": 31,
+  "2018": 29,
+  "2019": 44,
+  "2020": 52,
+  "2021": 8,
+  "2022": 32,
+  "2023": 73,
+  "2024": 53,
+  "2025": 26,
+  "2026": 16
+ },
+ "usable_dev_le_2019": 292,
+ "usable_test_2021_2025": 192,
+ "same_date_groups": 38,
+ "rules": {
+  "intention_only": "not_an_event",
+  "later_stage_old_start": "stated",
+  "later_stage_no_start": "set_aside",
+  "subsidiary_only": "if_assets_fall",
+  "subsidiary_fall_threshold": 0.8,
+  "subsidiary_untestable": "set_aside",
+  "involuntary_petition": "count",
+  "scheme_outside_insolvency": "not_an_event"
+ },
+ "proceedings_counted": [
+  "assignment_or_liquidation",
+  "chapter11",
+  "chapter15_or_foreign",
+  "chapter7",
+  "receivership"
+ ],
+ "set_aside": {
+  "subsidiary only, size cannot be tested": 42,
+  "intention only": 2
+ },
+ "set_aside_with_10k_in_prior_year": 28
+}

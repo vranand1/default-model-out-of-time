@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdapp"
+version = "0.1.0"
+description = "Application layer of a research default model built from public SEC filings. Research demonstration, not credit advice."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Vivek Raj Anand" }]
+dependencies = ["fastapi", "uvicorn", "httpx", "anthropic"]
+
+[project.optional-dependencies]
+dev = ["pytest", "pandas", "pyarrow"]
+
+[tool.setuptools]
+packages = ["pdapp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
