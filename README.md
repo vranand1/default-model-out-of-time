@@ -59,7 +59,7 @@ Run the steps in this order. Each one reads the output of the step before it.
 | Model | `model/fit_model.py` | Ratios, development rows only | Coefficients, transforms (`model/transforms.csv`), scores |
 | Test | `test/run_test.py` | Model, test rows; reads the flags only with `--open` | Results (`results.csv`), calibration, by year (`by_year.csv`), the opening log |
 | Paper | `post/extra_numbers.py`, `post/check_post.py`, `paper/build_paper.py` | All of the above | Extra counts, the numbers audit, `paper.md` and `paper.html` |
-| Figures | `figures/make_figures.py` | Test and ratio outputs | The five charts of the short account and of the paper's Appendix B |
+| Figures | `figures/make_figures.py` | Panel, sample, ratio, model and test outputs, and the extra counts | The nine charts of the short account and the card shown with links to it. Five of the charts are also the paper's Appendix B |
 
 To reproduce every table from the shipped event list and statement panel, without contacting the SEC:
 
