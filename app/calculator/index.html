@@ -148,8 +148,8 @@
   legend { font: 500 12px/1.4 var(--mono); letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-2); padding: 0; margin-bottom: 6px; }
   .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px 12px; align-items: start; }
   .units { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-bottom: 8px; }
-  .units select { min-height: 34px; padding: 4px 8px; background: var(--surface); color: var(--ink); border: 1px solid var(--ink);
-                  border-radius: 2px; font: 500 14px/1.3 var(--sans); }
+  .units select { min-height: 34px; min-width: 0; max-width: 100%; padding: 4px 8px; background: var(--surface); color: var(--ink); border: 1px solid var(--ink);
+                  border-radius: 2px; font: 500 14px/1.3 var(--sans); text-overflow: ellipsis; }
   .units-note { flex: 1 1 12rem; font-size: 13px; line-height: 1.35; color: var(--ink-2); }
   kbd { font: 500 12px/1 var(--mono); padding: 1px 5px; border: 1px solid var(--ink-2); border-radius: 2px; background: var(--surface); color: var(--ink); }
   .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -166,6 +166,7 @@
   .tip-host .hint { overscroll-behavior: contain; }
   .tip-more { position: sticky; bottom: 0; display: block; margin-top: 4px; padding: 4px 0 0; text-align: right; border-top: 1px dashed currentColor;
               font: 500 12px/1.3 var(--mono); letter-spacing: 0.04em; text-transform: uppercase; background: var(--ink); color: var(--surface); }
+  .tip-more { cursor: pointer; }
   .tip-more.cue-off { visibility: hidden; }
   .tip-host .hint.tip-scroll { padding-bottom: 0; }   /* overflow shows through padding: a scrolling tip ends at its cue */
   .tip-host .hint.tip-scroll .tip-more { margin: 4px -12px 0; padding: 4px 12px 6px; }   /* flush with the edges, the full width of the tip */
@@ -343,6 +344,7 @@
     .bar-row.waiting > .bar-track { display: block; }
     .legend-note { display: block; margin: 2px 0 0; }
     .units select, .examples .secondary-button { min-height: 44px; }
+    .units select { flex: 1 1 10rem; font-size: 16px; }   /* fills the line beside its label and shrinks with the screen; 16px keeps a phone from zooming in on focus */
     .tip-note { margin-left: 0; }
     .key-only { display: none; }
     .info::after { inset: -13px; }
@@ -443,7 +445,7 @@
       <span class="tip-note"><span class="touch-only" aria-hidden="true">Tap <span class="info-demo">(?)</span> for a definition</span><span class="desk-only">Definitions: <span class="info-demo" aria-hidden="true">(?)</span><span class="visually-hidden">the question mark button beside a box</span><span class="key-only"> or the <kbd>?</kbd> key</span></span></span>
     </div>
     <div class="examples">
-      <span class="micro" id="examples-label">Or load an example</span>
+      <span class="micro" id="examples-label">Made-up examples</span>
       <button type="button" class="secondary-button" data-example="steady" aria-describedby="examples-label">Steady manufacturer</button>
       <button type="button" class="secondary-button" data-example="stretched" aria-describedby="examples-label">Stretched retailer</button>
       <span class="example-note" id="example-note"></span>
@@ -630,7 +632,7 @@
       <p>A group's transform value is not its raw default rate: each rate is shrunk toward the average as if 200 average reports were added to the group, so a group with no default event still has a finite value. In symbols, with <i>d</i> events in <i>n</i> reports and an average rate <i>p</i>, the shrunk rate is (<i>d</i> + 200<i>p</i>) / (<i>n</i> + 200), and the transform value is its log-odds minus the log-odds of <i>p</i>.</p>
       <ol class="formulas" id="formulas"></ol>
       <p>A ratio with a denominator that is zero or negative is treated as missing; in the three bounded forms (EBITDA to borrowings, interest cover and change in net income) that happens only when both parts are zero, so no borrowings or no interest expense gives +1 or −1. A ratio past the model's caps, the 1st and 99th percentiles of the reports it was built on, is scored in the lowest or highest group, as in the paper. A figure falls in the group whose range holds it, with the cut halfway between one group's highest value and the next group's lowest. The groups do not always rise in step: the lowest interest-cover group was followed by fewer default events than the second, and the highest EBITDA-to-borrowings group, which includes every company with no debt and positive EBITDA, by more than the fourth (with no debt and negative EBITDA a company falls in the lowest).</p>
-      <p>The paper’s model scores any ratio it cannot compute in that ratio’s missing group, so it can always return a number. This page asks for at least four of the six before it shows one, a rule of the page and not of the model: with three or more missing, most of the estimate would come from how often reports with those ratios missing were followed by a default event, rather than from the company’s own figures.</p>
+      <p>The paper’s model scores any ratio it cannot compute in that ratio’s missing group, so it can always return a number. This page asks for at least four of the six before it shows one, a rule of the page and not of the model: with three or more missing, most of the estimate would come from how often reports with those ratios missing were followed by a default event, rather than from the company’s own figures. The page also stops on figures that look like a unit mistake, such as total assets under a twentieth of total liabilities, or an income-statement figure over ten times total assets. These too are rules of the page, not of the model.</p>
     </div>
   </details>
   <details>
@@ -1419,10 +1421,20 @@ var PDCalc = (function () {
       if (hint) { sizeTip(host); }
     }
   }
-  function sizeTip(host) {          /* the tip opens on the side with more room; if it is still too tall it scrolls, wholly on the screen */
+  function sizeTip(host) {          /* the tip opens on the side with more room, or on the other side when that shows more of it; if it is still too tall it scrolls, wholly on the screen */
     var hint = host.querySelector(".hint"), H = screenBottom();
+    var shown = placeTip(host, hint, H, false);
+    if (shown < 0.999) {                                                 /* part of the text is hidden: the other side is tried, and kept only if it shows more */
+      var other = placeTip(host, hint, H, true);
+      if (other <= shown + 0.02) { placeTip(host, hint, H, false); }
+    }
+    watchTip(hint);
+  }
+  function placeTip(host, hint, H, flip) {   /* places the tip from a clean start, so the same (?) opens the same way every time; returns the share of its text in view */
     host.classList.remove("tip-up", "tip-down");
+    Array.prototype.forEach.call(hint.querySelectorAll(".tip-more"), function (m) { m.parentNode.removeChild(m); });   /* the cue of an earlier opening */
     hint.style.maxHeight = ""; hint.style.paddingBottom = ""; hint.style.paddingTop = ""; hint.style.marginTop = ""; hint.style.marginBottom = ""; hint.style.maxWidth = ""; hint.style.left = ""; hint.style.right = ""; hint.style.width = ""; hint.style.overflowY = ""; hint.classList.remove("tip-scroll");
+    hint.scrollTop = 0;
     var span = host.closest(".panel");                                   /* a tip is as wide as the panel it sits in: its sides lie on the panel's own sides, never through a column, a word or a link above */
     if (span) {
       var gr = span.getBoundingClientRect(), op = hint.offsetParent || host, ob = op.getBoundingClientRect();
@@ -1433,8 +1445,11 @@ var PDCalc = (function () {
     if (r.right > cw - 4) { hint.style.maxWidth = Math.max(200, Math.floor(cw - 8 - Math.max(4, r.left))) + "px"; r = hint.getBoundingClientRect(); }
     var down = r.top >= hr.bottom - 1;                                   /* where the page's own layout puts it */
     var spaceNat = down ? H - 6 - r.top : r.bottom - 6, spaceAlt = down ? hr.top - 10 : H - hr.bottom - 10;
-    var space = spaceNat;
-    if (r.height + 8 > spaceNat && spaceAlt > spaceNat) { host.classList.add(down ? "tip-up" : "tip-down"); space = spaceAlt; }
+    var useAlt = r.height + 8 > spaceNat && spaceAlt > spaceNat;
+    if (flip) { useAlt = !useAlt; }
+    var space = useAlt ? spaceAlt : spaceNat;
+    if (flip && space < 90) { return 0; }                                /* no room worth trying on that side */
+    if (useAlt) { host.classList.add(down ? "tip-up" : "tip-down"); }
     if (hint.offsetHeight > space) {
       hint.style.maxHeight = Math.max(60, Math.floor(space)) + "px"; hint.style.overflowY = "auto"; hint.classList.add("tip-scroll");
       var r2 = hint.getBoundingClientRect(), over = Math.max(0, 6 - r2.top) + Math.max(0, r2.bottom - (H - 6));
@@ -1444,7 +1459,7 @@ var PDCalc = (function () {
     }
     clearCut(host, hint, H);
     coverCut(hint, hint.querySelector(".tip-more"));
-    watchTip(hint);
+    return hint.scrollHeight > hint.clientHeight + 4 ? hint.clientHeight / hint.scrollHeight : 1;
   }
   function lineBands(hint, left, right) {   /* the lines of text and the form boxes outside the tip, in its columns, as merged [top, bottom] bands from the top of the screen */
     var rects = [], range = document.createRange(), clips = new Map();
@@ -1475,8 +1490,8 @@ var PDCalc = (function () {
     return bands;
   }
   function bandAcross(bands, y) { for (var i = 0; i < bands.length; i++) { if (bands[i][0] < y - 0.5 && bands[i][1] > y + 0.5) { return i; } } return -1; }
-  function gapAbove(bands, i) { return i > 0 ? (bands[i - 1][1] + bands[i][0]) / 2 : bands[i][0] - 2; }   /* midway between a line and the one before it */
-  function gapBelow(bands, i) { return i < bands.length - 1 ? (bands[i][1] + bands[i + 1][0]) / 2 : bands[i][1] + 2; }
+  function gapAbove(bands, i) { var top = bands[i][0]; return i > 0 ? Math.max((bands[i - 1][1] + top) / 2, top - 4) : top - 4; }   /* just above a line: midway to the one before it when they are close */
+  function gapBelow(bands, i) { var bot = bands[i][1]; return i < bands.length - 1 ? Math.min((bot + bands[i + 1][0]) / 2, bot + 4) : bot + 4; }
   function clearCut(host, hint, H) {   /* both edges of an open tip fall between lines of what it covers, never through one */
     var hr = host.getBoundingClientRect(), r = hint.getBoundingClientRect(), up = r.bottom <= hr.top + 2;
     var bands = lineBands(hint, r.left, r.right), i, lim = up ? 6 : H - 6;
@@ -1501,17 +1516,23 @@ var PDCalc = (function () {
       if (over > 0.5) {
         target = lim; var k = bandAcross(bands, lim); if (k >= 0) { target = up ? gapBelow(bands, k) : gapAbove(bands, k); }
       } else {
-        var grown = up ? gapAbove(bands, i) : gapBelow(bands, i), d = Math.abs(grown - edge);
-        if (d > 18 && d <= 40 && (up ? grown >= lim : grown <= lim)) {   /* more than a line short: move the whole tip away from its (?) instead, if both edges then fall between lines */
+        var grown = up ? gapAbove(bands, i) : gapBelow(bands, i), d = Math.abs(grown - edge), fits = up ? grown >= lim : grown <= lim;
+        var mm = up ? "marginBottom" : "marginTop", moved = parseFloat(getComputedStyle(hint)[mm]) || 0;
+        if (d > 12 && fits && moved + d <= 48) {                          /* more than a few pixels short: the whole tip moves away from its (?) instead, if both edges then fall between lines */
           var nearNew = up ? r.bottom - d : r.top + d;
-          if (bandAcross(bands, nearNew) < 0 && (up ? r.top - d >= lim : r.bottom + d <= lim)) { var mm = up ? "marginBottom" : "marginTop"; hint.style[mm] = (parseFloat(getComputedStyle(hint)[mm]) + d) + "px"; continue; }
+          if (bandAcross(bands, nearNew) < 0) { hint.style[mm] = (moved + d) + "px"; continue; }
         }
-        target = d <= 36 && (up ? grown >= lim : grown <= lim) ? grown : (up ? gapBelow(bands, i) : gapAbove(bands, i));   /* grow by two lines at most */
+        target = d <= 44 && fits ? grown : (up ? gapBelow(bands, i) : gapAbove(bands, i));   /* grow to cover one line or one box at most; past that the tip shrinks and scrolls */
       }
       var delta = up ? edge - target : target - edge;                     /* above zero the tip grows, below zero it shrinks */
       if (Math.abs(delta) < 0.25) { return; }
       var scrolls = hint.classList.contains("tip-scroll");
-      if (delta > 0 && !scrolls) { var side = up ? "paddingTop" : "paddingBottom"; hint.style[side] = (parseFloat(getComputedStyle(hint)[side]) + delta) + "px"; continue; }
+      if (delta > 0 && !scrolls) {                                        /* a few pixels go at the far edge; more is shared between top and foot, so neither looks a line short */
+        var far = up ? "paddingTop" : "paddingBottom", near = up ? "paddingBottom" : "paddingTop", pad = getComputedStyle(hint), half = delta > 12 ? delta / 2 : 0;
+        hint.style[far] = (parseFloat(pad[far]) + delta - half) + "px";
+        if (half) { hint.style[near] = (parseFloat(pad[near]) + half) + "px"; }
+        continue;
+      }
       var cs = getComputedStyle(hint), cur = hint.style.maxHeight ? parseFloat(hint.style.maxHeight) : (cs.boxSizing === "border-box" ? r.height : parseFloat(cs.height));
       hint.style.setProperty("max-height", Math.max(60, cur + delta) + "px", "important");
       if (!scrolls) {
@@ -1896,23 +1917,30 @@ var PDCalc = (function () {
       var z = -0.676 + 0.793 * Math.log(p / (1 - p)); return 1 / (1 + Math.exp(-z));
     }
     function setCaveat(text, short, p, lowSpan, span) {
-      var spread = " Estimation alone moves a typical company's score by about 0.38 in log-odds (one standard deviation: the paper\u2019s median, 0.378, with the transforms refitted too), a factor of about 1.5 on the estimate either way; a refit would land inside that band about two times in three" +
+      var spread = " Estimation alone moves a typical company's estimate by a factor of about 1.5 either way (about 0.38 in log-odds, one standard deviation: the paper\u2019s median, 0.378, with the transforms refitted too); a refit would land inside that band about two times in three" +
         (p ? (function (o) { var hi = o * 1.459 / (1 + o * 1.459), top = probability(RANGE.high);
           var level = p > 0.05;          /* above 5% the paper reads the model as a rank: any level stated here is flagged as one */
           return ": for this estimate, about " + significant(100 * o / 1.459 / (1 + o / 1.459), 2) + "% to " + significant(100 * hi, 2) + "%" +
             (level ? " as a level, which the paper does not stand behind above 5%" : hi > 0.05 ? ", the upper end a level the paper does not stand behind above 5%" : "") +
             (hi > top ? " (a refit can go past this fit\u2019s highest estimate of " + significant(100 * top, 3) + "%)" : "") +
-            (p <= 0.00946 ? ". It covers estimation alone, not the under-prediction in bands 1 to 8." : ".") +
+            (p <= 0.00946 ? ". It covers estimation alone, not the under-prediction of estimates below 0.95% (bands 1 to 8)." : ".") +
             " Read through the paper\u2019s calibration line for 2020 to 2025 (intercept \u22120.676, slope 0.793), this estimate would be about " + significant(100 * recal(p), 2) +
             "%" + (level ? ", again a level the paper does not stand behind" : "") + ": the line puts estimates below about 3.7% too low and those above it too high. Far from 3.7% the line is stretched beyond most of its data, so read it as a direction more than a price."; })(p / (1 - p))
-           : (lowSpan ? ". It covers estimation alone, not the under-prediction in bands 1 to 8." : ".") +
+           : (lowSpan ? ". It covers estimation alone, not the under-prediction of estimates below 0.95% (bands 1 to 8)." : ".") +
              (span ? " Read through the paper\u2019s calibration line for 2020 to 2025 (intercept \u22120.676, slope 0.793), the range would be about " + significant(100 * recal(span[0]), 2) + "% to " + significant(100 * recal(span[1]), 2) + "%, a direction more than a price." : ""));
       document.getElementById("out-sub-note").textContent = text ? " " + text : "";
       document.getElementById("out-sub-short").textContent = short ? " " + short : "";
       var hsub = document.getElementById("h-sub");               /* the full evidence (shown here on short screens only) and the estimate's spread */
       hsub.textContent = "";
-      if (text) { var defn = document.createElement("span"); defn.className = "def-line"; defn.textContent = "Default event: a bankruptcy, receivership or assignment for the benefit of creditors that the company reported to the SEC. Missed payments and distressed exchanges are not counted, so these rates run below those of broader definitions of default."; hsub.appendChild(defn);
-        var lead = document.createElement("span"); lead.className = "sub-hint-caveat"; lead.textContent = " " + text + " "; hsub.appendChild(lead); var tail = document.createElement("span"); tail.textContent = spread.trim(); hsub.appendChild(tail); }
+      if (text) {
+        var line = function (term, body, into) { var d = document.createElement("span"); d.className = "def-line"; var t = document.createElement("b"); t.textContent = term; d.appendChild(t); d.appendChild(document.createTextNode(" " + body)); (into || hsub).appendChild(d); return d; };
+        var head = document.createElement("b"); head.className = "def-term"; head.textContent = "How far to trust this estimate"; hsub.appendChild(head);
+        line("Default event", "Counted over the 12 months after the report: a bankruptcy, receivership or assignment for the benefit of creditors that the company reported to the SEC. Missed payments and distressed exchanges are not counted, so these rates run below those of broader definitions of default.");
+        var lead = document.createElement("span"); lead.className = "sub-hint-caveat"; hsub.appendChild(lead); line("Track record", text, lead);
+        var cutAt = spread.indexOf(" Read through the paper\u2019s calibration line");
+        line("Margin", (cutAt < 0 ? spread : spread.slice(0, cutAt)).trim());
+        if (cutAt >= 0) { line("Recalibrated", spread.slice(cutAt).trim()); }
+      }
       document.getElementById("sub-tip").hidden = !text;
     }
     function noNumber(stripText, goText, label) {
@@ -2004,7 +2032,7 @@ var PDCalc = (function () {
       if (!boxes) { boxes = union(cands); }
       boxes.sort(function (a, b) { return names.indexOf(a) - names.indexOf(b); });
       var stuckOnly = !boxes.length;                  /* every box the missing ratios need is filled: typing more will not help */
-      noNumber(computed + " of 6 ratios", stuckOnly ? "See why ↓" : "Next box ↑", stuckOnly ? "No result" : "Still needed");
+      noNumber(stuckOnly ? computed + " of 6 ratios" : (4 - computed) + (4 - computed === 1 ? " more ratio" : " more ratios"), stuckOnly ? "See why ↓" : "Next box ↑", stuckOnly ? "No result" : "Still needed");
       range.hidden = true;                           /* no probability, so no note on how one was scored */
       var lower1 = function (item) { return item === "ni_prev" ? "previous-year net income" : LABELS[item].charAt(0).toLowerCase() + LABELS[item].slice(1); };
       var andList = function (xs) { return xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ") + " and " + xs[xs.length - 1]; };
@@ -2088,7 +2116,7 @@ var PDCalc = (function () {
                     : "In 2020\u201325, reports scored " + span + " had " + direction(e / pr) + ": " + e + " vs " + pr + "." + highShort, i <= 4];
     }
     function caveatFor(p) {
-      return (p <= 0.00946 ? caveatBand(p) + " Taken together, the reports it scored below 0.95% (bands 1 to 8) saw 62 defaults against 39.6 predicted, about 1.6 times as many: in those years the model\u2019s low and middle estimates were too low overall, so an estimate here is more likely too low than too high." : caveatBand(p));
+      return (p <= 0.00946 ? caveatBand(p) + " Taken together, the reports it scored below 0.95% (bands 1 to 8) saw 62 defaults against 39.6 predicted, about 1.6 times as many: in those years the model\u2019s low and middle estimates were too low overall." : caveatBand(p));
     }
     function caveatBand(p) {
       return p <= 0.00087 ? "In 2020 to 2025 the reports it scored below 0.087% saw 7 defaults against 3.1 predicted among 7,760 reports (0.9 per 1,000, about 1 in 1,100, against 0.4 predicted), about twice as many, but on too few defaults to tell from chance (defaults cluster in years, which widens the margin), and too few to say more for any one estimate."
@@ -2097,7 +2125,7 @@ var PDCalc = (function () {
         : p <= 0.00478 ? "In 2020 to 2025 the reports it scored between 0.28% and 0.48% saw 20 defaults against 9.6 predicted, about twice as many: more than chance alone would usually give, though defaults cluster in years, so less certain than it looks."
         : p <= 0.00946 ? "In 2020 to 2025 the reports it scored between 0.48% and 0.95% saw 22 defaults against 17.2 predicted, a gap chance alone could produce."
         : p <= 0.02351 ? "In 2020 to 2025 the reports it scored between 0.95% and 2.4% saw 54 defaults against 38.9 predicted, about 1.4 times as many: more than chance alone would usually give, though defaults cluster in years, so less certain than it looks."
-        : "In 2020 to 2025 the reports it scored above 2.4%" + (p > RANK ? "" : " (its highest possible estimate is " + significant(100 * probability(RANGE.high), 3) + "%)") + " saw 103 defaults against 114.2 predicted (41.9 against 46.5 per 1,000 reports): slightly fewer, within what chance alone could produce." +
+        : "In 2020 to 2025 the reports it scored above 2.4%" + (p > RANK ? "" : " (its highest possible estimate is " + significant(100 * probability(RANGE.high), 3) + "%)") + " saw 103 defaults within 12 months against 114.2 predicted (41.9 against 46.5 per 1,000 reports): slightly fewer, within what chance alone could produce." +
           (p > RANK ? (p > 0.0995 ? " 10.3% is reached with every input in its riskiest group."
                                   : " Its highest possible estimate is 10.3%.") : "");
     }
@@ -2408,7 +2436,13 @@ var PDCalc = (function () {
     var target = event.target;
     if (target.closest && target.closest(".info")) { toggleTip(target.closest(".tip-host")); return; }
     var inHint = target.closest && target.closest(".tip-open .hint");
-    if (!inHint || (!target.closest("a") && !String(window.getSelection())))  { closeTips(null); }   /* a click on an open definition closes it */
+    var cue = target.closest && target.closest(".tip-open .hint .tip-more");
+    if (cue) { var box = cue.parentNode; box.scrollTop += Math.max(40, box.clientHeight - cue.offsetHeight - 24); return; }   /* "More below" shows the next part */
+    if (!inHint) { closeTips(null); }   /* a click outside an open definition closes it; one inside leaves it open, to read, select or scroll */
+  });
+  document.addEventListener("focusin", function (event) {   /* a definition closes when focus moves to a control outside it: the focus ring is never under an open tip */
+    var open = document.querySelector(".tip-host.tip-open");
+    if (open && !open.contains(event.target)) { closeTips(null); }
   });
   document.addEventListener("keydown", function (event) {
     if (event.key === "Escape") { closeTips(null); return; }
