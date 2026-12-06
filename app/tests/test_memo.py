@@ -46,8 +46,7 @@ def draft(facts: dict[str, Any], *, extra: str = "", caveat: str = "a research d
         f"ratio fell to {paper['accuracy_ratio_in_test_years']} ({paper['accuracy_ratio_interval']}) from "
         f"{paper['accuracy_ratio_on_left_out_development_rows']} on left-out development rows, defaults ran at "
         f"{paper['observed_defaults_over_predicted']} times the predicted number, and the calibration slope was "
-        f"{paper['calibration_slope']}. The author's conclusion is that the model should be re-estimated before "
-        f"anyone relies on it."
+        f"{paper['calibration_slope']}. In the author's test, " + paper["conclusion"] + "."
     )
 
 
@@ -66,8 +65,8 @@ def test_numbers_in(text: str, expected: list[str]) -> None:
 
 def test_allowed_numbers_are_the_ones_written_in_the_facts(facts: dict[str, Any]) -> None:
     allowed = allowed_numbers(facts)
-    assert {Decimal("12"), Decimal("6"), Decimal("1000"), Decimal("2020"), Decimal("2025"), Decimal("0.65"),
-            Decimal("0.61"), Decimal("0.70"), Decimal("0.745"), Decimal("1.14"), Decimal("0.793")} <= allowed
+    assert {Decimal("12"), Decimal("6"), Decimal("1000"), Decimal("2020"), Decimal("2025"), Decimal("0.654"),
+            Decimal("0.606"), Decimal("0.701"), Decimal("0.745"), Decimal("1.14"), Decimal("0.793")} <= allowed
     assert Decimal(facts["probability_percent"]) in allowed
     assert Decimal("0.80") not in allowed                # the slope rounded differently is a different number
     assert Decimal("2026") not in allowed
@@ -122,7 +121,7 @@ def test_template_passes_the_guard_at_the_extremes(model: Model, ratios: dict[st
     row_facts = memo_facts(model.score(ratios), model)
     text = template_note(row_facts)
     assert check_note(text, row_facts) == []
-    assert "not credit advice" in text and "re-estimated before use" in text
+    assert "not credit advice" in text and "barely restored its ranking" in text
 
 
 def test_template_says_what_is_missing(model: Model) -> None:
@@ -134,9 +133,9 @@ def test_template_says_what_is_missing(model: Model) -> None:
 def test_facts_are_text_and_carry_the_papers_figures(facts: dict[str, Any], result: ScoreResult) -> None:
     json.dumps(facts)
     assert facts["paper_test_results"] == {
-        "test_years": "2020-2025", "accuracy_ratio_in_test_years": "0.65", "accuracy_ratio_interval": "0.61 to 0.70",
+        "test_years": "2020-2025", "accuracy_ratio_in_test_years": "0.654", "accuracy_ratio_interval": "0.606 to 0.701",
         "accuracy_ratio_on_left_out_development_rows": "0.745", "observed_defaults_over_predicted": "1.14",
-        "calibration_slope": "0.793", "conclusion": "the model should be re-estimated before use"}
+        "calibration_slope": "0.793", "conclusion": "refitting on later years barely restored its ranking"}
     assert [i["input"] for i in facts["inputs"]] == [part.label for part in result.inputs]
     assert all(i["group"].endswith(" of 5") for i in facts["inputs"])
     assert not any("," in i["input"] for i in facts["inputs"])   # labels are listed with commas between them

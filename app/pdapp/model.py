@@ -49,7 +49,7 @@ ITEM_LABELS: Final[dict[str, str]] = {
     "ni": "Net income",
     "ni_prev": "Net income, previous year",
     "ebit": "Operating profit",
-    "da": "Depreciation and amortisation",
+    "da": "Depreciation and amortization",
     "intexp": "Interest expense",
 }
 ITEM_NAMES: Final[tuple[str, ...]] = tuple(ITEM_LABELS)
@@ -66,7 +66,7 @@ INPUT_LABELS: Final[dict[str, str]] = {
 INPUT_FORMULAS: Final[dict[str, str]] = {
     "roa": "net income / (total assets - leases)",
     "leverage_xl": "(total liabilities - leases) / (total assets - leases)",
-    "ebitda_debt": "EBITDA / (borrowings + |EBITDA|), EBITDA = operating profit + depreciation and amortisation",
+    "ebitda_debt": "EBITDA / (borrowings + |EBITDA|), EBITDA = operating profit + depreciation and amortization",
     "int_cover": "operating profit / (interest expense + |operating profit|)",
     "wc_ta": "(current assets - (current liabilities - current leases)) / (total assets - leases)",
     "ni_change": "(net income - previous net income) / (|net income| + |previous net income|)",

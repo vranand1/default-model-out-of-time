@@ -1,0 +1,78 @@
+part,result,development,holdout,note
+populations,firm-years,28093.0,23027.0,
+populations,registrants,6262.0,5250.0,
+populations,median total assets less lease liability (USD millions),343.47,493.353,
+populations,share in the smallest development fifth of assets (per cent),20.00498344783398,15.316802015025841,
+populations,share from registrants of CIK vintage by 2011 (per cent),92.23294059018261,64.7327050853346,
+populations,share from registrants of CIK vintage 2012 to 2014 (per cent),5.983697006371694,8.550831632431494,
+populations,share from registrants of CIK vintage 2015 to 2018 (per cent),1.783362403445698,13.249663438572112,
+populations,share from registrants of CIK vintage 2019 or later (per cent),0.0,13.46679984366179,
+populations,share of firm-years 0 to 2 years after the CIK was assigned (per cent),4.3747552771152955,6.197073001259391,
+populations,share of firm-years 3 to 5 years after the CIK was assigned (per cent),9.55042181326309,12.459286924045685,
+populations,share of firm-years 6 to 10 years after the CIK was assigned (per cent),17.979567863880682,15.64684935076215,
+populations,share of firm-years 11 or more years after the CIK was assigned (per cent),68.09525504574093,65.69679072393278,
+populations,share from registrants with no development firm-year (per cent),0.0,28.85742823641812,
+populations,share in industry division manufacturing (per cent),46.99747268002705,52.00851174707951,
+populations,share in industry division services (per cent),20.83081194603638,22.521387935901334,
+populations,share in industry division mining (per cent),9.02715979069519,5.567377426499327,
+populations,share in industry division transport and utilities (per cent),10.78560495497099,8.85482259955704,
+populations,share in industry division retail (per cent),6.645783647171894,5.945194771355365,
+populations,share in industry division wholesale (per cent),3.5916420460612963,2.91397055630347,
+populations,share in the other divisions (per cent),2.121524935037198,2.1887349633039475,
+populations,roa: share missing (per cent),4.271526714839996,0.6948364962869675,
+populations,leverage_xl: share missing (per cent),2.007617555974798,0.8251183393407739,
+populations,ebitda_debt: share missing (per cent),55.03150250952194,54.28844400052113,
+populations,int_cover: share missing (per cent),34.43206492720606,43.522821036174925,
+populations,wc_ta: share missing (per cent),3.3211120207880964,2.4015286402918314,
+populations,ni_change: share missing (per cent),21.108461182500978,8.394493420766926,
+populations,roa: median,0.011633927376499358,-0.015454896856289282,
+populations,leverage_xl: median,0.5338081689549161,0.5078982984611917,
+populations,ebitda_debt: median,0.22835481965317433,0.1863206655157978,
+populations,int_cover: median,0.6985649947734645,0.43794213943130333,
+populations,wc_ta: median,0.17598583902114834,0.20664824293101147,
+populations,ni_change: median,0.012202283718471022,0.001754994675431644,
+populations,"mean fitted probability, frozen fit (per 1,000)",7.759940198625994,8.369086709195443,
+populations,"population stability index of the score, ten calibration bands",,0.03471668378213861,the plan of 30 November 2026 quotes 0.035
+populations,share in calibration band 1 (per cent),10.01317054070409,7.486863247492074,
+populations,share in calibration band 2 (per cent),9.98825330153419,7.161158639857558,
+populations,share in calibration band 3 (per cent),9.998932118321289,9.250010856820253,
+populations,share in calibration band 4 (per cent),9.998932118321289,9.801537325748034,
+populations,share in calibration band 5 (per cent),10.00605132951269,8.798367134233725,
+populations,share in calibration band 6 (per cent),10.06300501904389,13.918443566248317,
+populations,share in calibration band 7 (per cent),9.95621685117289,11.06961393147175,
+populations,share in calibration band 8 (per cent),9.97757448474709,10.995787553741259,
+populations,share in calibration band 9 (per cent),10.07724344142669,10.843792070178486,
+populations,share in calibration band 10 (per cent),9.92062079521589,10.674425674208537,
+stops,firm-years with at least 24 months of margin,28093.0,19360.0,
+stops,"stops: last annual report, then at least 24 months with none",2359.0,1392.0,
+stops,"stop rate, firm-years with margin (per cent)",8.397109600256291,7.190082644628099,
+stops,"stop rate, observation year 2012 (per cent)",9.14605692953803,,4286 firm-years
+stops,"stop rate, observation year 2013 (per cent)",7.655155759478387,,4141 firm-years
+stops,"stop rate, observation year 2014 (per cent)",8.277027027027026,,4144 firm-years
+stops,"stop rate, observation year 2015 (per cent)",9.042553191489363,,4136 firm-years
+stops,"stop rate, observation year 2016 (per cent)",9.691295546558704,,3952 firm-years
+stops,"stop rate, observation year 2017 (per cent)",7.492641156007493,,3737 firm-years
+stops,"stop rate, observation year 2018 (per cent)",7.303218826075196,,3697 firm-years
+stops,"stop rate, observation year 2020 (per cent)",,5.896873285792649,3646 firm-years
+stops,"stop rate, observation year 2021 (per cent)",,5.05784234597794,3717 firm-years
+stops,"stop rate, observation year 2022 (per cent)",,6.8568688563893545,4171 firm-years
+stops,"stop rate, observation year 2023 (per cent)",,9.212445308701993,4114 firm-years
+stops,"stop rate, observation year 2024 (per cent)",,8.72844827586207,3712 firm-years
+stops,"holdout stop rate, registrants with a development firm-year (per cent)",,6.102418207681366,14060 firm-years
+stops,"holdout stop rate, registrants with no development firm-year (per cent)",,10.075471698113207,5300 firm-years
+stops,"stop rate, CIK vintage by 2011 (per cent)",8.289915479912006,6.127412521575396,
+stops,"stop rate, CIK vintage 2012 to 2014 (per cent)",10.23200475907198,8.99880810488677,
+stops,"stop rate, CIK vintage 2015 to 2018 (per cent)",7.784431137724551,8.580223162754907,
+stops,"stop rate, CIK vintage 2019 or later (per cent)",,10.141206675224646,
+stops,share of stops in the riskiest fifth of the period's firm-years (per cent),35.86265366680797,37.787356321839084,
+stops,median place of a stop in the period's ranking (per cent below),66.46851528850604,68.43813783818995,
+stops,"accuracy ratio of the score for a stop, firm-years with margin",0.2504108373491303,0.2777879064697393,"left-out scores in development, published scores in the holdout"
+stops,"accuracy ratio of the published score for a stop, development firm-years (in sample)",0.25289986216633853,,
+unread,"candidate events from 2010, all",,1093.0,
+unread,candidate events from 2010: registrant with no machine-readable statements,,177.0,
+unread,candidate events from 2010: registrant with statements,,912.0,
+unread,"candidate events from 2010: registrant with statements, no total assets",,4.0,
+unread,candidate events from 2010 not read: no statement that reports total assets,,181.0,
+unread,unread candidate events: latest event year,,2021.0,
+unread,unread candidate events dated 2020 or later,,7.0,
+unread,registrants of unread candidate events with a firm-year in the statement panel,,0.0,

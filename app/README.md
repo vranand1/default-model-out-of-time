@@ -9,9 +9,10 @@ probabilities from them.
 ## Read this first
 
 **This is a research demonstration, not credit advice.** In the paper's own out-of-time test (2020-2025) the
-model's accuracy ratio was 0.65 (0.61 to 0.70), against 0.745 on left-out development rows; observed defaults
-were 1.14 times the predicted number and the calibration slope was 0.793. The paper concludes that the model
-should be re-estimated before use.
+model's accuracy ratio was 0.654 (0.606 to 0.701), against 0.745 on left-out development rows; observed defaults
+were 1.14 times the predicted number and the calibration slope was 0.793 (0.701 to 0.885). Re-estimating the
+model on the later years restored almost none of the lost ranking (a gain of 0.003); re-estimation or
+recalibration would correct the spread of the estimates, not the ranking.
 
 The probability is the 12-month probability that a default event (bankruptcy, receivership, or assignment for
 the benefit of creditors) follows the filing date of an annual report. The model was estimated on annual
@@ -76,7 +77,7 @@ report does not give; the model then uses its value for a missing input.
 | `ni` | Net income |
 | `ni_prev` | Net income of the previous year |
 | `ebit` | Operating profit |
-| `da` | Depreciation and amortisation |
+| `da` | Depreciation and amortization |
 | `intexp` | Interest expense |
 
 The command line prints results on standard output and messages on standard error. Its exit codes are 0 for
@@ -166,7 +167,7 @@ contains the two character sequences a Jekyll site would read as template markup
 
 ## What each test proves
 
-Run `python -m pytest app/tests -q` from the repository root: 203 tests, about three seconds. Every fixture
+Run `python -m pytest app/tests -q` from the repository root: 204 tests, about three seconds. Every fixture
 row is a development row (reports filed 2012 to 2018), no default flag is stored anywhere in this folder, and a
 shared fixture fails any test that tries to open a network connection.
 
@@ -174,7 +175,7 @@ shared fixture fails any test that tries to open a network connection.
 |---|---|---|
 | `test_model_parity.py` | 10 | On 300 development rows of the research output, drawn with a fixed seed so that rows with missing inputs, out-of-range ratios, lease figures and derived line items are all present, the package gives the research ratios and the research probability to within 1e-9, starting from the line items and also from the raw reported tags. When the fixture was built, all 28,093 development rows were compared the same way; the largest difference in probability was 3.5e-17. |
 | `test_model_unit.py` | 34 | Group boundaries are right-closed, values beyond a table's ends take the end groups, a missing ratio takes the missing group, a zero or negative denominator makes a ratio missing, bad input is refused with a message that names it, and broken model files are reported clearly. A second, independent reading of the CSV files gives the same scores. |
-| `test_calculator.py` | 17 | The JavaScript in the page that ships, run in Node, gives the research probability to within 1e-9 on the same 300 rows and agrees with Python input by input, including on exact group boundaries, empty input and zero denominators. A blank box is a missing figure; a decimal comma is refused, not guessed at. The page holds the current model data, is exactly what the builder writes, contains no template markup, states its generation date, labels every input, makes one outside request (the fonts), and carries the policy that blocks sending. |
+| `test_calculator.py` | 18 | The JavaScript in the page that ships, run in Node, gives the research probability to within 1e-9 on the same 300 rows and agrees with Python input by input, including on exact group boundaries, empty input and zero denominators. A blank box is a missing figure; a decimal comma is refused, not guessed at. The page holds the current model data, is exactly what the builder writes, contains no template markup, states its generation date, labels every input, makes one outside request (the fonts), and carries the policy that blocks sending. |
 | `test_edgar.py` | 34 | With a hand-written document in the shape of the SEC's API, the code picks the latest fiscal year as first reported, ignores amendments, restated comparatives, quarterly figures and other currencies, and takes the previous year's net income from the previous year's own report. The HTTP client sends the contact, refuses to run without one, does not retry a 404 or a 403, retries rate limits and server errors a bounded number of times with growing waits, and spaces its requests. No request leaves the machine. |
 | `test_filing_reader.py` | 27 | With a stand-in for the Anthropic client: a verbatim quote is verified across line breaks; an invented, altered or trivial quote is rejected and sets no flag; the counts are right; the request has the documented shape and model id; refusals, cut-off replies, replies that are not JSON and every API error become clear messages; empty or oversized text is refused before any call; a missing key is a clear error. |
 | `test_memo.py` | 29 | The number check finds every number that is not in the facts. A draft with an invented number is sent back once with the reason, and a second failure falls back to the template. The template passes the check on all 300 rows and at the extremes, and is used with no key, with no error. |

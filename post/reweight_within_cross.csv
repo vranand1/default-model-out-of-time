@@ -1,0 +1,17 @@
+part,result,estimate,note,low,high,se,resamples
+setup,"share of holdout firm-years from registrants with no development firm-year, pi",0.2885742823641812,,,,,
+split,"accuracy ratio, defaults and non-defaults both weighted to the new group (within new)",0.6124815003781474,classifiers held fixed,0.4504000941855651,0.7356090847751476,0.0746544745545138,2000.0
+split,"accuracy ratio, both weighted to the old group (within old)",0.7650551718096525,classifiers held fixed,0.7174678520383532,0.8082937537399,0.022784335374711768,2000.0
+split,"accuracy ratio, defaults weighted to the new group, non-defaults to the old (cross)",0.7528241564332587,classifiers held fixed,0.6551883326497914,0.8281149667105201,0.04573401593093531,2000.0
+split,"accuracy ratio, defaults weighted to the old group, non-defaults to the new (cross)",0.6377145801211535,classifiers held fixed,0.5643419486236375,0.7049201852647543,0.03485135063305376,2000.0
+split,"share of the pair weight, within new",0.0906382300412464,classifiers held fixed,0.07191894615851827,0.11149371518985643,0.010153947673556468,2000.0
+split,"share of the pair weight, within old",0.48795333220558845,classifiers held fixed,0.43741604590722566,0.5342476815959543,0.024932044343633213,2000.0
+split,"share of the pair weight, new defaults against old non-defaults",0.22370581410747803,classifiers held fixed,0.17829729825970436,0.27281765637902755,0.02453226965341558,2000.0
+split,"share of the pair weight, old defaults against new non-defaults",0.19770262364568744,classifiers held fixed,0.17708477805019343,0.2178800233344495,0.01061060350508953,2000.0
+split,accuracy ratio reweighted to the holdout mixture of the two groups,0.7233144459546483,classifiers held fixed,0.6683925786327838,0.7738239640822808,0.02678377004231998,2000.0
+split,"accuracy ratio, unweighted",0.7445032295223599,classifiers held fixed,0.7030353929239742,0.7820843359463368,0.019807064314956564,2000.0
+split,unweighted minus mixture-reweighted: the fall predicted,0.02118878356771159,classifiers held fixed,-0.01169857899710427,0.05729782263446783,0.0174726845750172,2000.0
+split,"accuracy ratio of the within pairs, weighted mean of the two",0.7411540152221897,classifiers held fixed,0.6917229307240377,0.7891734363944227,0.02456361741994133,2000.0
+split,"accuracy ratio of the cross pairs, weighted mean of the two",0.6988208114480863,classifiers held fixed,0.6347427154863162,0.7564276697158896,0.031213224787874687,2000.0
+split,cross pairs minus within pairs,-0.042333203774103434,classifiers held fixed,-0.07078013564002576,-0.01586798826280978,0.013953469654265424,2000.0
+split,share of the pair weight carried by cross pairs,0.4214084377531655,classifiers held fixed,0.3936949138013088,0.4512663386814013,0.01478840056407681,2000.0

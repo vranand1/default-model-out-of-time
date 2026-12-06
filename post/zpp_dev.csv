@@ -1,0 +1,6 @@
+result,estimate,low,high,se,resamples
+development firm-years with a Z'',23635.0,,,,
+default firm-years among them,195.0,,,,
+"the model's left-out accuracy ratio, development firm-years with a Z''",0.7562805198214755,0.7184585893274373,0.7895614187661788,0.018963068446515942,2000.0
+"Z'' with its published coefficients: accuracy ratio, development firm-years with a Z''",0.6057092850266912,0.559474785401586,0.6489342469008028,0.023440533327403017,2000.0
+"the model minus Z'', development firm-years with a Z'' (paired)",0.1505712347947843,0.10731990196781052,0.1936650520202564,0.02261718927007129,2000.0

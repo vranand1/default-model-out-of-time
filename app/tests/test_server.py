@@ -71,7 +71,7 @@ def test_score_matches_the_research_probability(api: TestClient, parity_rows: li
 def test_every_probability_comes_with_the_caveat(api: TestClient) -> None:
     body = api.post("/api/score", json={"items": STEADY}).json()
     assert body["caveat"].startswith("Research demonstration, not credit advice.")
-    for figure in ("0.65", "0.61 to 0.70", "0.745", "1.14", "0.793", "re-estimate"):
+    for figure in ("0.654", "0.606 to 0.701", "0.745", "1.14", "0.793", "not the ranking"):
         assert figure in body["caveat"]
     assert "bankruptcy" in body["definition"]
     score = body["score"]

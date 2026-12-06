@@ -1,0 +1,30 @@
+part,result,estimate,note,low,high,se,resamples
+rolling,"origin 2013: fitted 2012 to 2013, scored 2015 to 2018: fit firm-years",8427.0,47 default firm-years,,,,
+rolling,"origin 2013: fitted 2012 to 2013, scored 2015 to 2018: scored firm-years",15522.0,137 default firm-years,,,,
+rolling,"origin 2013: fitted 2012 to 2013, scored 2015 to 2018: scored default firm-years",137.0,,,,,
+rolling,"origin 2013: fitted 2012 to 2013, scored 2015 to 2018: accuracy ratio, left-out fits (in period)",0.7283623018913579,,0.6777704894414709,0.7740442246072403,0.02499744746921202,2000.0
+rolling,"origin 2013: fitted 2012 to 2013, scored 2015 to 2018: accuracy ratio, out of time",0.7000073538307527,,0.6468778122833341,0.7529652561451198,0.02718540667744686,2000.0
+rolling,"origin 2013: fitted 2012 to 2013, scored 2015 to 2018: out of time minus in period (paired)",-0.028354948060605123,,-0.050606558102993235,-0.003972388495799376,0.012013391989484246,2000.0
+rolling,"origin 2014: fitted 2012 to 2014, scored 2016 to 2018: fit firm-years",12571.0,81 default firm-years,,,,
+rolling,"origin 2014: fitted 2012 to 2014, scored 2016 to 2018: scored firm-years",11386.0,98 default firm-years,,,,
+rolling,"origin 2014: fitted 2012 to 2014, scored 2016 to 2018: scored default firm-years",98.0,,,,,
+rolling,"origin 2014: fitted 2012 to 2014, scored 2016 to 2018: accuracy ratio, left-out fits (in period)",0.7479018715920103,,0.6827134387822595,0.8020374178212422,0.030282728219976924,2000.0
+rolling,"origin 2014: fitted 2012 to 2014, scored 2016 to 2018: accuracy ratio, out of time",0.7389018860556271,,0.6786933842743644,0.7915666218504783,0.029145789648511854,2000.0
+rolling,"origin 2014: fitted 2012 to 2014, scored 2016 to 2018: out of time minus in period (paired)",-0.008999985536383148,,-0.026357301706426833,0.00946850032499688,0.009222377880845019,2000.0
+rolling,"origin 2015: fitted 2012 to 2015, scored 2017 to 2018: fit firm-years",16707.0,120 default firm-years,,,,
+rolling,"origin 2015: fitted 2012 to 2015, scored 2017 to 2018: scored firm-years",7434.0,54 default firm-years,,,,
+rolling,"origin 2015: fitted 2012 to 2015, scored 2017 to 2018: scored default firm-years",54.0,,,,,
+rolling,"origin 2015: fitted 2012 to 2015, scored 2017 to 2018: accuracy ratio, left-out fits (in period)",0.7275544514704406,,0.6517072740893496,0.8011641772452902,0.039469919442197104,2000.0
+rolling,"origin 2015: fitted 2012 to 2015, scored 2017 to 2018: accuracy ratio, out of time",0.7381210478771454,,0.6649149155141351,0.8071789725917001,0.03719715947892886,2000.0
+rolling,"origin 2015: fitted 2012 to 2015, scored 2017 to 2018: out of time minus in period (paired)",0.010566596406704765,,-0.010387990700639999,0.032871184931762255,0.010934304550434272,2000.0
+rolling,"origin 2016: fitted 2012 to 2016, scored 2018 to 2018: fit firm-years",20659.0,164 default firm-years,,,,
+rolling,"origin 2016: fitted 2012 to 2016, scored 2018 to 2018: scored firm-years",3697.0,27 default firm-years,,,,
+rolling,"origin 2016: fitted 2012 to 2016, scored 2018 to 2018: scored default firm-years",27.0,,,,,
+rolling,"origin 2016: fitted 2012 to 2016, scored 2018 to 2018: accuracy ratio, left-out fits (in period)",0.7653749116964377,,0.6360254345492222,0.8631522847233377,0.05788655520802691,2000.0
+rolling,"origin 2016: fitted 2012 to 2016, scored 2018 to 2018: accuracy ratio, out of time",0.7763649207790897,,0.6582267214799352,0.8630306446828003,0.05218066954389456,2000.0
+rolling,"origin 2016: fitted 2012 to 2016, scored 2018 to 2018: out of time minus in period (paired)",0.01099000908265202,,-0.008040937433473333,0.0329716630345996,0.010436271600788286,2000.0
+folds,"left-out accuracy ratio, published assignment (seed 4)",0.7445032295223599,,,,,
+folds,left-out accuracy ratio over 25 assignments: mean,0.7463934372814417,,,,,
+folds,left-out accuracy ratio over 25 assignments: standard deviation,0.0034582453533533175,,,,,
+folds,left-out accuracy ratio over 25 assignments: lowest,0.7383204838112478,,,,,
+folds,left-out accuracy ratio over 25 assignments: highest,0.7510899740815402,,,,,

@@ -67,12 +67,13 @@ for y in (int(new.index.min()), int(new.index.max())):
     rows.append((f"share of the test rows of {y} from registrants with no development row (per cent)", round(100 * float(new.loc[y])), f"{100 * new.loc[y]:.1f}%"))
 
 # Dispersion of the six yearly counts of flagged test rows: the sum of (observed - expected)^2 / expected over the
-# years, divided by the number of years less one. Expected is the model's prediction, or the flat rate of all test rows.
+# years, divided by T - k as in equation (10): T for the model's predictions, which are fitted to none of these years,
+# and T - 1 for the flat rate of all test rows, which is fitted to them.
 by = pd.read_csv(os.path.join(HERE, "..", "test", "by_year.csv"))
 obs, pred = by["flagged"], by["predicted"]
 flat = by["rows"] * obs.sum() / by["rows"].sum()
-for name, exp in (("the model's predictions", pred), ("a flat rate", flat)):
-    rows.append((f"dispersion of the six yearly counts around {name}", round(float(((obs - exp) ** 2 / exp).sum() / (len(by) - 1)), 1), "computed after the opening"))
+for name, exp, k in (("the model's predictions", pred, 0), ("a flat rate", flat, 1)):
+    rows.append((f"dispersion of the six yearly counts around {name}", round(float(((obs - exp) ** 2 / exp).sum() / (len(by) - k)), 1), "computed after the opening"))
 rows.append(("flagged test rows the model predicted", round(float(pred.sum()), 1), f"{1000 * pred.sum() / by['rows'].sum():.1f} per 1,000 test rows"))
 rows.append(("test rows that are flagged", int(obs.sum()), f"{1000 * obs.sum() / by['rows'].sum():.1f} per 1,000 test rows; from the output of the one logged opening"))
 
@@ -120,6 +121,23 @@ _tables, _params, _cov, _T = fm.learn(_D, list(fm.CONFIG["inputs"]))
 _se = pd.Series(np.sqrt(np.diag(np.asarray(_cov))), index=_params.index)
 rows.append(("first fit on seven inputs: coefficient of the indicator for equity at or below zero", round(float(_params["neg_equity"]), 3), "development rows only"))
 rows.append(("first fit on seven inputs: its standard error, clustered by registrant", round(float(_se["neg_equity"]), 3), ""))
+
+# ---- added for the second edition of the paper: summary statistics of the six inputs (Table 3) ----------------------
+# Development rows only, and no flag is read: the six inputs of ratios/ratios.parquet as the model receives them,
+# after the caps at the 1st and 99th percentiles of the development rows. Each statistic is over the rows that have
+# a value; the missing count is the rows that have none.
+_six = [("roa", "return on assets"), ("leverage_xl", "leverage"), ("ebitda_debt", "EBITDA to borrowings"),
+        ("int_cover", "interest cover"), ("wc_ta", "working capital to assets"), ("ni_change", "change in net income")]
+_inputs = pd.read_parquet(os.path.join(HERE, "..", "ratios", "ratios.parquet"), columns=["split"] + [k for k, _ in _six])
+_inputs = _inputs[_inputs["split"] == "development"]
+for _key, _name in _six:
+    _x = _inputs[_key].dropna()
+    _missing = len(_inputs) - len(_x)
+    rows.append((f"development rows with a value of {_name}", len(_x), ""))
+    rows.append((f"development rows with no value of {_name}", _missing, f"{100 * _missing / len(_inputs):.1f}% of development rows"))
+    for _stat, _v in (("mean", _x.mean()), ("standard deviation", _x.std(ddof=1)), ("25th percentile", _x.quantile(0.25)),
+                      ("median", _x.median()), ("75th percentile", _x.quantile(0.75))):
+        rows.append((f"{_name}, development rows with a value: {_stat}", round(float(_v), 3), ""))
 
 out = pd.DataFrame(rows, columns=["count", "value", "note"])
 out["share_percent"] = pd.to_numeric(out["note"].str.extract(r"^([\d.]+)%")[0])

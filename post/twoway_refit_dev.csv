@@ -1,0 +1,18 @@
+result,estimate,low,high,se,resamples,failed
+"cross-validated development accuracy ratio, point estimate",0.7445032295223599,,,,,
+"years: cross-validated development accuracy ratio, pipeline refitted, parts by original registrant",0.7445032295223599,0.7091401446807754,0.7790989256512646,0.017517901508635792,2000.0,0.0
+"firm-years: cross-validated development accuracy ratio, pipeline refitted, parts by original registrant",0.7445032295223599,0.6918414214866664,0.7767800501053571,0.021360583581246272,2000.0,0.0
+"variance, registrants resampled (dev_refit_years.csv)",0.0004692878452805183,,,,,
+"variance, registrants and years resampled (dev_refit_years.csv)",0.0015741248192158224,,,,,
+"variance, years resampled",0.00030687687326626413,,,,,
+"variance, firm-years resampled",0.00045627453093140784,,,,,
+"year part, crossed design: registrants and years less registrants alone",0.001104836973935304,,,,,
+crossed year part less the firm-year variance,0.0006485624430038963,,,,,
+crossed design less (registrants plus years plus firm-years),0.000341685569737632,,,,,
+two-way year component: years less firm-years,-0.0001493976576651437,,,,,
+"two-way year component, years multiplied by 7/6",-9.82515121207663e-05,,,,,
+"two-way year component, years multiplied by 7/6: approximate 95% interval, low end (chi-squared, 6 df)",-0.0003076080271557096,,,,,
+"two-way year component, years multiplied by 7/6: approximate 95% interval, high end (chi-squared, 6 df)",0.0012798131586268461,,,,,
+years in the development period,7.0,,,,,
+"run time, seconds",147.0,,,,,
+resamples per design,2000.0,,,,,

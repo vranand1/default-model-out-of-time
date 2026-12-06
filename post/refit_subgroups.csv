@@ -1,0 +1,21 @@
+result,estimate,low,high,se,resamples,note
+AR unweighted,0.7445032295223599,0.7075803523302708,0.7813071440763748,0.019346876313863087,2000,classifiers refitted on each resample of registrants of both periods
+AR pooled,0.7432604945340024,0.6992048660739381,0.7824321696418981,0.021402963906742338,2000,classifiers refitted on each resample of registrants of both periods
+fall pooled,0.0012427349883574745,-0.025216369202595172,0.027340729558531996,0.01321721055042,2000,classifiers refitted on each resample of registrants of both periods
+AR inputs only,0.7206157322470015,0.6783716774782093,0.7629071513932475,0.021730172455826143,2000,classifiers refitted on each resample of registrants of both periods
+fall inputs only,0.023887497275358438,0.0006420001692834132,0.045537748551708085,0.011187611945834694,2000,classifiers refitted on each resample of registrants of both periods
+AR no development firm-year,0.6124815003781534,0.45388575650585233,0.7338133793284665,0.07433306122898654,2000,classifiers refitted on each resample of registrants of both periods
+fall no development firm-year,0.1320217291442065,0.016931658372698232,0.28180999670792506,0.07099114108681774,2000,classifiers refitted on each resample of registrants of both periods
+AR cohort,0.6008492306827407,0.30761446364421,0.818694361899742,0.14404154341110284,2000,classifiers refitted on each resample of registrants of both periods
+fall cohort,0.14365399883961927,-0.07658524174018722,0.43650452317072796,0.14166134337767605,2000,classifiers refitted on each resample of registrants of both periods
+W new new,0.0906382300412464,0.07121501764766382,0.11285135453702597,0.010432840455011182,2000,classifiers refitted on each resample of registrants of both periods
+AR new new,0.6124815003781474,0.45388575650585405,0.7338133793284631,0.07433306122898656,2000,classifiers refitted on each resample of registrants of both periods
+W new old,0.22370581410747803,0.17698935339191257,0.2743967962062856,0.024462542204507533,2000,classifiers refitted on each resample of registrants of both periods
+AR new old,0.7528241564332587,0.6554885952068589,0.8299696109343025,0.04601574562402231,2000,classifiers refitted on each resample of registrants of both periods
+W old new,0.19770262364568744,0.17675384379336695,0.21800356892664638,0.010455927550576465,2000,classifiers refitted on each resample of registrants of both periods
+AR old new,0.6377145801211535,0.5663647289309985,0.709738175749373,0.035708968358855786,2000,classifiers refitted on each resample of registrants of both periods
+W old old,0.48795333220558845,0.434539855148491,0.5365735145831035,0.025528163888634728,2000,classifiers refitted on each resample of registrants of both periods
+AR old old,0.7650551718096525,0.7200042064844339,0.8099602979573806,0.022479023335276925,2000,classifiers refitted on each resample of registrants of both periods
+AR mixture,0.7233144459546483,0.668931568604197,0.7696773872762601,0.026127165003691222,2000,classifiers refitted on each resample of registrants of both periods
+fall mixture,0.02118878356771159,-0.013201695993503659,0.058112834166972625,0.01851146349532558,2000,classifiers refitted on each resample of registrants of both periods
+cross minus within,-0.042333203774103434,-0.07012982997115111,-0.016824769228868493,0.013670646885077754,2000,classifiers refitted on each resample of registrants of both periods

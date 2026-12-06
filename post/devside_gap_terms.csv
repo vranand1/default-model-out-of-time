@@ -1,0 +1,53 @@
+origin,result,estimate,note,low,high,se,resamples
+2013,origin years,0.0,2012 to 2013,,,,
+2013,later years,0.0,2015 to 2018,,,,
+2013,origin firm-years,8427.0,47 default firm-years,,,,
+2013,origin default firm-years,47.0,,,,,
+2013,later firm-years,15522.0,137 default firm-years,,,,
+2013,later default firm-years,137.0,,,,,
+2013,registrants with a firm-year in the origin or later years,6182.0,,,,,
+2013,"AR(cv_O; O): origin years, left-out fits on origin registrants",0.7811963641903215,,0.6989909944799914,0.8469743680470955,0.037426988708424876,2000.0
+2013,"AR(f_O; L): later years, one fit on all origin firm-years",0.7000073538307527,,0.6444306684865789,0.7509318077593726,0.027690444208797325,2000.0
+2013,"AR(cv_L; L): later years, left-out fits on the later years alone",0.7385893454853409,,0.6909662805856064,0.7841463459119105,0.02357999039218506,2000.0
+2013,fall: AR(cv_O; O) - AR(f_O; L),0.08118901035956871,,-0.0138412352562915,0.16698380647966518,0.04581177008715155,2000.0
+2013,population term: AR(cv_O; O) - AR(cv_L; L),0.042607018704980515,,-0.051109591057326216,0.12258922956118086,0.04404149938406933,2000.0
+2013,re-estimation gain: AR(cv_L; L) - AR(f_O; L),0.0385819916545882,,0.011512720539372006,0.06750193942906507,0.01424135517105075,2000.0
+2014,origin years,0.0,2012 to 2014,,,,
+2014,later years,0.0,2016 to 2018,,,,
+2014,origin firm-years,12571.0,81 default firm-years,,,,
+2014,origin default firm-years,81.0,,,,,
+2014,later firm-years,11386.0,98 default firm-years,,,,
+2014,later default firm-years,98.0,,,,,
+2014,registrants with a firm-year in the origin or later years,6193.0,,,,,
+2014,"AR(cv_O; O): origin years, left-out fits on origin registrants",0.7536537872273128,,0.6865489155404999,0.8142997512899146,0.03236287137805031,2000.0
+2014,"AR(f_O; L): later years, one fit on all origin firm-years",0.7389018860556271,,0.6794479154476354,0.7936773654526226,0.02911309503789736,2000.0
+2014,"AR(cv_L; L): later years, left-out fits on the later years alone",0.7508379857967282,,0.6882863273418579,0.807832000565312,0.030649279264980987,2000.0
+2014,fall: AR(cv_O; O) - AR(f_O; L),0.014751901171685677,,-0.06788463523676631,0.09811974238478006,0.04290445545739572,2000.0
+2014,population term: AR(cv_O; O) - AR(cv_L; L),0.0028158014305845747,,-0.0817535430659539,0.08852651780427132,0.043802161639578244,2000.0
+2014,re-estimation gain: AR(cv_L; L) - AR(f_O; L),0.011936099741101103,,-0.015072396100680646,0.0395402786662727,0.013883837410057045,2000.0
+2015,origin years,0.0,2012 to 2015,,,,
+2015,later years,0.0,2017 to 2018,,,,
+2015,origin firm-years,16707.0,120 default firm-years,,,,
+2015,origin default firm-years,120.0,,,,,
+2015,later firm-years,7434.0,54 default firm-years,,,,
+2015,later default firm-years,54.0,,,,,
+2015,registrants with a firm-year in the origin or later years,6212.0,,,,,
+2015,"AR(cv_O; O): origin years, left-out fits on origin registrants",0.7413818050280341,,0.6854284161365044,0.7887915188888257,0.02635630875641516,2000.0
+2015,"AR(f_O; L): later years, one fit on all origin firm-years",0.7381210478771454,,0.6603985902618992,0.8095243934811536,0.03799303232112876,2000.0
+2015,"AR(cv_L; L): later years, left-out fits on the later years alone",0.7239887584061027,,0.6366415734134154,0.8004665367211939,0.042154439110037245,2000.0
+2015,fall: AR(cv_O; O) - AR(f_O; L),0.0032607571508886934,,-0.08681383109478052,0.0978283598666205,0.04642419622718171,2000.0
+2015,population term: AR(cv_O; O) - AR(cv_L; L),0.01739304662193142,,-0.07891067693975293,0.11876002543902986,0.05029249335825288,2000.0
+2015,re-estimation gain: AR(cv_L; L) - AR(f_O; L),-0.014132289471042725,,-0.054831050130498445,0.024918406641211616,0.020743129169244683,2000.0
+2016,origin years,0.0,2012 to 2016,,,,
+2016,later years,0.0,2018 to 2018,,,,
+2016,origin firm-years,20659.0,164 default firm-years,,,,
+2016,origin default firm-years,164.0,,,,,
+2016,later firm-years,3697.0,27 default firm-years,,,,
+2016,later default firm-years,27.0,,,,,
+2016,registrants with a firm-year in the origin or later years,6225.0,,,,,
+2016,"AR(cv_O; O): origin years, left-out fits on origin registrants",0.7504721556120173,,0.706426482073969,0.7914795257470973,0.02161638701025325,2000.0
+2016,"AR(f_O; L): later years, one fit on all origin firm-years",0.7763649207790897,,0.6640266191955783,0.866338888129056,0.05174761190001099,2000.0
+2016,"AR(cv_L; L): later years, left-out fits on the later years alone",0.6326369966696943,,0.46189835712924493,0.783920076158187,0.08503322645380984,2000.0
+2016,fall: AR(cv_O; O) - AR(f_O; L),-0.025892765167072396,,-0.12225968468323624,0.089142118324272,0.055032775600399146,2000.0
+2016,population term: AR(cv_O; O) - AR(cv_L; L),0.11783515894232299,,-0.036264735659394504,0.2943109852067166,0.08646469239644125,2000.0
+2016,re-estimation gain: AR(cv_L; L) - AR(f_O; L),-0.1437279241093954,,-0.24044283878337672,-0.05397069187949504,0.04775720988820363,2000.0

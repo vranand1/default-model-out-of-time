@@ -42,7 +42,7 @@ _NUMBER: Final[re.Pattern[str]] = re.compile(r"\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(
 SYSTEM_PROMPT: Final[str] = (
     "You write short notes that explain the output of a statistical default model to a reader who knows "
     "business but not statistics. The model is a research demonstration built from public SEC filings; its "
-    "author tested it on later years and concluded it should be re-estimated before use, so the note must not "
+    "author tested it on later years, where its ranking weakened and refitting did not restore it, so the note must not "
     "read as a recommendation.\n\n"
     "The user's message holds the facts as JSON. Write one note of 130 to 170 words in plain English: two or "
     "three short paragraphs, no heading, no list, no markdown. Say what probability the model gives and how it "
@@ -105,13 +105,13 @@ def memo_facts(result: ScoreResult, scoring_model: Model) -> dict[str, Any]:
         "inputs": inputs,
         "paper_test_results": {
             "test_years": str(PAPER["test_years"]),
-            "accuracy_ratio_in_test_years": f"{PAPER['accuracy_ratio_test']:.2f}",
-            "accuracy_ratio_interval": f"{PAPER['accuracy_ratio_test_low']:.2f} to "
-                                       f"{PAPER['accuracy_ratio_test_high']:.2f}",
+            "accuracy_ratio_in_test_years": f"{PAPER['accuracy_ratio_test']:.3f}",
+            "accuracy_ratio_interval": f"{PAPER['accuracy_ratio_test_low']:.3f} to "
+                                       f"{PAPER['accuracy_ratio_test_high']:.3f}",
             "accuracy_ratio_on_left_out_development_rows": f"{PAPER['accuracy_ratio_development_left_out']:.3f}",
             "observed_defaults_over_predicted": f"{PAPER['level_observed_over_predicted']:.2f}",
             "calibration_slope": f"{PAPER['calibration_slope']:.3f}",
-            "conclusion": "the model should be re-estimated before use",
+            "conclusion": "refitting on later years barely restored its ranking",
         },
     }
 
@@ -186,7 +186,7 @@ def template_note(facts: dict[str, Any]) -> str:
         f"the accuracy ratio was {paper['accuracy_ratio_in_test_years']} ({paper['accuracy_ratio_interval']}), "
         f"against {paper['accuracy_ratio_on_left_out_development_rows']} on left-out development rows; defaults "
         f"ran at {paper['observed_defaults_over_predicted']} times the predicted number and the calibration slope "
-        f"was {paper['calibration_slope']}. The model should be re-estimated before use.")
+        f"was {paper['calibration_slope']}. " + paper["conclusion"].capitalize() + ".")
     return " ".join(sentences)
 
 

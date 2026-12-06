@@ -1,0 +1,10 @@
+result,value
+development rows,28093.0
+flagged rows,218.0
+registrants,6262.0
+log-likelihood,-1032.186035983369
+"log-likelihood, constant only",-1276.366152074425
+McFadden pseudo R-squared,0.1913088306942331
+"likelihood-ratio statistic, 6 degrees of freedom",488.36023218211176
+parameters,7.0
+AIC,2078.372071966738

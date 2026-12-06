@@ -1,0 +1,22 @@
+part,result,estimate,note,low,high,se,resamples
+samples,"development firm-years, filing-date dating",28093.0,default firm-years 218,,,,
+samples,"development firm-years, fiscal-year-end dating",28127.0,default firm-years 193,,,,
+samples,reports only the year-end sample holds,40.0,,,,,
+samples,of which default firm-years: the late filers,38.0,,,,,
+samples,late filers: median days from fiscal year end to filing,90.0,,,,,
+samples,other default firm-years of the year-end sample: median days from fiscal year end to filing,87.0,,,,,
+share,"late-filer share of the year-end default firm-years, development",0.19689119170984457,,,,,
+terms,"cost on development firm-years: year-end sample minus filing-date sample, filing-date left-out fits",0.029282759732104147,,0.006370653785593722,0.05521724096982399,0.01269169847295308,2000.0
+terms,intercept of (L1): other default firm-years of the year-end sample minus the filing-date sample,0.02172384489498791,,-0.003643767737159392,0.05048519255442852,0.014048685711650964,2000.0
+terms,slope of (L1): late filers minus the other default firm-years (AR_L - AR_c),0.038391330620090036,,-0.08234300800443635,0.1381281409047664,0.0573313945803738,2000.0
+terms,"accuracy ratio, year-end sample",0.7737859892544641,,0.7339929679212318,0.8099698174226391,0.019828137841671607,2000.0
+terms,"accuracy ratio, filing-date sample",0.7445032295223599,,0.705404138243443,0.7816799491971582,0.01978545163598155,2000.0
+terms,"accuracy ratio, year-end sample without the late filers (AR_c)",0.7662270744173478,,0.7220556251238555,0.806244240514616,0.020907069828163337,2000.0
+terms,accuracy ratio of the late filers against the non-defaults of the year-end sample (AR_L),0.8046184050374379,,0.6827512965279371,0.8940538895235558,0.05347441870703809,2000.0
+terms,slope times the holdout late-filer share 0.137 (the holdout's step 1 was 0.024),0.0052596122949523354,,-0.011280992096607781,0.018923555303953,0.007854401057511212,2000.0
+simulated,cost at a late-filer share of 0.000 (0 late filers among 155 default firm-years),0.02172384489498791,interval: 2.5th to 97.5th percentile over draws of the late filers; registrants not resampled,0.02172384489498791,0.02172384489498791,0.0,500.0
+simulated,cost at a late-filer share of 0.050 (8 late filers among 163 default firm-years),0.0235997164664542,interval: 2.5th to 97.5th percentile over draws of the late filers; registrants not resampled,0.008585251168980507,0.030610332418780046,0.0058441219174632094,500.0
+simulated,cost at a late-filer share of 0.100 (17 late filers among 172 default firm-years),0.02609735724278915,interval: 2.5th to 97.5th percentile over draws of the late filers; registrants not resampled,0.00866001469449006,0.03666658770462521,0.007591277700124713,500.0
+simulated,cost at a late-filer share of 0.137 (25 late filers among 180 default firm-years),0.027864260911440387,interval: 2.5th to 97.5th percentile over draws of the late filers; registrants not resampled,0.008808256679242272,0.040587917864735076,0.00881817408473239,500.0
+simulated,cost at a late-filer share of 0.200 (39 late filers among 194 default firm-years),0.029322583015145644,interval: 2.5th to 97.5th percentile over draws of the late filers; registrants not resampled,0.004099136954143146,0.04690008473311262,0.010925737751978734,500.0
+simulated,cost at a late-filer share of 0.300 (66 late filers among 221 default firm-years),0.03306350194907549,interval: 2.5th to 97.5th percentile over draws of the late filers; registrants not resampled,0.0062999605763439225,0.0547970603982578,0.013354377803555764,500.0

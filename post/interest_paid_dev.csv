@@ -1,0 +1,10 @@
+result,estimate,low,high,se,resamples
+development firm-years,28093.0,,,,
+development default firm-years,218.0,,,,
+development firm-years whose interest cover the substitution changes,1086.0,,,,
+development default firm-years among them,13.0,,,,
+"cross-validated development accuracy ratio, as published",0.7445032295223599,0.7030353929239742,0.7820843359463368,0.019807064314956564,2000.0
+"cross-validated development accuracy ratio, interest paid substituted, the same five fits",0.7476340148928293,0.7063113748436948,0.7839321988203014,0.01961763555468942,2000.0
+"cross-validated development accuracy ratio, interest paid substituted, the five fits learned on substituted rows",0.7484566585757189,0.7075197749261861,0.7841623231290008,0.019518344783014372,2000.0
+"substituted (same fits) minus published, paired",0.003130785370469402,-0.001113940563111321,0.007808489671067294,0.002324961484049847,2000.0
+"substituted (fits learned on substituted rows) minus published, paired",0.003953429053358937,-0.0010215519574606978,0.009642816299150836,0.0027639407797043643,2000.0
