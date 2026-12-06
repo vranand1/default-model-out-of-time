@@ -1,4 +1,4 @@
-"""The charts of the blog post and of the paper's Appendix B, drawn from the output files of the scripts.
+"""The charts of the blog post and of the paper's Figures 1 to 5, drawn from the output files of the scripts.
 
     cd figures && python make_figures.py            # paper-and-ink charts for the blog post: nine pd-*.png and the card pd-card-paper.png
     cd figures && python make_figures.py --paper    # light charts for the paper:    ../paper/figures/fig-*.png (five)
@@ -106,14 +106,14 @@ def summary():
     r = results()
     rows = [  # (label, key or None, colour, group header)
         ("head", "The model"),
-        ("Development years (2012 to 2018)", None, GREY),
-        ("Test years (2020 to 2025), all 23,027 rows", "model, all rows", BLUE),
-        ("head", "Test years, by whether the registrant has a development row"),
-        ("Registrants with a development row", "model, registrants with a development row", BLUE),
+        ("Development firm-years, left out of each fit" if PAPER else "Development years (2012 to 2018)", None, GREY),
+        ("Holdout years (2020 to 2025), all 23,027 firm-years" if PAPER else "Test years (2020 to 2025), all 23,027 rows", "model, all rows", BLUE),
+        ("head", "Holdout years, by registrant" if PAPER else "Test years, by whether the registrant has a development row"),
+        ("Registrants with a development firm-year" if PAPER else "Registrants with a development row", "model, registrants with a development row", BLUE),
         ("Registrants with none", "model, registrants with no development row", ORANGE),
-        ("head", "Against Altman's Z″, on 21,098 test rows"),
+        ("head", "Against Altman's Z″, on 21,098 holdout firm-years" if PAPER else "Against Altman's Z″, on 21,098 test rows"),
         ("The model", "model, rows with a benchmark score", BLUE),
-        ("Altman's Z″, published coefficients", "benchmark, rows with a benchmark score", GREY),
+        ("Altman's Z″, published coefficients", "benchmark, rows with a benchmark score", GREEN if PAPER else GREY),   # paper: not the grey of the development reference
     ]
     all_rows, seen, unseen = (r.loc[k, "estimate"] for k in ("model, all rows", "model, registrants with a development row",
                                                               "model, registrants with no development row"))
@@ -149,6 +149,8 @@ def summary():
     ax.set_xlim(0.38, 0.82)
     ax.set_yticks([])
     ax.set_xticks([0.4, 0.5, 0.6, 0.7, 0.8])
+    if PAPER:
+        ax.set_xlabel("Accuracy ratio (95% interval)", fontsize=10.5, labelpad=8)
     clean(ax)
     save(fig, "pd-summary.png")
 
@@ -156,10 +158,10 @@ def summary():
 def clock():
     r = results()
     rows = [("Model minus the benchmark Z″", "model minus benchmark", BLUE),
-            ("Year-end clock: reported minus delivered", "reported minus delivered", ORANGE),
-            ("Year-end fit minus filing-date fit, same rows", "naive fit minus as-of fit", GREY),
+            ("Fiscal-year-end dating: reported minus delivered" if PAPER else "Year-end clock: reported minus delivered", "reported minus delivered", ORANGE),
+            ("Year-end fit minus filing-date fit, same firm-years" if PAPER else "Year-end fit minus filing-date fit, same rows", "naive fit minus as-of fit", GREY),
             ("Lease adjustment to the benchmark: with minus without", "lease step: with minus without", GREY)]
-    reach = 2.498                                                      # four verdicts judged together (paper, Table 5)
+    reach = 2.498                                                      # four verdicts judged together (paper, Table 7 and equation (12))
     reported, delivered, gap = (r.loc[k, "estimate"] for k in ("naive fit on its own rows (reported)", "naive fit on the as-of rows (delivered)",
                                                                "reported minus delivered"))
     fig = frame(f"A year-end clock added {gap:.3f} to the accuracy ratio, on thin evidence",
@@ -182,6 +184,8 @@ def clock():
     ax.set_yticks([])
     ax.set_xticks([-0.05, 0, 0.05, 0.10, 0.15])
     ax.set_xticklabels(["−0.05", "0", "+0.05", "+0.10", "+0.15"])
+    if PAPER:
+        ax.set_xlabel("Difference in accuracy ratio", fontsize=10.5, labelpad=8)
     clean(ax)
     save(fig, "pd-clock.png")
 
@@ -189,9 +193,9 @@ def clock():
 def calibration():
     c = pd.read_csv(os.path.join(HERE, "..", "test", "calibration.csv"))
     first = c.iloc[:4].sum(numeric_only=True)
-    rows = [("Bands 1 to 4", 1000 * first["predicted"] / first["rows"], 1000 * first["flagged"] / first["rows"], int(first["flagged"]))]
+    rows = [("Bands 1 to 4", 1000 * first["predicted"] / first["rows"], 1000 * first["flagged"] / first["rows"], int(first["flagged"]), int(first["rows"]))]
     for k in range(4, 10):
-        rows.append((f"Band {k + 1}", c.loc[k, "predicted_per_1000"], c.loc[k, "observed_per_1000"], int(c.loc[k, "flagged"])))
+        rows.append((f"Band {k + 1}", c.loc[k, "predicted_per_1000"], c.loc[k, "observed_per_1000"], int(c.loc[k, "flagged"]), int(c.loc[k, "rows"])))
     total_pred, total_obs = c["predicted"].sum(), int(c["flagged"].sum())
     fig = frame("Too few defaults predicted below the riskiest band, too many in it",
                 "Defaults per 1,000 annual reports in each band of predicted probability, test years 2020 to 2025, on a log scale.\n"
@@ -200,18 +204,23 @@ def calibration():
                 f"together and in each of bands 5 to 9, and too many in band 10. The calibration slope was {CALIBRATION_SLOPE}, below the floor of {SLOPE_FLOOR} fixed in advance.",
                 height=7.4)
     ax = fig.add_axes([0.16, 0.27, 0.50, 0.50])
-    for i, (label, pred, obs, n) in enumerate(rows):
+    for i, (label, pred, obs, n, m) in enumerate(rows):
         y = -i
         ax.plot([pred, obs], [y, y], color=GRID, lw=3, solid_capstyle="round", zorder=1)
+        if PAPER:     # exact (Clopper-Pearson) 95% interval of the observed rate, drawn just below the dots
+            from scipy.stats import beta
+            lo = 1000 * (beta.ppf(0.025, n, m - n + 1) if n else 0.0)
+            hi = 1000 * beta.ppf(0.975, n + 1, m - n)
+            ax.plot([max(lo, 0.3), hi], [y - 0.22, y - 0.22], color=ORANGE, lw=1.2, zorder=2)
         ax.plot([pred], [y], "o", ms=10, color=BG, mec=BLUE, mew=2.2, zorder=3)
         ax.plot([obs], [y], "o", ms=10, color=ORANGE, mec=BG, mew=1.5, zorder=3)
         ax.text(1.05, y, f"{pred:.1f}", transform=ax.get_yaxis_transform(), va="center", ha="right", fontsize=11, color=BLUE, fontweight="bold")
         ax.text(1.20, y, f"{obs:.1f}", transform=ax.get_yaxis_transform(), va="center", ha="right", fontsize=11, color=ORANGE, fontweight="bold")
         ax.text(1.36, y, f"{n}", transform=ax.get_yaxis_transform(), va="center", ha="right", fontsize=11, color=MUTED)
-    for x, head in ((1.05, "predicted"), (1.20, "observed"), (1.36, "defaults")):
+    for x, head in ((1.05, "predicted"), (1.20, "observed"), (1.36, "firm-years" if PAPER else "defaults")):
         ax.text(x, 0.72, head, transform=ax.get_yaxis_transform(), va="center", ha="right", fontsize=10, color=MUTED)
-    ax.text(1.20, 1.25, "per 1,000 reports", transform=ax.get_yaxis_transform(), va="center", ha="right", fontsize=10, color=MUTED)
-    ax.text(1.36, 1.25, "observed", transform=ax.get_yaxis_transform(), va="center", ha="right", fontsize=10, color=MUTED)
+    ax.text(1.20, 1.25, "per 1,000 firm-years" if PAPER else "per 1,000 reports", transform=ax.get_yaxis_transform(), va="center", ha="right", fontsize=10, color=MUTED)
+    ax.text(1.36, 1.25, "default" if PAPER else "observed", transform=ax.get_yaxis_transform(), va="center", ha="right", fontsize=10, color=MUTED)
     ax.set_xscale("log")
     ax.set_xlim(0.3, 70)
     ax.set_xticks([0.5, 1, 2, 5, 10, 20, 50])
@@ -220,7 +229,7 @@ def calibration():
     ax.set_yticks([-i for i in range(len(rows))])
     ax.set_yticklabels([r[0] for r in rows], fontsize=11)
     ax.set_ylim(-len(rows) + 0.4, 1.5)
-    ax.set_xlabel("Defaults per 1,000 annual reports (log scale)", fontsize=10.5, labelpad=8)
+    ax.set_xlabel("Default firm-years per 1,000 firm-years (log scale)" if PAPER else "Defaults per 1,000 annual reports (log scale)", fontsize=10.5, labelpad=8)
     clean(ax)
     save(fig, "pd-calibration.png")
 
@@ -236,6 +245,8 @@ def by_year():
     half = 0.39                                                    # the prediction line is wider than the bar (0.56)
     ax.bar(x, b["flagged"], width=0.56, color=BLUE, zorder=2)                # ink: observed defaults in the test years, as in pd-design.png
     for i, (f, p) in enumerate(zip(b["flagged"], b["predicted"])):
+        # (the paper's chart drew the independence range of Table 10 as whiskers until a sixteenth referee; that range
+        # assumes independent defaults, which the dispersion of the yearly counts rejects, so it is now left to Table 10)
         ax.plot([i - half, i + half], [p, p], color=ORANGE, lw=2.8, solid_capstyle="butt", zorder=4)   # amber: the one highlighted series
         ax.text(i, f + 1.1, f"{int(f)}", ha="center", va="bottom", fontsize=12, fontweight="bold", color=INK, zorder=5)
         ax.text(i + half + 0.04, p, f"{p:.0f}", ha="left", va="center", fontsize=11, color=ORANGE, fontweight="bold")
@@ -247,6 +258,9 @@ def by_year():
     ax.set_xticklabels([str(y) if y != 2025 else "2025\n(to 19 Nov)" for y in b["obs_year"]], fontsize=11)
     ax.set_ylim(0, 78)
     ax.set_yticks([0, 20, 40, 60])
+    if PAPER:
+        ax.set_ylabel("Default firm-years", fontsize=10.5, labelpad=8)
+        ax.set_xlabel("Observation year (calendar year of filing)", fontsize=10.5, labelpad=8)
     clean(ax, "y")
     save(fig, "pd-by-year.png")
 
@@ -254,6 +268,8 @@ def by_year():
 def leases():
     t = pd.read_csv(os.path.join(HERE, "..", "ratios", "leases.csv"))
     r19 = t[t["fiscal_year"] == 2019].iloc[0]
+    if PAPER:                    # the paper: every sample row of fiscal 2016 to 2024, not only those with a prior-year report
+        t = pd.read_csv(os.path.join(HERE, "..", "post", "leases_all.csv"))
     fig = frame("In fiscal 2019, operating leases reached three in four balance sheets",
                 "Share carrying an operating lease liability, among sample reports that have a prior-year report, fiscal years 2016 to 2023.\n"
                 "The standard put existing lease obligations on the balance sheet, and firms were allowed to adopt it early.",
@@ -270,8 +286,11 @@ def leases():
     ax.set_ylim(0, 104)
     ax.set_yticks([0, 25, 50, 75, 100])
     ax.set_yticklabels(["0", "25%", "50%", "75%", "100%"])
-    ax.annotate("New lease standard\n(ASC 842) takes effect", xy=(3, 77), xytext=(1.15, 62), fontsize=10.5, color=MUTED, ha="center",
+    ax.annotate("New lease standard\n(ASC 842) takes effect", xy=(2.7, 60) if PAPER else (3, 77), xytext=(1.15, 45) if PAPER else (1.15, 62), fontsize=10.5, color=MUTED, ha="center",
                 arrowprops=dict(arrowstyle="-", color=MUTED, lw=0.8))
+    if PAPER:
+        ax.set_ylabel("Firm-years with an operating lease liability", fontsize=10.5, labelpad=8)
+        ax.set_xlabel("Fiscal year", fontsize=10.5, labelpad=8)
     clean(ax, "y")
     save(fig, "pd-leases.png")
 
@@ -333,6 +352,9 @@ def design():
     ax.set_xlim(-0.6, len(t) - 0.4)
     ax.set_ylim(0, 94)
     ax.set_yticks([0, 20, 40, 60])
+    if PAPER:
+        ax.set_ylabel("Flagged rows", fontsize=10.5, labelpad=8)
+        ax.set_xlabel("Observation year (calendar year of filing)", fontsize=10.5, labelpad=8)
     clean(ax, "y")
     save(fig, "pd-design.png")
 
@@ -514,6 +536,9 @@ def card():
 if __name__ == "__main__":
     charts = (summary, clock, calibration, by_year, leases) if PAPER else (summary, clock, calibration, by_year, leases,
                                                                            design, transforms, coverage, two_clocks, card)
+    only = [a for a in sys.argv[1:] if not a.startswith("--")]      # e.g. "--paper by_year" draws that chart alone
     for f in charts:
+        if only and f.__name__ not in only:
+            continue
         f()
         print("wrote", f.__name__)

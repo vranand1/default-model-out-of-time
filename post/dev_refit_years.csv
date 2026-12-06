@@ -1,0 +1,8 @@
+result,estimate,low,high,se,resamples,failed
+"cross-validated development accuracy ratio, point estimate",0.7445032295223599,,,,,
+"registrants: cross-validated development accuracy ratio, pipeline refitted, parts by original registrant",0.7445032295223599,0.6936172668509646,0.7791812177680608,0.021663052538377834,2000.0,0.0
+"registrants and years: cross-validated development accuracy ratio, pipeline refitted, parts by original registrant",0.7445032295223599,0.6322141310791056,0.7923820730665023,0.03967524189234166,2000.0,0.0
+year part of the variance: registrants and years minus registrants alone,0.001104836973935304,,,,,
+years in the development period,7.0,,,,,
+"run time, seconds",153.0,,,,,
+resamples per design,2000.0,,,,,

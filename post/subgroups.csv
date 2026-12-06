@@ -1,0 +1,42 @@
+part,result,estimate,note,low,high,se,resamples
+check,"left-out accuracy ratio, all development firm-years (0.745 in the paper)",0.7445032295223599,,,,,
+counts,development registrants,6262.0,,,,,
+counts,development firm-years that are a registrant's first annual report in the panel (one per registrant at most),4379.0,,,,,
+counts,development firm-years filed in 2012,4286.0,,,,,
+counts,development firm-years filed 2013-2018,23807.0,,,,,
+new registrant,new registrant (CIK assigned in the filing year or the two before): firm-years,1229.0,default firm-years 8,,,,
+new registrant,older registrants: firm-years,26864.0,default firm-years 210,,,,
+new registrant,new registrant (CIK assigned in the filing year or the two before): default firm-years,8.0,,,,,
+new registrant,older registrants: default firm-years,210.0,,,,,
+new registrant,"new registrant (CIK assigned in the filing year or the two before): default firm-years per 1,000",6.509357200976403,,,,,
+new registrant,"older registrants: default firm-years per 1,000",7.817153067301964,,,,,
+new registrant,new registrant (CIK assigned in the filing year or the two before): left-out accuracy ratio,0.6966625716625716,,0.40308475957620205,0.9061714292593884,0.1328484277916388,2000.0
+new registrant,older registrants: left-out accuracy ratio,0.7457349383814456,,0.7042494531573911,0.7831052230471223,0.019899457515897646,2000.0
+new registrant,new registrant (CIK assigned in the filing year or the two before) minus older registrants (paired),-0.04907236671887394,,-0.3443619348640203,0.16622680921647018,0.13357009600212122,2000.0
+first report,"first annual report in the panel, filed 2013-2018: firm-years",1322.0,default firm-years 6,,,,
+first report,"later annual reports, filed 2013-2018: firm-years",22485.0,default firm-years 182,,,,
+first report,"first annual report in the panel, filed 2013-2018: default firm-years",6.0,,,,,
+first report,"later annual reports, filed 2013-2018: default firm-years",182.0,,,,,
+first report,"first annual report in the panel, filed 2013-2018: default firm-years per 1,000",4.53857791225416,,,,,
+first report,"later annual reports, filed 2013-2018: default firm-years per 1,000",8.094285078941516,,,,,
+first report,"first annual report in the panel, filed 2013-2018: left-out accuracy ratio",0.5536980749746707,,0.10149022209323223,0.8992526556076976,0.2007219876521558,1997.0
+first report,"later annual reports, filed 2013-2018: left-out accuracy ratio",0.7427833342284313,,0.7021286514937297,0.7819975400323121,0.020240148082623602,2000.0
+first report,"first annual report in the panel, filed 2013-2018 minus later annual reports, filed 2013-2018 (paired)",-0.18908525925376063,,-0.6355641941226674,0.1557502885168872,0.20107889002353105,1997.0
+change in NI,change in net income missing: firm-years,5930.0,default firm-years 48,,,,
+change in NI,change in net income present: firm-years,22163.0,default firm-years 170,,,,
+change in NI,change in net income missing: default firm-years,48.0,,,,,
+change in NI,change in net income present: default firm-years,170.0,,,,,
+change in NI,"change in net income missing: default firm-years per 1,000",8.094435075885327,,,,,
+change in NI,"change in net income present: default firm-years per 1,000",7.670441727202996,,,,,
+change in NI,change in net income missing: left-out accuracy ratio,0.7150451943783294,,0.6077792675925092,0.8016421202998345,0.04954298181846937,2000.0
+change in NI,change in net income present: left-out accuracy ratio,0.7537828881382045,,0.7122292635034954,0.7925477639903403,0.020389273035180126,2000.0
+change in NI,change in net income missing minus change in net income present (paired),-0.038737693759875125,,-0.14752501128820109,0.05614632227260909,0.05285087625680029,2000.0
+interest cover,interest cover missing: firm-years,9673.0,default firm-years 53,,,,
+interest cover,interest cover present: firm-years,18420.0,default firm-years 165,,,,
+interest cover,interest cover missing: default firm-years,53.0,,,,,
+interest cover,interest cover present: default firm-years,165.0,,,,,
+interest cover,"interest cover missing: default firm-years per 1,000",5.479168820427995,,,,,
+interest cover,"interest cover present: default firm-years per 1,000",8.957654723127037,,,,,
+interest cover,interest cover missing: left-out accuracy ratio,0.7087063115365002,,0.6195161978943764,0.7875899424218252,0.0419689957903421,2000.0
+interest cover,interest cover present: left-out accuracy ratio,0.7491705883817634,,0.7023124906135508,0.7896502817536288,0.021668036888920595,2000.0
+interest cover,interest cover missing minus interest cover present (paired),-0.040464276845263214,,-0.13499026564056515,0.04966529325398951,0.04676193419970624,2000.0

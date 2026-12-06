@@ -1,0 +1,34 @@
+item,result,estimate,firm_years,defaults,low,high,se,resamples
+(n),holdout registrants with a submissions file found on EDGAR,5250.0,,,,,,
+(n),broad flag: an 8-K with Item 5.06 filed from 2015,557.0,,,,,,
+(n),of which with a former name of the SPAC kind,282.0,,,,,,
+(n),of which with a Form 425 in the two years up to the first such 8-K,302.0,,,,,,
+(n),narrow flag (main): Item 5.06 and a SPAC name or a Form 425,379.0,,,,,,
+(n),"narrow: flagged holdout registrants, group A",34.0,167.0,5.0,,,,
+(n),"narrow: flagged holdout registrants, group B",345.0,1214.0,32.0,,,,
+(n),"narrow: pooled accuracy ratio, all (0.654 in Table 3)",0.65427135235734,,,0.6074756424033457,0.7010981342575886,0.024326808572003446,2000.0
+(n),"narrow: group A, all (0.713)",0.7126032510039948,,,0.654876482425381,0.7649800017517328,0.02846285074999693,2000.0
+(n),"narrow: group B, all (0.512)",0.5118566003751281,,,0.4108725757554031,0.6110473016217355,0.050462188569154805,2000.0
+(n),"narrow: pooled accuracy ratio, without flagged registrants",0.6878419986647717,,,0.6385837085354505,0.7340851883708874,0.0241244257191961,2000.0
+(n),"narrow: group A, without flagged",0.7244582193696774,,,0.6680936186258545,0.7740451692755989,0.02733613097045008,2000.0
+(n),"narrow: group B, without flagged",0.5706334938248645,,,0.45931963267873094,0.6738227788076533,0.05496258364714391,2000.0
+(n),narrow: pooled: without flagged minus all,0.03357064630743167,,,0.008519973191265984,0.06240624255473045,0.013865747635857403,2000.0
+(n),"narrow: group A minus group B, all (0.201 in Table 3)",0.20074665062886665,,,0.08465369857314416,0.3175492833136304,0.05872368108358593,2000.0
+(n),"narrow: group A minus group B, without flagged",0.15382472554481286,,,0.034582946725013324,0.27585142196541984,0.06180435856317235,2000.0
+(n),narrow: change in the difference between the groups (without minus all),-0.046921925084053795,,,-0.13504092976242682,0.03478391842776334,0.043262679576797525,2000.0
+(n),narrow: accuracy ratio among the flagged registrants' firm-years alone,0.37950450450450446,,,0.18498862534609894,0.5491659674814752,0.09412362628229122,2000.0
+(n),narrow: share of the difference between the groups that the flagged registrants account for,0.23373702593325651,,,,,,
+(n),"broad: flagged holdout registrants, group A",97.0,413.0,8.0,,,,
+(n),"broad: flagged holdout registrants, group B",460.0,1524.0,34.0,,,,
+(n),"broad: pooled accuracy ratio, all (0.654 in Table 3)",0.65427135235734,,,0.6074756424033457,0.7010981342575886,0.024326808572003446,2000.0
+(n),"broad: group A, all (0.713)",0.7126032510039948,,,0.654876482425381,0.7649800017517328,0.02846285074999693,2000.0
+(n),"broad: group B, all (0.512)",0.5118566003751281,,,0.4108725757554031,0.6110473016217355,0.050462188569154805,2000.0
+(n),"broad: pooled accuracy ratio, without flagged registrants",0.6973288044821686,,,0.648782637410577,0.7434037294717134,0.02436610593742667,2000.0
+(n),"broad: group A, without flagged",0.7272552385761171,,,0.6707623711455561,0.7779939313261618,0.02773526629611987,2000.0
+(n),"broad: group B, without flagged",0.59854773358423,,,0.48880559135431023,0.701292682798631,0.05409968341043354,2000.0
+(n),broad: pooled: without flagged minus all,0.04305745212482859,,,0.01619600531538464,0.07301557429053109,0.014586778600292968,2000.0
+(n),"broad: group A minus group B, all (0.201 in Table 3)",0.20074665062886665,,,0.08465369857314416,0.3175492833136304,0.05872368108358593,2000.0
+(n),"broad: group A minus group B, without flagged",0.1287075049918871,,,0.012205054256601573,0.25176043083423755,0.061018018900137826,2000.0
+(n),broad: change in the difference between the groups (without minus all),-0.07203914563697955,,,-0.16373622558226197,0.015054713209588259,0.04575493587962159,2000.0
+(n),broad: accuracy ratio among the flagged registrants' firm-years alone,0.33551953763035547,,,0.15749744080723532,0.5007488067553815,0.08794880142142471,2000.0
+(n),broad: share of the difference between the groups that the flagged registrants account for,0.35885602779078485,,,,,,

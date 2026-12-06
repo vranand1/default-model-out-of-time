@@ -1,45 +1,35 @@
 # Future research
 
-This note is Appendix D of the paper. Each step below starts from a result or a limit of the paper, or from something the model lacks. Each would be tested as the paper's model was: under a written plan, fixed before one opening of rows the model has not seen.
+This note is an earlier and longer version of Section 9.1 of the paper, which names four directions of further research. Five directions are set out here; each follows from the results and limits of the paper. Each would be tested as the paper's model was: under a written plan, fixed before one run of a test script on firm-years the model has not seen.
 
-## D.1 The steps
+## 1. Five directions
 
-**Table D1. Thirteen steps, and what motivates each**
+(1) *The transform and the calibration.* Replace the five groups of each input with a smooth, monotone curve, because ten of the 30 non-missing groups hold fewer than ten default firm-years and the standard errors treat each transform as known. Map the score to a probability in a separate step, estimated on years the fit did not use and anchored to a stated long-run default rate, because the calibration slope is 0.793 and the low-risk bands hold more default firm-years than predicted (Table 9). Read the interest-expense tags added in the 2024 taxonomy and more net-income tags, because interest cover is missing in 70.6% of the firm-years of 2025.
 
-| Step | Change | What motivates it | New data |
-|---|---|---|---|
-| 1 | **Smooth transforms.** Replace the five groups of each input with a smooth, monotone curve of the flagged share against the input, and keep the caps at the 1st and 99th percentiles. | Ten of the thirty groups hold fewer than ten flagged rows, and the standard errors treat each transform as known. | None |
-| 2 | **A separate calibration map.** After the regression on the transforms, map the score to a probability in a second step, estimated on years the fit did not use and anchored to a stated long-run default rate. Report a probit link beside the logit. | The calibration slope is 0.793, and bands 1 to 8 hold 62 flagged rows against 39.6 predicted. | None |
-| 3 | **More families of ratios.** Add size, sales growth, cash to assets and an activity ratio. | Six inputs were chosen once, and two coefficients are within 1.4 standard errors of zero. | None: the tags are in the panel |
-| 4 | **A credit-cycle term.** Add a market-based factor by sector, such as an index of credit spreads, to the score from the statements. | The yearly counts vary about as much around the model's predictions (a dispersion of 13.3) as around a flat rate (12.2). | Public spread indices |
-| 5 | **A wider definition of default.** Add missed payments and distressed exchanges, from Form 8-K Items 2.04 and 1.01 and from the text of annual reports. Treat late-filing notices and deregistration as outcomes of their own. | Missed payments and distressed exchanges are absent, and 7,270 of 13,929 registrants stopped filing with no default event. | More filings, labelled against the same codebook and audited in the same way |
-| 6 | **Registrants with no development row.** Model them as a segment, with transforms of their own or with age and size as inputs. | The accuracy ratio is 0.51 for registrants with no development row, against 0.71 for the rest. | None |
-| 7 | **Quarterly reports.** Score the latest quarterly report where no annual report is recent enough. | 235 of 787 default events have no annual report in the 365 days before. | Quarterly statement data |
-| 8 | **Intervals that do not hold the years fixed.** Test on several windows with a rolling origin, resample years as well as registrants, and give a paired interval for the fall from development to test. | Every interval holds the six years fixed, and no paired interval joins the two samples. | None |
-| 9 | **The clock and the lease step, tested in full.** Compare the as-of clock with a fixed lag of some months after the year end, and re-fit the model with and without the lease step. | The clock test covers only the naive clock, which dates a report by its fiscal year end, and the lease step was tested only on the benchmark. | None |
-| 10 | **A term structure.** Give a cumulative probability to five years, from a discrete-time hazard on registrant-years (Shumway, 2001). | The model has one horizon, 365 days. | None |
-| 11 | **A market-based score for listed firms.** Compute a distance to default from equity prices (Merton, 1974), and test what it adds to the score from the statements. | The model uses no market prices. | Daily equity prices |
-| 12 | **A challenger.** Fit a gradient-boosted model with monotone constraints on the same inputs, under the same plan. | A weighted sum of six transforms may leave ranking power unused. | None |
-| 13 | **Private firms.** Test the model on a lender's own borrowers. | The rows are SEC registrants, and a lender's borrowers are mostly private firms. | A lender's or a vendor's data |
+(2) *The inputs and the segments.* Add size, sales growth, cash to assets and an activity ratio, whose tags are already in the panel; model registrants with no development firm-year as a segment, because they score 0.51 against 0.71 for the rest and their share rose from 13% to 37%; and fit a gradient-boosted challenger with monotone constraints on the same inputs, to learn whether a weighted sum of six transforms leaves ranking power unused.
 
-## D.2 The order
+(3) *The outcome.* Widen the definition of default to missed payments and distressed exchanges, labeled and audited as the present list was; treat late-filing notices and deregistration as outcomes of their own; audit recall by reading the later filings of registrants with no default event; and score the latest quarterly report where no annual report is recent enough, because 235 of 787 default events have no annual report in the 365 days before.
 
-I will start with steps 1 and 2. They use the same data, and they address the one test this model failed. They also give the model the form that is common in commercial default models for private firms: a transform of each ratio, a regression on the transforms, and a separate map from the score to a probability.
+(4) *The inference.* Test on several windows with a rolling origin, resampling years as well as registrants, because every interval holds the six holdout years fixed. Fix in the next plan the comparisons that this paper made post hoc or held back (Section 9): the decay comparison made like for like, with the variance of the refit, a recall audit of registrants that stop filing, the in-period coefficients and calibration slope, the lags of three, four and six months, the benchmarks on common firm-years, and the bound for the firm-years removed near unresolved events. Add a credit-cycle factor by sector, because the yearly counts are far more dispersed than independent firm-years would be.
 
-I will test the result on a later window: the annual reports filed from 20 November 2025, once each has 365 days of outcomes and a new plan is written. That window is not untouched. The panel already holds 5,475 of its reports, and 18 of them are already flagged (the first two lines of Table 2). The scripts in the repository have scored none of them.
+(5) *Beyond the filings.* Add a distance to default from equity prices (Merton, 1974) for listed firms, give a cumulative probability to five years from a discrete-time hazard (Shumway, 2001), and test the model on a lender's own borrowers, who are mostly private firms.
 
-Step 8 comes next, because every later comparison needs an interval that does not hold the years fixed. Steps 4 and 5 address two gaps that this paper states and does not close: the credit cycle and the definition of default. Steps 4, 11 and 13 need data from outside the filings.
+## 2. The order
 
-## D.3 What I will not do
+Direction 1 comes first: it needs no new data and addresses the one rule the model failed, the calibration slope. It would be tested on the annual reports filed from 20 November 2025, once each has 365 days of outcomes and a new plan is written. That window is not untouched: the panel already holds 5,475 of its reports, 18 of them default firm-years (Table 2), although no script has scored them. Direction 4 comes next, because every later comparison needs an interval that does not hold the years fixed. Direction 5 needs data from outside the filings.
 
-A higher accuracy ratio on the development rows is not a reason to add an input. Every addition goes through a written plan and one opening.
+<!-- Not printed in the paper: build_paper.py stops at this line. -->
 
-I will not replace the transform and the regression with a model in which the effect of one input cannot be separated from the others. A challenger of that kind is useful as a check (step 12). The main model should stay one in which the effect of each input can be read from a table.
+## 3. What I will not do
 
-## D.4 From the research to a tool
+A higher accuracy ratio on the development firm-years is not a reason to add an input. Every addition goes through a written plan and one opening.
+
+I will not replace the transform and the regression with a model in which the effect of one input cannot be separated from the others. A challenger of that kind is useful as a check (direction 2). The main model should stay one in which the effect of each input can be read from a table.
+
+## 4. From the research to a tool
 
 The repository's `app/` folder holds a first version of a tool. A calculator runs the fitted model in a browser. A package fetches a registrant's latest annual figures from the SEC and scores them. A text reader looks in the annual report for what ratios cannot show, such as doubt about the going concern, a covenant waiver or a missed payment, and it keeps a finding only if the finding quotes the filing word for word. The fetch and the text reader have so far been run only against stand-in data, and `app/README.md` lists what is untested.
 
-Three directions follow from it. The first is to score a private firm from its statements: the figures are read into the model's line items, each with the page it came from, and a person confirms them before the model scores. The second is to watch a list of firms and score each again when a new report arrives, with the change explained input by input. The third is to keep the list of default events current and to widen it as in step 5, because every figure in this paper depends on that list.
+Three directions follow from it. The first is to score a private firm from its statements: the figures are read into the model's line items, each with the page it came from, and a person confirms them before the model scores. The second is to watch a list of firms and score each again when a new report arrives, with the change explained input by input. The third is to keep the list of default events current and to widen it as in direction 3, because every figure in this paper depends on that list.
 
 One rule holds in all of them. The probability comes from the fitted model alone: what the text reader finds is reported beside the probability and never changes it.

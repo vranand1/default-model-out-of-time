@@ -1,0 +1,47 @@
+result,estimate,mc_se,resamples,failed
+"cross-validated development accuracy ratio, point estimate",0.7445032295223599,,,
+"Bayesian, refitted: variance, registrants resampled",0.0004770579046139138,5.234099614722735e-06,20000.0,0.0
+"Bayesian, refitted: variance, years resampled",0.0002973525159419395,3.1216067464835953e-06,20000.0,0.0
+"Bayesian, refitted: variance, firm-years resampled",0.0004581063893311057,5.036179424411331e-06,20000.0,0.0
+"Bayesian, refitted: variance, registrants and years resampled",0.001401178990118028,1.8246304508779487e-05,20000.0,0.0
+"Bayesian, refitted: sum of the three single designs (registrants plus years plus firm-years)",0.001232516809886959,7.839492551079329e-06,20000.0,
+"Bayesian, refitted: excess, crossed less the sum of the three single designs",0.00016866218023106903,1.7322382721857544e-05,20000.0,
+"Bayesian, refitted: year part, crossed less registrants alone",0.0009241210855041142,1.7320739957932306e-05,20000.0,
+"Bayesian, scores fixed: variance, registrants resampled",0.00037479148916622274,3.990377665186631e-06,20000.0,0.0
+"Bayesian, scores fixed: variance, years resampled",0.0002716139590224764,2.572857043082461e-06,20000.0,0.0
+"Bayesian, scores fixed: variance, firm-years resampled",0.0003586942344966193,3.815072714620142e-06,20000.0,0.0
+"Bayesian, scores fixed: variance, registrants and years resampled",0.0009124420006711405,1.0237086491761634e-05,20000.0,0.0
+"Bayesian, scores fixed: sum of the three single designs (registrants plus years plus firm-years)",0.0010050996826853184,6.044965819277329e-06,20000.0,
+"Bayesian, scores fixed: excess, crossed less the sum of the three single designs",-9.265768201417788e-05,9.609399779914967e-06,20000.0,
+"Bayesian, scores fixed: year part, crossed less registrants alone",0.0005376505115049178,9.340007490599053e-06,20000.0,
+"multinomial, refitted: variance, registrants resampled",0.0004592565398327753,4.56734575343094e-06,20000.0,0.0
+"multinomial, refitted: variance, years resampled",0.00033053848841762705,3.546560655282824e-06,20000.0,0.0
+"multinomial, refitted: variance, firm-years resampled",0.0004522461715169264,4.680137787648718e-06,20000.0,0.0
+"multinomial, refitted: variance, registrants and years resampled",0.0016132572100018684,2.795355002508152e-05,20000.0,0.0
+"multinomial, refitted: sum of the three single designs (registrants plus years plus firm-years)",0.0012420411997673287,7.521478226251779e-06,20000.0,
+"multinomial, refitted: excess, crossed less the sum of the three single designs",0.00037121601023453957,2.7030971520229787e-05,20000.0,
+"multinomial, refitted: year part, crossed less registrants alone",0.001154000670169093,2.7311540545078817e-05,20000.0,
+"multinomial, scores fixed: variance, registrants resampled",0.00037400424445610634,3.728538333416389e-06,20000.0,0.0
+"multinomial, scores fixed: variance, years resampled",0.00031392098429971143,3.0000297201891296e-06,20000.0,0.0
+"multinomial, scores fixed: variance, firm-years resampled",0.00036190798502152427,3.6757513484595964e-06,20000.0,0.0
+"multinomial, scores fixed: variance, registrants and years resampled",0.000977932414842469,1.0398246821873923e-05,20000.0,0.0
+"multinomial, scores fixed: sum of the three single designs (registrants plus years plus firm-years)",0.001049833213777342,6.052913828526383e-06,20000.0,
+"multinomial, scores fixed: excess, crossed less the sum of the three single designs",-7.190079893487313e-05,9.848076285946028e-06,20000.0,
+"multinomial, scores fixed: year part, crossed less registrants alone",0.0006039281703863626,9.677370825514002e-06,20000.0,
+"refitted: excess, Bayesian less multinomial",-0.0002025538300034705,3.208458148145959e-05,,
+"scores fixed: excess, Bayesian less multinomial",-2.0756883079304762e-05,1.3926422953070415e-05,,
+registrants,6262.0,,,
+years in the development period,7.0,,,
+resamples per design and scheme,20000.0,,,
+bootstrap resamples for the Monte Carlo error,4000.0,,,
+"run time, seconds",1980.0,,,
+"interval with Bayesian development side: variance of one weight, flat Dirichlet over seven years scaled to mean one, (G - 1)/(G + 1)",0.75,,,
+"interval with Bayesian development side: variance of one multinomial count over seven years, (G - 1)/G",0.8571428571428571,,,
+"interval with Bayesian development side: correction of the development year part, (G + 1)/(G - 1)",1.3333333333333333,,,
+"interval with Bayesian development side: development year part less the firm-year variance, uncorrected",0.00046601469617300846,,,
+interval with Bayesian development side: combined standard error,0.04588484169694015,,,
+interval with Bayesian development side: degrees of freedom (Satterthwaite),49.48942035088622,,,
+interval with Bayesian development side: lower end,-0.0019541042537742637,,,
+interval with Bayesian development side: upper end,0.18241785858381407,,,
+interval with Bayesian development side: Monte Carlo standard deviation of the lower end,0.002339568236118412,,,
+interval with Bayesian development side: Monte Carlo standard deviation of the upper end,0.002339568236118412,,,

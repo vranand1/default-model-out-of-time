@@ -1,0 +1,17 @@
+count,value,note
+bootstrap of the whole pipeline: standard error of const,0.07,clustered standard error 0.096; ratio 0.74
+bootstrap of the whole pipeline: standard error of roa,0.062,clustered standard error 0.103; ratio 0.60
+bootstrap of the whole pipeline: standard error of leverage_xl,0.055,clustered standard error 0.088; ratio 0.62
+bootstrap of the whole pipeline: standard error of ebitda_debt,0.059,clustered standard error 0.087; ratio 0.68
+bootstrap of the whole pipeline: standard error of int_cover,0.061,clustered standard error 0.098; ratio 0.62
+bootstrap of the whole pipeline: standard error of wc_ta,0.107,clustered standard error 0.122; ratio 0.87
+bootstrap of the whole pipeline: standard error of ni_change,0.16,clustered standard error 0.212; ratio 0.75
+bootstrap of the whole pipeline: resamples used,1000.0,0 failed; seed 11
+"bootstrap over clustered standard error, six inputs: lowest ratio",0.6,roa
+"bootstrap over clustered standard error, six inputs: highest ratio",0.87,wc_ta
+development rows with a Z'',23635.0,195 flagged
+left-out accuracy ratio on those rows: the model,0.756,"five parts of registrants, as fit_model.py"
+left-out accuracy ratio on those rows: a logit re-estimated on the four Z'' ratios,0.679,same five parts; ratios capped at the 1st and 99th percentiles of each fit's rows
+accuracy ratio on those rows: Z'' with its published coefficients,0.606,no estimation
+the model's left-out accuracy ratio minus the re-estimated Z'' logit's,0.077,the part of the gap that re-estimation does not close
+the re-estimated Z'' logit's left-out accuracy ratio minus the published Z'',0.073,the part of the gap that re-estimation closes

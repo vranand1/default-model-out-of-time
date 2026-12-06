@@ -1,0 +1,30 @@
+part,result,estimate,note,low,high,se,resamples
+pooling,"pooled left-out accuracy ratio, published assignment",0.7445032295223599,,,,,
+pooling,"mean of the five within-part accuracy ratios, published assignment",0.7499245807465308,,,,,
+pooling,"pooled minus within-part mean, published assignment",-0.005421351224170867,,,,,
+pooling,pooled minus within-part mean over 11 assignments: mean,-0.0036418266179922025,,,,,
+pooling,pooled minus within-part mean over 11 assignments: lowest,-0.006375438852908366,,,,,
+pooling,pooled minus within-part mean over 11 assignments: highest,-0.0005267527403642891,,,,,
+size,"pooled accuracy ratio, fits on 4/5 of registrants, published assignment",0.7445032295223599,,,,,
+size,"pooled accuracy ratio, fits on 16/25 of registrants, published assignment",0.7430700621220225,,,,,
+size,"4/5 minus 16/25, published assignment (paired)",0.0014331674003373873,,-0.004960938840437512,0.008092453973678375,0.0032474467966219027,2000.0
+size,4/5 minus 16/25 over 11 assignments: mean,0.0012380870456322292,,,,,
+size,4/5 minus 16/25 over 11 assignments: standard deviation,0.0031739399714405636,,,,,
+size,4/5 minus 16/25 over 11 assignments: lowest,-0.005098119883161223,,,,,
+size,4/5 minus 16/25 over 11 assignments: highest,0.006650923602254499,,,,,
+familiar,origin 2013: scored firm-years from registrants seen in the fit (share),0.7613065326633166,"11817 of 15522; default firm-years 108 seen, 29 unseen",,,,
+familiar,"origin 2013: out of time minus in period, seen registrants",-0.023830197094352856,,-0.04916306949347905,0.005749148610929877,0.013886667464193524,2000.0
+familiar,"origin 2013: out of time minus in period, unseen registrants",-0.03378860080297175,,-0.08326867180260442,0.009760434299428621,0.02369645063159218,2000.0
+familiar,"origin 2013: seen minus unseen (familiarity, net of population)",0.00995840370861889,,-0.04258292654063776,0.06836757982277228,0.027959624862615166,2000.0
+familiar,origin 2014: scored firm-years from registrants seen in the fit (share),0.7978218865273142,"9084 of 11386; default firm-years 84 seen, 14 unseen",,,,
+familiar,"origin 2014: out of time minus in period, seen registrants",-0.009108465608465677,,-0.0281062748199561,0.010227133218855508,0.009900437269117776,2000.0
+familiar,"origin 2014: out of time minus in period, unseen registrants",0.014423076923077094,,-0.022171779476405126,0.047532931353340475,0.01757253116273519,2000.0
+familiar,"origin 2014: seen minus unseen (familiarity, net of population)",-0.02353154253154277,,-0.06355717515932902,0.016218893543760115,0.020226257442272223,2000.0
+familiar,origin 2015: scored firm-years from registrants seen in the fit (share),0.8469195587839655,"6296 of 7434; default firm-years 50 seen, 4 unseen",,,,
+familiar,"origin 2015: out of time minus in period, seen registrants",0.007249439641370259,,-0.013746129303273107,0.029329676684198915,0.010879456514906106,2000.0
+familiar,"origin 2015: out of time minus in period, unseen registrants",0.03968253968253954,,-0.028668011529167516,0.1314690201961544,0.03840832885234643,1964.0
+familiar,"origin 2015: seen minus unseen (familiarity, net of population)",-0.03243310004116928,,-0.12077757069767736,0.041021984445771986,0.0398747936296584,1964.0
+familiar,origin 2016: scored firm-years from registrants seen in the fit (share),0.8777387070597782,"3245 of 3697; default firm-years 24 seen, 3 unseen",,,,
+familiar,"origin 2016: out of time minus in period, seen registrants",0.007218255200248214,,-0.010476133209645666,0.027212236392967642,0.009631433367916168,2000.0
+familiar,"origin 2016: out of time minus in period, unseen registrants",0.07423904974016349,,0.005864075548572101,0.1963385374183731,0.053081180071905196,1911.0
+familiar,"origin 2016: seen minus unseen (familiarity, net of population)",-0.06702079453991527,,-0.1909510192883828,0.0060254905839642325,0.053913221347804595,1911.0

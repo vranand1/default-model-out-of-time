@@ -1,0 +1,65 @@
+count,value,note
+"resamples used, of B",1000.0,"seed 11, as robustness.py"
+"coefficient of const: standard error, clustered",0.096,model/fit_model.py
+"coefficient of const: bootstrap standard deviation, tables fixed",0.097,
+"coefficient of const: bootstrap standard deviation, pipeline",0.07,
+coefficient of const: published estimate,-4.955,
+"coefficient of const: bootstrap mean, pipeline",-4.97,
+"coefficient of roa: standard error, clustered",0.103,model/fit_model.py
+"coefficient of roa: bootstrap standard deviation, tables fixed",0.107,
+"coefficient of roa: bootstrap standard deviation, pipeline",0.062,
+coefficient of roa: published estimate,0.542,
+"coefficient of roa: bootstrap mean, pipeline",0.558,
+"coefficient of leverage_xl: standard error, clustered",0.088,model/fit_model.py
+"coefficient of leverage_xl: bootstrap standard deviation, tables fixed",0.092,
+"coefficient of leverage_xl: bootstrap standard deviation, pipeline",0.055,
+coefficient of leverage_xl: published estimate,0.669,
+"coefficient of leverage_xl: bootstrap mean, pipeline",0.656,
+"coefficient of ebitda_debt: standard error, clustered",0.087,model/fit_model.py
+"coefficient of ebitda_debt: bootstrap standard deviation, tables fixed",0.09,
+"coefficient of ebitda_debt: bootstrap standard deviation, pipeline",0.059,
+coefficient of ebitda_debt: published estimate,0.448,
+"coefficient of ebitda_debt: bootstrap mean, pipeline",0.457,
+"coefficient of int_cover: standard error, clustered",0.098,model/fit_model.py
+"coefficient of int_cover: bootstrap standard deviation, tables fixed",0.101,
+"coefficient of int_cover: bootstrap standard deviation, pipeline",0.061,
+coefficient of int_cover: published estimate,0.449,
+"coefficient of int_cover: bootstrap mean, pipeline",0.437,
+"coefficient of wc_ta: standard error, clustered",0.122,model/fit_model.py
+"coefficient of wc_ta: bootstrap standard deviation, tables fixed",0.126,
+"coefficient of wc_ta: bootstrap standard deviation, pipeline",0.107,
+coefficient of wc_ta: published estimate,0.169,
+"coefficient of wc_ta: bootstrap mean, pipeline",0.194,
+"coefficient of ni_change: standard error, clustered",0.212,model/fit_model.py
+"coefficient of ni_change: bootstrap standard deviation, tables fixed",0.219,
+"coefficient of ni_change: bootstrap standard deviation, pipeline",0.16,
+coefficient of ni_change: published estimate,0.261,
+"coefficient of ni_change: bootstrap mean, pipeline",0.326,
+"tables fixed over clustered, six inputs: lowest ratio",1.02,int_cover
+"tables fixed over clustered, six inputs: highest ratio",1.05,roa
+"pipeline: correlation over resamples of beta_j with its own transform spread, six inputs: lowest",-0.61,
+"pipeline: correlation over resamples of beta_j with its own transform spread, six inputs: highest",0.36,
+spread Delta of roa: published,-1.675,beta * (w at highest-group median - w at lowest-group median)
+"spread Delta of roa: bootstrap standard deviation, tables fixed",0.332,
+"spread Delta of roa: bootstrap standard deviation, pipeline",0.371,
+spread Delta of leverage_xl: published,1.981,beta * (w at highest-group median - w at lowest-group median)
+"spread Delta of leverage_xl: bootstrap standard deviation, tables fixed",0.272,
+"spread Delta of leverage_xl: bootstrap standard deviation, pipeline",0.333,
+spread Delta of ebitda_debt: published,-1.329,beta * (w at highest-group median - w at lowest-group median)
+"spread Delta of ebitda_debt: bootstrap standard deviation, tables fixed",0.268,
+"spread Delta of ebitda_debt: bootstrap standard deviation, pipeline",0.297,
+spread Delta of int_cover: published,-1.484,beta * (w at highest-group median - w at lowest-group median)
+"spread Delta of int_cover: bootstrap standard deviation, tables fixed",0.333,
+"spread Delta of int_cover: bootstrap standard deviation, pipeline",0.288,
+spread Delta of wc_ta: published,-0.289,beta * (w at highest-group median - w at lowest-group median)
+"spread Delta of wc_ta: bootstrap standard deviation, tables fixed",0.216,
+"spread Delta of wc_ta: bootstrap standard deviation, pipeline",0.22,
+spread Delta of ni_change: published,-0.216,beta * (w at highest-group median - w at lowest-group median)
+"spread Delta of ni_change: bootstrap standard deviation, tables fixed",0.181,
+"spread Delta of ni_change: bootstrap standard deviation, pipeline",0.172,
+"spread Delta, pipeline over tables fixed, six inputs: lowest ratio",0.86,int_cover
+"spread Delta, pipeline over tables fixed, six inputs: highest ratio",1.22,leverage_xl
+"fitted log-odds of a development row: median over rows of its bootstrap standard deviation, tables fixed",0.265,
+"fitted log-odds of a development row: median over rows of its bootstrap standard deviation, pipeline",0.378,
+"fitted log-odds: pipeline over tables fixed, median over rows",1.39,
+"fitted log-odds: share of rows where pipeline exceeds tables fixed, percent",97.5,

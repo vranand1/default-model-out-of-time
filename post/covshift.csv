@@ -1,0 +1,55 @@
+part,result,estimate,note,low,high,se,resamples
+check,"left-out accuracy ratio, development firm-years, unweighted (0.745 in the paper)",0.7445032295223599,,,,,
+classifier,accuracy ratio of the period classifier (how well the covariates tell the periods apart),0.36313284872107054,,,,,
+classifier,"covariate classes in the classifier (dummies, constant excluded)",45.0,,,,,
+weights,development firm-years,28093.0,,,,,
+weights,"effective sample size, all development firm-years (Kish)",18186.667602602924,,,,,
+weights,"effective sample size, development default firm-years (Kish)",156.2405705661073,,,,,
+weights,default firm-years among development firm-years,218.0,,,,,
+weights,largest weight (mean 1),11.870902550680272,,,,,
+weights,99th percentile of the weights,3.5666781742488274,,,,,
+weights,"share of the total weight on the default firm-years, against their share of firm-years",0.008689076163025446,unweighted 0.00776,,,,
+weights,"weighted default firm-years per 1,000 (development rate under the holdout covariate mix)",8.689076163025446,,,,,
+weights,"weighted mean left-out probability per 1,000",8.613173139798254,,,,,
+shift,"development left-out accuracy ratio, reweighted to the holdout covariate mix",0.7432604945340024,classifier held fixed; development registrants resampled,0.699507927630414,0.7865057406693836,0.021979836005468465,2000.0
+shift,unweighted minus reweighted (the fall that covariate shift alone predicts),0.0012427349883574745,paired; classifier held fixed,-0.024062839890971594,0.025094352388380693,0.012372575124620587,2000.0
+shift,"reweighted accuracy ratio, weights capped at their 99th percentile",0.7426256684246921,,,,,
+weights,"effective sample size of the default firm-years, capped weights (Kish)",164.79230118064496,,,,,
+inputs only,"reweighted accuracy ratio, classifier on the six inputs and their missing classes only",0.7206157322470013,classifier held fixed,0.6760801108067989,0.7637520097823763,0.0221522320318786,2000.0
+inputs only,"unweighted minus reweighted, inputs only",0.02388749727535866,paired; classifier held fixed,0.0012406420257457418,0.04482608607865325,0.010795610303859463,2000.0
+inputs only,"effective sample size, all development firm-years (Kish)",22278.99989364112,,,,,
+inputs only,"effective sample size, development default firm-years (Kish)",184.07764206066886,,,,,
+shift,"reweighted accuracy ratio, classifier on the missing classes of the change in net income and interest cover only",0.746465258552828,,,,,
+shift,"reweighted accuracy ratio, classifier on the years since the CIK was assigned only",0.7433204346358049,,,,,
+shift,"reweighted accuracy ratio, classifier on size and industry only",0.7630795145690081,,,,,
+shift,"reweighted accuracy ratio, classifier on the six inputs, size and industry, no age",0.7449109307430792,,,,,
+age,development share of firm-years 0 years after the CIK was assigned,0.0006763250631829993,,,,,
+age,holdout share of firm-years 0 years after the CIK was assigned (no flag),0.0006079819342510966,,,,,
+age,development share of firm-years 1 years after the CIK was assigned,0.014238422382799985,,,,,
+age,holdout share of firm-years 1 years after the CIK was assigned (no flag),0.02010683111130412,,,,,
+age,development share of firm-years 2 years after the CIK was assigned,0.02883280532516997,,,,,
+age,holdout share of firm-years 2 years after the CIK was assigned (no flag),0.041255916967038696,,,,,
+age,development share of firm-years 3 or more years after the CIK was assigned,0.9562524472288471,,,,,
+age,holdout share of firm-years 3 or more years after the CIK was assigned (no flag),0.9380292699874061,,,,,
+age bins,development share of firm-years 0 to 2 years after the CIK was assigned,0.043747552771152956,,,,,
+age bins,holdout share of firm-years 0 to 2 years after the CIK was assigned (no flag),0.061970730012593914,,,,,
+age bins,development default firm-years 0 to 2 years after the CIK was assigned,8.0,,,,,
+age bins,development share of firm-years 3 to 5 years after the CIK was assigned,0.09550421813263091,,,,,
+age bins,holdout share of firm-years 3 to 5 years after the CIK was assigned (no flag),0.12459286924045686,,,,,
+age bins,development default firm-years 3 to 5 years after the CIK was assigned,17.0,,,,,
+age bins,development share of firm-years 6 to 10 years after the CIK was assigned,0.17979567863880683,,,,,
+age bins,holdout share of firm-years 6 to 10 years after the CIK was assigned (no flag),0.1564684935076215,,,,,
+age bins,development default firm-years 6 to 10 years after the CIK was assigned,62.0,,,,,
+age bins,development share of firm-years 11 or more years after the CIK was assigned,0.6809525504574093,,,,,
+age bins,holdout share of firm-years 11 or more years after the CIK was assigned (no flag),0.6569679072393277,,,,,
+age bins,development default firm-years 11 or more years after the CIK was assigned,131.0,,,,,
+age,development share of first annual reports in the panel (years since it 0),0.15655145409888585,,,,,
+age,holdout share of first annual reports in the panel (no flag),0.05680288357145959,,,,,
+check cap,"reweighted accuracy ratio, age capped at 3 (until the sixteenth report)",0.7415044226947518,classifier held fixed,0.69559794416891,0.7858926060927011,0.02277833668692284,2000.0
+check cap,"unweighted minus reweighted, age capped at 3",0.0029988068276081137,paired; classifier held fixed,-0.02336989055031342,0.028664667853908813,0.013131291009817376,2000.0
+check cap,"effective sample size, development default firm-years (Kish)",159.43468183572506,,,,,
+check age,"reweighted accuracy ratio, age from the first annual report in the panel",0.7440604274285878,classifier held fixed,0.6909083160507762,0.7923677209034101,0.026324818582048198,2000.0
+check age,"unweighted minus reweighted, age from the first annual report in the panel",0.0004428020937721211,paired; classifier held fixed,-0.029965684303242767,0.03365739829239732,0.01591123713671759,2000.0
+check age,"effective sample size, development default firm-years (Kish)",130.77691039486098,,,,,
+shift,"reweighted accuracy ratio, classifier refitted on each resample",0.7432604945340024,200 resamples of registrants of both periods,0.695935078312628,0.7781563402995658,0.021824362848604787,200.0
+shift,"unweighted minus reweighted, classifier refitted on each resample",0.0012427349883574745,200 resamples of registrants of both periods,-0.019876117083829723,0.026245668388849452,0.012120767171412795,200.0

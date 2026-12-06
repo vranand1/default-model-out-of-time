@@ -1,0 +1,13 @@
+result,estimate,note
+"cross-validated development accuracy ratio, all seven years",0.7445032295223599,
+"cross-validated development accuracy ratio without 2012, pipeline refitted",0.7411403819319642,188 default firm-years
+"cross-validated development accuracy ratio without 2013, pipeline refitted",0.7377314932641748,201 default firm-years
+"cross-validated development accuracy ratio without 2014, pipeline refitted",0.7484042115277307,184 default firm-years
+"cross-validated development accuracy ratio without 2015, pipeline refitted",0.7563977499505434,179 default firm-years
+"cross-validated development accuracy ratio without 2016, pipeline refitted",0.7399542186598527,174 default firm-years
+"cross-validated development accuracy ratio without 2017, pipeline refitted",0.7547504449665963,191 default firm-years
+"cross-validated development accuracy ratio without 2018, pipeline refitted",0.740767722475236,191 default firm-years
+"jackknife standard error over the seven development years, pipeline refitted",0.017201642300670783,
+jackknife variance over the seven development years,0.00029589649784022643,
+lowest and highest accuracy ratio with one year left out,0.7377314932641748,0.756398
+highest accuracy ratio with one year left out,0.7563977499505434,

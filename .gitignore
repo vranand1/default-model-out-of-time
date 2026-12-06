@@ -10,3 +10,9 @@ __pycache__/
 *.pyc
 .DS_Store
 paper/paper.html
+# the EDGAR submissions files behind the de-SPAC flag (306 MB): remade by post/fetch_despac.py
+despac/submissions/
+# the EDGAR filing lists behind the recall audit (226 MB): remade by post/fetch_recall.py
+recall/filings/
+# the bootstrap draws behind the Bayesian interval (10 MB): rewritten by post/bayes_boot_dev.py
+post/bayes_boot_dev_draws.csv

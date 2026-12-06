@@ -1,0 +1,41 @@
+part,result,estimate,low,high,se
+paired fall,"development, left-out",0.7445032295223599,0.7038329509962188,0.7811503983391972,0.019579708927899734
+paired fall,test,0.65427135235734,0.6046540439400442,0.7015782318559722,0.024618090822269335
+paired fall,fall: development minus test,0.0902318771650199,0.02791025575138793,0.15339748785385982,0.0315954469337326
+paired fall,"z of the fall, paired",2.8558506342470706,,,
+paired fall,correlation of the two accuracy ratios over resamples,-0.009187337053735336,,,
+paired fall,registrants with a development and a test row,3267.0,,,
+paired fall,registrants in the union,8245.0,,,
+clock counts,"test reports, naive clock",23053.0,,,
+clock counts,"flagged, naive clock",197.0,,,
+clock counts,"test reports, as-of clock",23027.0,,,
+clock counts,"flagged, as-of clock",219.0,,,
+clock counts,reports in both,23024.0,,,
+clock counts,reports only with the naive clock,29.0,,,
+clock counts,of which flagged (naive flag),27.0,,,
+clock counts,reports only with the as-of clock,3.0,,,
+clock counts,of which flagged (as-of flag),0.0,,,
+clock counts,common reports flagged by both clocks,170.0,,,
+clock counts,common reports flagged by the naive clock only,0.0,,,
+clock counts,common reports flagged by the as-of clock only,49.0,,,
+clock counts,common reports whose score differs,0.0,,,
+clock walk,reported (R0),0.6759406498243694,0.6253757306990685,0.7231888017191339,0.025079442493168826
+clock walk,delivered (R4),0.6505566019453239,0.6002541002890915,0.6973412583729651,0.024758384381887436
+clock walk,reported minus delivered,0.025384047879045468,0.0010634946753952223,0.05142100921574126,0.012903422721685261
+clock walk,step 1: reports only with the naive clock (R0 - R1),0.024278435975847668,0.01115754017676332,0.03933057471240062,0.007301494344287906
+clock walk,step 2: flags that change on common reports (R1 - R2),0.0011039268430486082,-0.024650192307522335,0.027350604529174805,0.013014084338870665
+clock walk,step 3: scores that change on common reports (R2 - R3),0.0,0.0,0.0,0.0
+clock walk,step 4: reports only with the as-of clock (R3 - R4),1.6850601491924522e-06,-3.3226335168434765e-05,3.955854034767277e-05,1.777993266493397e-05
+clock walk,reverse order: as-of-only reports added first (R0 - R1b),-2.1138362353845253e-06,-3.356602968045408e-05,2.9758780097816045e-05,1.5645008829160954e-05
+clock counts,naive-only reports filed 0 to 730 days after their own default event,27.0,,,
+clock counts,of which flagged by the naive clock,27.0,,,
+clock counts,"median days from the default event to the filing, those reports",52.0,,,
+clock counts,"longest days from the default event to the filing, those reports",253.0,,,
+clock counts,naive-only reports near a set-aside or a second registrant's event,2.0,,,
+dispersion,Pearson sum around the model's predictions,66.56943793012847,,,
+dispersion,"dispersion around the model's predictions, divisor T (nothing fitted to these years)",11.094906321688079,,,
+dispersion,"dispersion around the model's predictions, divisor T - 1",13.313887586025695,,,
+dispersion,Pearson sum around a flat rate,61.00454610281316,,,
+dispersion,"dispersion around a flat rate, divisor T - 1 (one rate fitted to these years)",12.200909220562632,,,
+dispersion,"share of the flat-rate dispersion left by the model, like for like",0.9093507804311365,,,
+dispersion,standard deviation of the level at the flat-rate dispersion and the realised E,0.2516160751516722,,,

@@ -1,0 +1,18 @@
+result,estimate,resamples
+development firm-years,28093.0,
+default firm-years among them,218.0,
+"cross-validated accuracy ratio, scores fixed",0.7445032295223599,
+"standard error, firm-years resampled",0.01901862279827438,2000.0
+"standard error, registrants resampled",0.019237582094564377,2000.0
+"standard error, years resampled",0.017525528186679823,2000.0
+"standard error, registrants and years resampled",0.03178054989771796,2000.0
+"variance, firm-years resampled",0.000361708013143042,2000.0
+"variance, registrants resampled",0.00037008456484510387,2000.0
+"variance, years resampled",0.000307144138222109,2000.0
+"variance, registrants and years resampled",0.001010003351801341,2000.0
+"year part, crossed design: registrants and years less registrants alone",0.0006399187869562372,
+"year part, two-way clustering: years less firm-years",-5.4563874920933e-05,
+two-way clustered variance: registrants plus years less firm-years,0.00031552068992417087,
+two-way clustered standard error,0.017762902069317694,
+"crossed design less (registrants plus years plus firm-years), the excess the pigeonhole bootstrap is expected to show near zero",-2.8933364408913827e-05,
+"year part, two-way clustering over year part, crossed design",-0.0852668745364785,
