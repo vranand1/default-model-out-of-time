@@ -353,7 +353,12 @@
     .actions button { min-height: 44px; }
     .scale-labels { display: flex; justify-content: space-between; gap: 0 8px; height: auto; font-size: 12px; }
     .scale-labels span, .scale-labels .mid { position: static; transform: none; }
+    .scale-labels span { white-space: normal; min-width: 0; }   /* on the narrowest phones a label wraps under itself, inside the panel */
+    .scale-labels .end { text-align: right; }
     .actions button { flex: 1 1 auto; }
+  }
+  @media (max-width: 345px) {        /* the narrowest phones: the heading over the bars takes two lines, "lowers ←" over "→ raises", and stays clear of "As quoted" */
+    .bar-head .mid { white-space: normal; line-height: 1.15; min-width: 9ch; }
   }
   @media (min-width: 1001px) and (max-height: 820px) {
     .site-bar { padding-top: 4px; padding-bottom: 4px; }
@@ -1276,6 +1281,7 @@ __CORE_JS__
   function closeTips(except) {
     Array.prototype.forEach.call(document.querySelectorAll(".tip-open"), function (host) {
       if (host === except) { return; }
+      var shut = host.querySelector(".hint"); if (shut) { shut.scrollTop = 0; }   /* the next opening starts at its title */
       host.classList.remove("tip-open");
       var button = host.querySelector(".info");
       if (button) { button.setAttribute("aria-expanded", "false"); }
@@ -1294,16 +1300,23 @@ __CORE_JS__
       if (hint) { sizeTip(host); }
     }
   }
-  function sizeTip(host) {          /* the tip opens on the side with more room, or on the other side when that shows more of it; if it is still too tall it scrolls, wholly on the screen */
+  var tipRoom = 0;                   /* the screen height the open tip was placed for */
+  function placeAgain() {            /* the room changed under an open tip (the strip at the foot came or went, or the window changed) */
+    if (screenBottom() === tipRoom) { return; }
+    Array.prototype.forEach.call(document.querySelectorAll(".tip-host.tip-open"), function (host) { if (host.querySelector(".hint")) { sizeTip(host); } });
+  }
+  function sizeTip(host) {          /* the tip opens on the side with more room, or on the other side when that shows all of it, or (when its text fits the screen but neither side) wherever both its edges fall between lines; only then does it scroll */
     var hint = host.querySelector(".hint"), H = screenBottom();
+    tipRoom = H;
     var shown = placeTip(host, hint, H, false);
-    if (shown < 0.999) {                                                 /* part of the text is hidden: the other side is tried, and kept only if it shows more */
+    if (shown < 0.999) {
       var other = placeTip(host, hint, H, true);
-      if (other <= shown + 0.02) { placeTip(host, hint, H, false); }
+      if (other < 0.999 && !slideTip(host, hint, H)) { placeTip(host, hint, H, other > shown + 0.02); }
     }
+    hint.scrollTop = 0;
     watchTip(hint);
   }
-  function placeTip(host, hint, H, flip) {   /* places the tip from a clean start, so the same (?) opens the same way every time; returns the share of its text in view */
+  function resetTip(host, hint) {   /* a clean start, so the same (?) opens the same way every time */
     host.classList.remove("tip-up", "tip-down");
     Array.prototype.forEach.call(hint.querySelectorAll(".tip-more"), function (m) { m.parentNode.removeChild(m); });   /* the cue of an earlier opening */
     hint.style.maxHeight = ""; hint.style.paddingBottom = ""; hint.style.paddingTop = ""; hint.style.marginTop = ""; hint.style.marginBottom = ""; hint.style.maxWidth = ""; hint.style.left = ""; hint.style.right = ""; hint.style.width = ""; hint.style.overflowY = ""; hint.classList.remove("tip-scroll");
@@ -1313,9 +1326,31 @@ __CORE_JS__
       var gr = span.getBoundingClientRect(), op = hint.offsetParent || host, ob = op.getBoundingClientRect();
       if (gr.width >= 280) { hint.style.left = (gr.left - ob.left - op.clientLeft) + "px"; hint.style.right = "auto"; hint.style.width = gr.width + "px"; hint.style.maxWidth = "none"; }
     }
+    var r = hint.getBoundingClientRect(), cw = document.documentElement.clientWidth;   /* the page's width without its scrollbar: a tip never slides under it */
+    if (r.right > cw - 4) { hint.style.maxWidth = Math.max(200, Math.floor(cw - 8 - Math.max(4, r.left))) + "px"; }
+  }
+  function slideTip(host, hint, H) {   /* the whole text fits the screen but not beside its (?): the tip moves to the nearest place where both its edges fall between lines, over its own row if it must */
+    resetTip(host, hint);
+    var hr = (hint.offsetParent || host).getBoundingClientRect(), r = hint.getBoundingClientRect(), h = r.height, down = r.top >= hr.bottom - 1;
+    if (h > H - 12) { return false; }
+    var bands = lineBands(hint, r.left, r.right), mark = host.querySelector(".info").getBoundingClientRect(), best = null;
+    for (var y = 6; y + h <= H - 6; y += 1) {
+      if (bandAcross(bands, y) >= 0) { continue; }
+      var k = bandAcross(bands, y + h), g = 0;
+      if (k >= 0) { g = gapBelow(bands, k) - (y + h); if (g > 16 || y + h + g > H - 6 || bandAcross(bands, y + h + g) >= 0) { continue; } }
+      var cost = Math.abs(y - r.top) + 2 * g + (y < mark.bottom && y + h + g > mark.top ? 24 : 0);   /* near where it would have opened; rather not over its own (?) */
+      if (!best || cost < best.cost) { best = { y: y, g: g, cost: cost }; }
+    }
+    if (!best) { return false; }
+    var m = down ? "marginTop" : "marginBottom", base = parseFloat(getComputedStyle(hint)[m]) || 0, dy = best.y - r.top;
+    hint.style[m] = (base + (down ? dy : -(dy + best.g))) + "px";
+    if (best.g) { hint.style.paddingBottom = (parseFloat(getComputedStyle(hint).paddingBottom) + best.g) + "px"; }
+    var r2 = hint.getBoundingClientRect();
+    return Math.abs(r2.top - best.y) < 1.5 && r2.bottom <= H - 5 && hint.scrollHeight <= hint.clientHeight + 4;
+  }
+  function placeTip(host, hint, H, flip) {   /* places the tip beside its (?), on the natural side or (flip) the other; returns the share of its text in view */
+    resetTip(host, hint);
     var hr = (hint.offsetParent || host).getBoundingClientRect(), r = hint.getBoundingClientRect();   /* the block the tip is placed against, which for a (?) inside a sentence is the paragraph */
-    var cw = document.documentElement.clientWidth;                      /* the page's width without its scrollbar: a tip never slides under it */
-    if (r.right > cw - 4) { hint.style.maxWidth = Math.max(200, Math.floor(cw - 8 - Math.max(4, r.left))) + "px"; r = hint.getBoundingClientRect(); }
     var down = r.top >= hr.bottom - 1;                                   /* where the page's own layout puts it */
     var spaceNat = down ? H - 6 - r.top : r.bottom - 6, spaceAlt = down ? hr.top - 10 : H - hr.bottom - 10;
     var useAlt = r.height + 8 > spaceNat && spaceAlt > spaceNat;
@@ -1331,8 +1366,10 @@ __CORE_JS__
       snapTo(hint, more.offsetHeight, more); padEnd(hint, more);
     }
     clearCut(host, hint, H);
+    hint.scrollTop = 0;                                                  /* a box that scrolls again would otherwise come back where it was left */
     coverCut(hint, hint.querySelector(".tip-more"));
-    return hint.scrollHeight > hint.clientHeight + 4 ? hint.clientHeight / hint.scrollHeight : 1;
+    var share = hint.scrollHeight > hint.clientHeight + 4 ? hint.clientHeight / hint.scrollHeight : 1, end = hint.getBoundingClientRect(), lines = lineBands(hint, end.left, end.right);
+    return bandAcross(lines, end.top) >= 0 || bandAcross(lines, end.bottom) >= 0 ? Math.min(share, 0.99) : share;   /* an edge still through a line: not a whole showing */
   }
   function lineBands(hint, left, right) {   /* the lines of text and the form boxes outside the tip, in its columns, as merged [top, bottom] bands from the top of the screen */
     var rects = [], range = document.createRange(), clips = new Map();
@@ -1345,15 +1382,21 @@ __CORE_JS__
       clips.set(el, c);
       return c;
     }
+    function folded(el) {                    /* inside a closed section: laid out by the browser, but not shown */
+      for (var d = el && el.closest("details:not([open])"); d; d = d.parentElement && d.parentElement.closest("details:not([open])")) {
+        var head = d.querySelector("summary"); if (!head || !head.contains(el)) { return true; }
+      }
+      return false;
+    }
     function add(top, bottom, el, x, x2) { var c = clipOf(el); if (c) { top = Math.max(top, c[0]); bottom = Math.min(bottom, c[1]); } if (bottom - top > 0.5) { rects.push([top, bottom, x, x2]); } }
     var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null), node;
     while ((node = walker.nextNode())) {
-      if (!node.textContent.trim() || !node.parentElement || hint.contains(node) || node.parentElement.closest(".visually-hidden")) { continue; }   /* text for screen readers only is not on the screen */
+      if (!node.textContent.trim() || !node.parentElement || hint.contains(node) || node.parentElement.closest(".visually-hidden") || folded(node.parentElement)) { continue; }   /* text for screen readers only, or in a closed section, is not on the screen */
       range.selectNodeContents(node);
       Array.prototype.forEach.call(range.getClientRects(), function (q) { if (q.height >= 4 && q.width > 0 && q.right > left && q.left < right) { add(q.top, q.bottom, node.parentElement, q.left, q.right); } });
     }
     Array.prototype.forEach.call(document.querySelectorAll("input, select, textarea, button"), function (el) {
-      if (hint.contains(el)) { return; }
+      if (hint.contains(el) || folded(el)) { return; }
       var q = el.getBoundingClientRect(); if (q.height >= 4 && q.right > left && q.left < right) { add(q.top, q.bottom, el.parentElement, q.left, q.right); }
     });
     rects.sort(function (a, b) { return a[0] - b[0]; });
@@ -1379,7 +1422,10 @@ __CORE_JS__
     }
     if (i >= 0) {
       var shift = up ? r.bottom - gapAbove(bands, i) : gapBelow(bands, i) - r.top, m = up ? "marginBottom" : "marginTop";
-      if (shift > 0 && shift <= 40) { hint.style[m] = (parseFloat(getComputedStyle(hint)[m]) + shift) + "px"; }
+      var back = up ? gapBelow(bands, i) - r.bottom : r.top - gapAbove(bands, i);   /* the other way, toward the (?): the gap just past the line it cuts */
+      if (back > 0 && back <= 8 && (shift > 12 || shift <= 0)) { hint.style[m] = (parseFloat(getComputedStyle(hint)[m]) - back) + "px"; }
+      else if (shift > 0 && shift <= 40) { hint.style[m] = (parseFloat(getComputedStyle(hint)[m]) + shift) + "px"; }
+      else if (back > 0 && back <= 28) { hint.style[m] = (parseFloat(getComputedStyle(hint)[m]) - back) + "px"; }   /* a tall line (the headline) with the next line's box overlapping it: covered whole */
     }
     for (var pass = 0; pass < 5; pass++) {                              /* the far edge: grown by at most a line to cover a cut line, else shrunk (scrolling) to clear it */
       r = hint.getBoundingClientRect();
@@ -1790,15 +1836,16 @@ __CORE_JS__
       var z = -0.676 + 0.793 * Math.log(p / (1 - p)); return 1 / (1 + Math.exp(-z));
     }
     function setCaveat(text, short, p, lowSpan, span) {
-      var spread = " Estimation alone moves a typical company's estimate by a factor of about 1.5 either way (about 0.38 in log-odds, one standard deviation: the paper\u2019s median, 0.378, with the transforms refitted too); a refit would land inside that band about two times in three" +
+      var tech = "a factor of about 1.5 either way (one standard deviation of a score: 0.378 in log-odds, the paper\u2019s median)";
+      var spread = (p ? " Refitting the model on resampled companies would put this estimate" : " Refitting the model on resampled companies would move a typical estimate by " + tech + " about two times in three") +
         (p ? (function (o) { var hi = o * 1.459 / (1 + o * 1.459), top = probability(RANGE.high);
           var level = p > 0.05;          /* above 5% the paper reads the model as a rank: any level stated here is flagged as one */
-          return ": for this estimate, about " + significant(100 * o / 1.459 / (1 + o / 1.459), 2) + "% to " + significant(100 * hi, 2) + "%" +
-            (level ? " as a level, which the paper does not stand behind above 5%" : hi > 0.05 ? ", the upper end a level the paper does not stand behind above 5%" : "") +
+          return " between " + significant(100 * o / 1.459 / (1 + o / 1.459), 2) + "% and " + significant(100 * hi, 2) + "% about two times in three" +
+            (level ? ", as a level the paper does not stand behind above 5%" : hi > 0.05 ? ", the upper end a level the paper does not stand behind above 5%" : "") +
             (hi > top ? " (a refit can go past this fit\u2019s highest estimate of " + significant(100 * top, 3) + "%)" : "") +
-            (p <= 0.00946 ? ". It covers estimation alone, not the under-prediction of estimates below 0.95% (bands 1 to 8)." : ".") +
+            ". That is " + tech + "." + (p <= 0.00946 ? " It covers estimation alone, not the under-prediction of estimates below 0.95% (bands 1 to 8)." : "") +
             " Read through the paper\u2019s calibration line for 2020 to 2025 (intercept \u22120.676, slope 0.793), this estimate would be about " + significant(100 * recal(p), 2) +
-            "%" + (level ? ", again a level the paper does not stand behind" : "") + ": the line puts estimates below about 3.7% too low and those above it too high. Far from 3.7% the line is stretched beyond most of its data, so read it as a direction more than a price."; })(p / (1 - p))
+            "%" + (level ? ", again a level the paper does not stand behind" : "") + ": by that line, the model\u2019s estimates below about 3.7% were too low and those above it too high. Far from 3.7% the line is stretched beyond most of its data, so read it as a direction more than a price."; })(p / (1 - p))
            : (lowSpan ? ". It covers estimation alone, not the under-prediction of estimates below 0.95% (bands 1 to 8)." : ".") +
              (span ? " Read through the paper\u2019s calibration line for 2020 to 2025 (intercept \u22120.676, slope 0.793), the range would be about " + significant(100 * recal(span[0]), 2) + "% to " + significant(100 * recal(span[1]), 2) + "%, a direction more than a price." : ""));
       document.getElementById("out-sub-note").textContent = text ? " " + text : "";
@@ -2332,6 +2379,12 @@ __CORE_JS__
     box.scrollTop += box.clientHeight - 16;
   });
   window.addEventListener("resize", fitCue);
+  var sizedFor = [window.innerWidth, window.innerHeight], resizeTimer = null;
+  window.addEventListener("resize", function () {   /* an open definition is placed again for the new window; a phone's address bar sliding away is not a new window */
+    if (window.innerWidth === sizedFor[0] && Math.abs(window.innerHeight - sizedFor[1]) < 100) { return; }
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(function () { sizedFor = [window.innerWidth, window.innerHeight]; Array.prototype.forEach.call(document.querySelectorAll(".tip-host.tip-open"), function (host) { if (host.querySelector(".hint")) { sizeTip(host); } }); }, 120);
+  });
   document.getElementById("checks-show").addEventListener("click", function () {
     rowsWanted = false; notesWanted = true; fitCue();
     var mbox = document.getElementById("messages");
@@ -2381,6 +2434,7 @@ __CORE_JS__
   if ("IntersectionObserver" in window) {
     new IntersectionObserver(function (entries) {
       document.body.classList.toggle("result-in-view", entries[0].isIntersecting);
+      placeAgain();
     }, { threshold: 0.15 }).observe(document.querySelector(".result .readout"));
   }
   /* "Cleared. Undo" and "Replaced. Undo": the figures, the unit and the note as they were */
