@@ -91,14 +91,16 @@ def test_page_holds_no_liquid_markup(page: str) -> None:
 def test_links_out_of_the_page(tags: Tags, builder: ModuleType) -> None:
     links = [builder.ARTICLE_URL, builder.PAPER_URL, builder.REPO_URL]
     hrefs = [a["href"] for a in tags.of("a")]
-    assert hrefs == ["#calculator", *links]                             # no other link leaves the page
+    site = "https://vranand1.github.io/"
+    header = [site, site + "Financial%20Models/", site + "about/", site + "projects/"]
+    assert hrefs == ["#calculator", *header, *links]                    # no other link leaves the page
     assert all(url.startswith("https://") for url in links)
 
 
 def test_privacy_line_and_caveat(page: str) -> None:
     assert page.count(PRIVACY_LINE) == 1
-    assert page.count("Research demonstration, not credit advice") >= 3   # title, caveat box, beside the result
-    assert page.count(html.escape(CAVEAT_DETAIL, quote=False)) == 2       # in the box and beside the probability
+    assert page.count("Research demonstration, not credit advice") >= 3   # page head, beside the result, first section
+    assert page.count(html.escape(CAVEAT_DETAIL, quote=False)) == 1       # in the first closed section
     assert html.escape(DEFINITION, quote=False) in page
     for figure in ("2020-2025", "0.65 (0.61 to 0.70)", "0.745", "1.14", "0.793", "re-estimated before use"):
         assert figure in CAVEAT_DETAIL
@@ -150,7 +152,7 @@ def test_paper_and_ink_style(page: str, tags: Tags) -> None:
                   "--mono: 'IBM Plex Mono', ui-monospace, Menlo, monospace;"):
         assert token in page, token
     assert "gradient(" not in page
-    assert "box-shadow: 3px 3px 0 var(--ink)" in page                   # the one hard shadow, on the primary button
+    assert "box-shadow: 2px 2px 0 var(--ink)" in page                   # the one hard shadow, on the primary button
     assert "tabular-nums" in page and "min-height: 44px" in page
     assert not re.search(r"border-radius:\s*(?:[5-9]|\d{2,})px", page)  # 4px at most
 
@@ -172,12 +174,20 @@ def test_inputs_are_labelled_and_reachable_by_keyboard(tags: Tags) -> None:
         assert "tabindex" not in field and "disabled" not in field
     buttons = [(attrs, tags.text.get(index, "").strip()) for index, (name, attrs) in enumerate(tags.tags)
                if name == "button"]
-    assert [text for _, text in buttons] == ["Calculate", "Load example: steady manufacturer",
-                                             "Load example: stretched retailer", "Clear"]
-    assert [attrs.get("data-example") for attrs, _ in buttons] == [None, "steady", "stretched", None]
+    assert [text for _, text in buttons] == ["Load example: steady manufacturer",
+                                             "Load example: stretched retailer", "Calculate", "Clear"]
+    assert [attrs.get("data-example") for attrs, _ in buttons] == ["steady", "stretched", None, None]
     assert len(tags.of("h1")) == 1 and len(tags.of("main")) == 1
     assert any(attrs.get("aria-live") == "polite" for _, attrs in tags.tags)   # the result is announced
     assert all(int(attrs["tabindex"]) <= 0 for _, attrs in tags.tags if "tabindex" in attrs)   # no forced tab order
+
+
+def test_dashboard_keeps_the_detail_closed(page: str, tags: Tags) -> None:
+    sections = tags.of("details")
+    assert len(sections) == 5 and not any("open" in attrs for attrs in sections)   # nothing is cut, nothing is open
+    ids = [attrs.get("id") for _, attrs in tags.tags]
+    assert ids.index("calculator") < ids.index("out-pct")               # the boxes come first for a keyboard
+    assert "usher" in ids and "Enter a company's figures to get its default probability" in page
 
 
 # ---- the page against its sources --------------------------------------------------------------------------------

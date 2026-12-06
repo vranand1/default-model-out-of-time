@@ -28,123 +28,179 @@
   }
   *, *::before, *::after { box-sizing: border-box; }
   html { color-scheme: only light; -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0;
-    background: var(--paper);
-    color: var(--ink);
-    font: 400 16px/1.55 var(--sans);
-  }
-  .page { max-width: 960px; margin: 0 auto; padding: 32px 16px 64px; }
-  .prose { max-width: 68ch; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 400 15px/1.5 var(--sans); }
   h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.2; margin: 0; }
-  h1 { font-size: 40px; }
-  h2 { font-size: 24px; }
+  h1 { font-size: 30px; }
   h3 { font-size: 18px; }
-  p { margin: 0 0 12px; }
+  p { margin: 0 0 10px; }
   a { color: var(--action); text-underline-offset: 2px; }
-  :focus-visible { outline: 2px solid var(--action); outline-offset: 3px; }
+  :focus-visible { outline: 2px solid var(--action); outline-offset: 2px; }
   .num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
   .secondary { color: var(--ink-2); }
+  .prose { max-width: 68ch; }
+  .micro { font: 500 12px/1.4 var(--mono); letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-2); margin: 0; }
 
   .skip { position: absolute; left: 16px; top: -64px; background: var(--surface); color: var(--ink);
-          padding: 8px 12px; border: 1px solid var(--ink); border-radius: 2px; }
+          padding: 8px 12px; border: 1px solid var(--ink); border-radius: 2px; z-index: 5; }
   .skip:focus { top: 8px; }
 
-  .page-head { padding-bottom: 24px; border-bottom: 1px solid var(--rule); margin-bottom: 24px; }
-  .eyebrow { font-weight: 600; font-size: 14px; letter-spacing: 0.04em; text-transform: uppercase;
-             color: var(--attention); margin-bottom: 8px; }
-  .lede { font-size: 18px; margin: 12px 0 16px; }
-  .links { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 0; padding: 0; font-weight: 500; }
+  /* The blog's header, so the page reads as part of the site */
+  .site-bar { border-bottom: 1px solid var(--ink); }
+  .site-bar div { max-width: 1240px; margin: 0 auto; padding: 0 20px; min-height: 48px; display: flex; align-items: center;
+                  justify-content: space-between; flex-wrap: wrap; gap: 4px 20px; }
+  .site-bar a { color: var(--ink); text-decoration: none; }
+  .site-bar a:hover { text-decoration: underline; }
+  .site-bar .site-name { font-family: var(--serif); font-weight: 500; font-size: 22px; }
+  .site-bar nav { display: flex; gap: 20px; font: 400 13px/1.4 var(--mono); letter-spacing: 0.04em; text-transform: uppercase; }
 
-  .caveat { background: var(--inset); border: 1px solid var(--rule); border-left: 4px solid var(--attention);
-            border-radius: 2px; padding: 16px 24px; margin-bottom: 16px; }
-  .caveat h2 { color: var(--attention); font-size: 24px; margin-bottom: 8px; }
-  .caveat p { max-width: 68ch; }
-  .caveat p:last-child { margin-bottom: 0; }
-  .privacy { font-weight: 500; margin-bottom: 32px; }
+  .page { max-width: 1240px; margin: 0 auto; padding: 14px 20px 32px; }
+  .page-head { display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 6px 24px; margin-bottom: 12px; }
+  .links { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 0 0 4px; padding: 0; font-weight: 500; }
 
-  .card { background: var(--surface); border: 1px solid var(--rule); border-radius: 2px; padding: 24px;
-          margin-bottom: 24px; }
-  .card > h2 { margin-bottom: 12px; }
+  /* The dashboard: the result is the hero on the left, the inputs sit beside it. In the document the form comes
+     first, so a keyboard or a screen reader meets the boxes before the result. */
+  .dash { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); gap: 16px; align-items: stretch; }
+  .panel { background: var(--surface); border: 1px solid var(--ink); border-radius: 2px; min-width: 0; display: flex; flex-direction: column; }
+  .panel-band { display: flex; align-items: center; gap: 10px; margin: 0; padding: 7px 16px; background: var(--ink); color: var(--surface);
+                font: 500 12px/1.4 var(--mono); letter-spacing: 0.04em; text-transform: uppercase; }
+  .panel-band .step { display: inline-block; min-width: 20px; padding: 0 5px; text-align: center; background: var(--surface); color: var(--ink); border-radius: 2px; }
+  .panel-body { padding: 12px 16px 14px; flex: 1; display: flex; flex-direction: column; }
+  .result { order: 1; }
+  .inputs { order: 2; }
 
-  fieldset { border: 0; padding: 0; margin: 0 0 24px; min-width: 0; }
-  legend { font-family: var(--serif); font-weight: 500; font-size: 18px; line-height: 1.2; padding: 0;
-           margin-bottom: 12px; }
-  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 24px; }
-  .field label { display: block; font-weight: 500; margin-bottom: 4px; }
-  .field input {
-    width: 100%; min-height: 44px; padding: 8px 12px;
-    background: var(--surface); color: var(--ink);
-    border: 1px solid var(--rule); border-radius: 2px;
-    font: 400 16px/1.55 var(--mono); font-variant-numeric: tabular-nums;
-  }
-  .field input[aria-invalid="true"] { border-color: var(--negative); }
-  .hint { font-size: 14px; color: var(--ink-2); margin: 4px 0 0; }
-  .field-error { font-size: 14px; color: var(--negative); font-weight: 500; margin: 4px 0 0; }
+  /* Hero */
+  .readout { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 20px; }
+  .readout-value { font: 500 64px/1.05 var(--mono); font-variant-numeric: tabular-nums; margin: 0; letter-spacing: -0.02em; }
+  .readout-sub { margin: 0; color: var(--ink-2); flex: 1 1 240px; font-size: 14px; }
+  .usher { margin: 6px 0 0; padding: 8px 12px; border: 1px solid var(--attention); border-radius: 2px; background: var(--paper); }
+  .usher strong { font-family: var(--serif); font-weight: 500; font-size: 19px; display: block; margin-bottom: 2px; }
+  .usher p { margin: 0; }
+  .usher .arrow { font-family: var(--mono); color: var(--attention); }
+  .usher .arrow-down { display: none; }
 
-  .actions { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: center; }
-  button {
-    min-height: 44px; padding: 12px 18px; border-radius: 2px; cursor: pointer;
-    font: 600 16px/1.2 var(--sans);
-  }
-  .primary { background: var(--action); color: var(--surface); border: 0; box-shadow: 3px 3px 0 var(--ink); }
-  .primary:active { box-shadow: 1px 1px 0 var(--ink); transform: translate(2px, 2px); }
-  .secondary-button { background: var(--surface); color: var(--ink); border: 1px solid var(--ink); font-weight: 500; }
+  .scale { margin: 8px 0 0; }
+  .scale-track { position: relative; height: 26px; }
+  .scale-track::before { content: ""; position: absolute; left: 0; right: 0; top: 12px; border-top: 1px solid var(--ink); }
+  .scale-tick { position: absolute; top: 7px; height: 11px; border-left: 1px solid var(--ink); }
+  .scale-mark[hidden] { display: none; }
+  .scale-mark { position: absolute; top: 5px; width: 14px; height: 14px; margin-left: -7px; background: var(--attention); transform: rotate(45deg); }
+  .scale-labels { position: relative; height: 20px; font: 400 12px/1.3 var(--mono); color: var(--ink-2); }
+  .scale-labels span { position: absolute; top: 0; white-space: nowrap; }
+  .scale-labels .mid { transform: translateX(-50%); text-align: center; }
+  .scale-labels .end { right: 0; text-align: right; }
 
-  .readout { background: var(--inset); border: 1px solid var(--rule); border-radius: 2px; padding: 16px 24px;
-             margin-bottom: 16px; }
-  .readout-label { font-weight: 500; margin-bottom: 4px; }
-  .readout-value { font: 500 48px/1.2 var(--mono); font-variant-numeric: tabular-nums; margin: 0 0 4px; }
-  .readout-sub { margin: 0; }
-  .notice { border-left: 4px solid var(--attention); padding: 4px 0 4px 12px; margin-bottom: 16px; }
+  .notice { border-top: 1px solid var(--rule); padding: 8px 0 0; margin: 8px 0 0; font-size: 14px; }
   .notice strong { color: var(--attention); }
 
-  .table-wrap { overflow-x: auto; border: 1px solid var(--rule); border-radius: 2px; margin-bottom: 16px; }
-  table { border-collapse: collapse; width: 100%; min-width: 640px; background: var(--surface); }
+  .bars { margin-top: 6px; }
+  .bars-title { margin-bottom: 4px; }
+  .bar-row { display: grid; grid-template-columns: minmax(0, 15rem) 4.2rem minmax(60px, 1fr) 4.6rem; gap: 10px; align-items: center;
+             padding: 2px 0; border-top: 1px solid var(--rule); font-size: 14px; }
+  .bar-row .n { font-family: var(--mono); font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+  .bar-track { position: relative; height: 14px; }
+  .bar-track::before { content: ""; position: absolute; left: 50%; top: -3px; bottom: -3px; border-left: 1px solid var(--ink); }
+  .bar-fill { position: absolute; top: 2px; height: 10px; }
+  .bar-fill.up { background: var(--attention); }
+  .bar-fill.down { background: var(--positive); }
+  .up { color: var(--attention); }
+  .down { color: var(--positive); }
+  .bars-key[hidden] { display: none; }
+  .bars-key { margin: 6px 0 0; font-size: 13px; color: var(--ink-2); }
+
+  /* Inputs */
+  .examples { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .examples .micro { margin-right: 2px; }
+  fieldset { border: 0; padding: 0; margin: 0 0 10px; min-width: 0; }
+  legend { font: 500 12px/1.4 var(--mono); letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-2); padding: 0; margin-bottom: 6px; }
+  .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px 12px; align-items: end; }
+  .field { position: relative; }
+  .field label { display: block; font-weight: 500; font-size: 13px; line-height: 1.25; margin-bottom: 3px; }
+  .field input {
+    width: 100%; min-height: 36px; padding: 5px 10px;
+    background: var(--surface); color: var(--ink);
+    border: 1px solid var(--ink-2); border-radius: 2px;
+    font: 400 15px/1.4 var(--mono); font-variant-numeric: tabular-nums;
+  }
+  .field input[aria-invalid="true"] { border-color: var(--negative); }
+  /* A box's hint shows while the box has the focus, so twelve hints do not crowd the screen */
+  .hint { font-size: 13px; color: var(--ink-2); margin: 4px 0 0; }
+  .field .hint { display: none; position: absolute; z-index: 3; left: 0; right: 0; top: 100%; margin: 2px 0 0; padding: 6px 8px;
+                 background: var(--ink); color: var(--surface); border-radius: 2px; line-height: 1.35; }
+  .field:focus-within .hint { display: block; }
+  .field-error { font-size: 13px; color: var(--negative); font-weight: 500; margin: 3px 0 0; }
+
+  .actions { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin-top: auto; padding-top: 4px; }
+  button { min-height: 44px; padding: 10px 16px; border-radius: 2px; cursor: pointer; font: 600 15px/1.2 var(--sans); }
+  .primary { background: var(--action); color: var(--surface); border: 0; box-shadow: 2px 2px 0 var(--ink); }
+  .primary:active { box-shadow: 1px 1px 0 var(--ink); transform: translate(1px, 1px); }
+  .secondary-button { background: var(--surface); color: var(--ink); border: 1px solid var(--ink); font-weight: 500; }
+  .examples .secondary-button { min-height: 34px; padding: 5px 10px; font-size: 13px; }
+  .privacy { margin: 8px 0 0; font-size: 13px; color: var(--ink-2); }
+
+  /* Everything else is one click away, closed by default */
+  .more { margin-top: 12px; border-bottom: 1px solid var(--rule); }
+  details { border-top: 1px solid var(--rule); }
+  summary { cursor: pointer; font-weight: 500; min-height: 40px; display: flex; align-items: center; gap: 8px;
+            list-style: none; color: var(--ink); }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: "+"; font: 500 18px/1 var(--mono); width: 16px; text-align: center; color: var(--action); }
+  details[open] > summary::before { content: "\2212"; }
+  details > .inside { padding: 2px 0 14px 24px; }
+  .formulas { margin: 0 0 12px; padding-left: 22px; }
+  .formulas li { margin-bottom: 6px; }
+  .lookup h3 { margin: 14px 0 6px; }
+
+  .table-wrap { overflow-x: auto; border: 1px solid var(--rule); border-radius: 2px; margin-bottom: 12px; }
+  table { border-collapse: collapse; width: 100%; min-width: 640px; background: var(--surface); font-size: 14px; }
+  .lookup table { min-width: 480px; }
   .table-title { font-weight: 500; margin-bottom: 8px; }
-  th, td { padding: 8px 12px; text-align: left; vertical-align: top; border-top: 1px solid var(--rule); }
-  thead th { background: var(--inset); font-weight: 600; font-size: 14px; }
+  th, td { padding: 6px 10px; text-align: left; vertical-align: top; border-top: 1px solid var(--rule); }
+  thead th { background: var(--inset); font-weight: 600; font-size: 13px; }
   th.n, td.n { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
   thead th.n { font-family: var(--sans); }
   tbody th, tfoot th { font-weight: 500; }
-  td small, th small { display: block; font: 400 14px/1.55 var(--sans); color: var(--ink-2); white-space: normal; }
+  td small, th small { display: block; font: 400 13px/1.5 var(--sans); color: var(--ink-2); white-space: normal; }
   td.g, td.g small { white-space: nowrap; }
   tfoot td, tfoot th { background: var(--inset); }
-  .up { color: var(--negative); }
-  .down { color: var(--positive); }
 
-  details { border-top: 1px solid var(--rule); padding: 12px 0; }
-  summary { cursor: pointer; font-weight: 500; min-height: 44px; display: flex; align-items: center; gap: 8px;
-            list-style: none; color: var(--action); text-decoration: underline; text-underline-offset: 2px; }
-  summary::-webkit-details-marker { display: none; }
-  summary::before { content: "+"; font: 500 18px/1 var(--mono); width: 16px; text-align: center; }
-  details[open] > summary::before { content: "\2212"; }
-  .formulas { margin: 0 0 16px; padding-left: 24px; }
-  .formulas li { margin-bottom: 8px; }
-  .lookup h3 { margin: 16px 0 8px; }
-  .lookup table { min-width: 480px; }
+  footer { padding-top: 12px; font-size: 13px; color: var(--ink-2); }
 
-  footer { border-top: 1px solid var(--rule); padding-top: 16px; margin-top: 32px; font-size: 14px; color: var(--ink-2); }
-
+  @media (max-width: 1000px) {
+    .dash { grid-template-columns: minmax(0, 1fr); }
+    .usher .arrow-side { display: none; }
+    .usher .arrow-down { display: inline; }
+  }
   @media (max-width: 640px) {
-    h1 { font-size: 32px; }
-    .page { padding-top: 24px; }
-    .grid { grid-template-columns: minmax(0, 1fr); }
-    .card { padding: 16px; }
-    .caveat { padding: 16px; }
-    .readout-value { font-size: 40px; }
-    .actions button { width: 100%; }
+    h1 { font-size: 26px; }
+    .page { padding: 12px 14px 28px; }
+    .site-bar div { padding: 0 14px; }
+    .site-bar .site-name { font-size: 20px; }
+    .site-bar nav { gap: 14px; font-size: 12px; }
+    .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .field input { min-height: 44px; }
+    .readout-value { font-size: 56px; }
+    .bar-row { grid-template-columns: minmax(0, 1fr) 4.2rem 5.4rem; gap: 2px 10px; padding: 5px 0; }
+    .bar-row .bar-track { grid-column: 1 / -1; order: 4; }
+    .bar-row.waiting .bar-track { display: none; }
+    .scale-labels { display: flex; justify-content: space-between; gap: 0 8px; height: auto; font-size: 11px; }
+    .scale-labels span, .scale-labels .mid { position: static; transform: none; }
+    .actions button { flex: 1 1 auto; }
   }
 </style>
 </head>
 <body>
 <a class="skip" href="#calculator">Skip to the calculator</a>
+<header class="site-bar"><div>
+  <a class="site-name" href="https://vranand1.github.io/">Money, Math, and Muscle</a>
+  <nav aria-label="Site"><a href="https://vranand1.github.io/Financial%20Models/">Financial Models</a><a href="https://vranand1.github.io/about/">About</a><a href="https://vranand1.github.io/projects/">Projects</a></nav>
+</div></header>
 <div class="page">
 
 <header class="page-head">
-  <p class="eyebrow">Research demonstration</p>
-  <h1>Default probability calculator</h1>
-  <p class="lede prose">A 12-month corporate default model built from public SEC filings, by Vivek Raj Anand. Type the line items of an annual report and see what the model makes of them, input by input.</p>
+  <div>
+    <p class="micro">Research demonstration, not credit advice</p>
+    <h1>Default probability calculator</h1>
+  </div>
   <nav aria-label="The article, the paper and the code">
     <ul class="links">
       <li><a href="__ARTICLE_URL__">Read the article</a></li>
@@ -155,21 +211,19 @@
 </header>
 
 <main>
-<section class="caveat" aria-labelledby="caveat-title">
-  <h2 id="caveat-title">Research demonstration, not credit advice</h2>
-  <p>__CAVEAT_DETAIL__</p>
-  <p>__DEFINITION__ __POPULATION__</p>
-</section>
+<div class="dash">
 
-<p class="privacy prose">Your numbers stay in your browser: the arithmetic runs on this page and nothing you type is sent anywhere.</p>
-
-<form id="calculator" class="card" novalidate aria-labelledby="form-title">
-  <h2 id="form-title">Line items of one annual report</h2>
-  <p class="prose">Use one unit throughout (dollars, thousands or millions): only the ratios matter. Leave a box blank when the report gives no figure; the model then uses its value for a missing input. Write a loss as a negative number, &minus;45 or (45).</p>
-
-  <fieldset>
-    <legend>Balance sheet</legend>
-    <div class="grid">
+<form id="calculator" class="panel inputs" novalidate aria-labelledby="form-title">
+  <h2 class="panel-band" id="form-title"><span class="step">1</span> Enter one annual report</h2>
+  <div class="panel-body">
+    <div class="examples">
+      <span class="micro">No figures to hand?</span>
+      <button type="button" class="secondary-button" data-example="steady">Load example: steady manufacturer</button>
+      <button type="button" class="secondary-button" data-example="stretched">Load example: stretched retailer</button>
+    </div>
+    <fieldset>
+      <legend>Balance sheet</legend>
+      <div class="grid">
       <div class="field">
         <label for="f-ta">Total assets</label>
         <input id="f-ta" name="ta" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="h-ta e-ta">
@@ -212,12 +266,11 @@
         <p class="hint" id="h-oll_cur">The part due within a year. Blank is read as none.</p>
         <p class="field-error" id="e-oll_cur" hidden></p>
       </div>
-    </div>
-  </fieldset>
-
-  <fieldset>
-    <legend>Income statement</legend>
-    <div class="grid">
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Income statement</legend>
+      <div class="grid">
       <div class="field">
         <label for="f-ni">Net income</label>
         <input id="f-ni" name="ni" type="text" autocomplete="off" spellcheck="false" aria-describedby="h-ni e-ni">
@@ -237,7 +290,7 @@
         <p class="field-error" id="e-ebit" hidden></p>
       </div>
       <div class="field">
-        <label for="f-da">Depreciation and amortisation</label>
+        <label for="f-da">Depreciation and amortization</label>
         <input id="f-da" name="da" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="h-da e-da">
         <p class="hint" id="h-da">Usually on the cash-flow statement.</p>
         <p class="field-error" id="e-da" hidden></p>
@@ -248,67 +301,103 @@
         <p class="hint" id="h-intexp">For the full year. Type 0 if there is none; leave blank if unknown.</p>
         <p class="field-error" id="e-intexp" hidden></p>
       </div>
+      </div>
+    </fieldset>
+    <div class="actions">
+      <button type="submit" class="primary">Calculate</button>
+      <button type="button" class="secondary-button" id="clear">Clear</button>
+      <span class="hint">The probability updates as you type.</span>
     </div>
-  </fieldset>
-
-  <div class="actions">
-    <button type="submit" class="primary">Calculate</button>
-    <button type="button" class="secondary-button" data-example="steady">Load example: steady manufacturer</button>
-    <button type="button" class="secondary-button" data-example="stretched">Load example: stretched retailer</button>
-    <button type="button" class="secondary-button" id="clear">Clear</button>
+    <p class="privacy">Your numbers stay in your browser: the arithmetic runs on this page and nothing you type is sent anywhere.</p>
   </div>
-  <p class="hint">The two examples are made-up round numbers, not real companies.</p>
 </form>
 
-<section class="card" aria-labelledby="result-title">
-  <h2 id="result-title" tabindex="-1">What the model says</h2>
-  <div class="readout" role="status" aria-live="polite" aria-atomic="true">
-    <p class="readout-label">12-month probability of a default event</p>
-    <p class="readout-value" id="out-pct">&ndash;</p>
-    <p class="readout-sub" id="out-sub">Type figures above, or load an example.</p>
-  </div>
-  <p class="notice" id="out-warning" hidden></p>
-  <p class="notice prose"><strong>Research demonstration, not credit advice.</strong> __CAVEAT_DETAIL__</p>
-
-  <div id="out-detail" hidden>
-    <!-- The title sits outside the scrolling box so that it wraps on a narrow screen instead of scrolling away. -->
-    <p class="table-title" id="detail-caption">How each input moves the score. The contributions and the constant add up to the log-odds.</p>
-    <div class="table-wrap" role="region" aria-labelledby="detail-caption" tabindex="0">
-      <table aria-labelledby="detail-caption">
-        <thead>
-          <tr>
-            <th scope="col">Input</th>
-            <th scope="col" class="n">Ratio</th>
-            <th scope="col">Group</th>
-            <th scope="col" class="n">Transform value</th>
-            <th scope="col" class="n">Coefficient</th>
-            <th scope="col" class="n">Contribution</th>
-          </tr>
-        </thead>
-        <tbody id="out-rows"></tbody>
-        <tfoot>
-          <tr><th scope="row" colspan="5">Constant</th><td class="n" id="out-const"></td></tr>
-          <tr><th scope="row" colspan="5">Log-odds: the constant plus the six contributions</th><td class="n" id="out-logodds"></td></tr>
-          <tr><th scope="row" colspan="5">Probability: 1 / (1 + e<sup>&minus;log-odds</sup>)</th><td class="n" id="out-prob"></td></tr>
-        </tfoot>
-      </table>
+<section class="panel result" aria-labelledby="result-title">
+  <h2 class="panel-band" id="result-title" tabindex="-1"><span class="step">2</span> 12-month probability of a default event</h2>
+  <div class="panel-body">
+    <div class="readout" role="status" aria-live="polite" aria-atomic="true">
+      <p class="readout-value" id="out-pct">&ndash;</p>
+      <p class="readout-sub" id="out-sub"></p>
     </div>
-    <p class="secondary prose">A positive contribution raises the probability and a negative one lowers it, each measured against an average report of the years the model was built on.</p>
+    <div class="usher" id="usher">
+      <strong>Enter a company's figures to get its default probability <span class="arrow arrow-side" aria-hidden="true">&rarr;</span><span class="arrow arrow-down" aria-hidden="true">&darr;</span></strong>
+      <p>Type the line items of one annual report in step 1, or load an example. The probability appears here as you type, with what each input added to it or took away.</p>
+    </div>
+    <div class="scale" id="scale">
+      <div class="scale-track"><span class="scale-tick" id="scale-avg"></span><span class="scale-mark" id="scale-mark" hidden></span></div>
+      <div class="scale-labels"><span id="scale-lo"></span><span class="mid" id="scale-avg-label"></span><span class="end" id="scale-hi"></span></div>
+    </div>
+    <p class="notice" id="out-warning" hidden></p>
+    <div id="out-detail">
+      <div class="bars">
+        <p class="micro bars-title">What each input did to the score</p>
+        <div id="out-bars"></div>
+        <p class="bars-key" id="bars-key" hidden><span class="up">Amber, to the right:</span> raises the probability. <span class="down">Green, to the left:</span> lowers it. Each is measured against an average report of the years the model was built on.</p>
+      </div>
+    </div>
+    <p class="notice"><strong>Research demonstration, not credit advice.</strong> The model should be re-estimated before use; the test results are below.</p>
   </div>
 </section>
 
-<section class="card" aria-labelledby="method-title">
-  <h2 id="method-title">How the number is made</h2>
-  <div class="prose">
-    <p>The model works in two steps. First, six ratios are computed from the line items, and each ratio is placed in one of five groups of equal size, lowest to highest, or in a sixth group if it cannot be computed. Every group has a transform value: how much more or less often reports in that group were followed by a default event than the average report, as a log-odds. Second, a logit weights the six transform values and adds a constant.</p>
-    <ol class="formulas" id="formulas"></ol>
-    <p>A ratio with a denominator that is zero or negative is treated as missing. A ratio outside the range of the reports the model was built on is scored as the lowest or highest group.</p>
-  </div>
+</div>
+
+<div class="more">
+  <details>
+    <summary>Research demonstration, not credit advice: what the test found</summary>
+    <div class="inside prose">
+      <p>__CAVEAT_DETAIL__</p>
+      <p>__DEFINITION__ __POPULATION__</p>
+    </div>
+  </details>
+  <details>
+    <summary>How to fill the boxes</summary>
+    <div class="inside prose">
+      <p>Use one unit throughout (dollars, thousands or millions): only the ratios matter. Leave a box blank when the report gives no figure; the model then uses its value for a missing input. Write a loss as a negative number, &minus;45 or (45).</p>
+      <p>Each box shows its own note while you are typing in it. The two examples are made-up round numbers, not real companies.</p>
+    </div>
+  </details>
+  <details id="arithmetic">
+    <summary>The arithmetic, input by input</summary>
+    <div class="inside">
+      <!-- The title sits outside the scrolling box so that it wraps on a narrow screen instead of scrolling away. -->
+      <p class="table-title" id="detail-caption">How each input moves the score. The contributions and the constant add up to the log-odds.</p>
+      <p class="secondary" id="detail-empty">Enter figures or load an example to fill this table.</p>
+      <div class="table-wrap" id="detail-table" role="region" aria-labelledby="detail-caption" tabindex="0" hidden>
+        <table aria-labelledby="detail-caption">
+          <thead>
+            <tr>
+              <th scope="col">Input</th>
+              <th scope="col" class="n">Ratio</th>
+              <th scope="col">Group</th>
+              <th scope="col" class="n">Transform value</th>
+              <th scope="col" class="n">Coefficient</th>
+              <th scope="col" class="n">Contribution</th>
+            </tr>
+          </thead>
+          <tbody id="out-rows"></tbody>
+          <tfoot>
+            <tr><th scope="row" colspan="5">Constant</th><td class="n" id="out-const"></td></tr>
+            <tr><th scope="row" colspan="5">Log-odds: the constant plus the six contributions</th><td class="n" id="out-logodds"></td></tr>
+            <tr><th scope="row" colspan="5">Probability: 1 / (1 + e<sup>&minus;log-odds</sup>)</th><td class="n" id="out-prob"></td></tr>
+          </tfoot>
+        </table>
+      </div>
+      <p class="secondary prose">A positive contribution raises the probability and a negative one lowers it, each measured against an average report of the years the model was built on.</p>
+    </div>
+  </details>
+  <details>
+    <summary>How the number is made</summary>
+    <div class="inside prose">
+      <p>The model works in two steps. First, six ratios are computed from the line items, and each ratio is placed in one of five groups of equal size, lowest to highest, or in a sixth group if it cannot be computed. Every group has a transform value: how much more or less often reports in that group were followed by a default event than the average report, as a log-odds. Second, a logit weights the six transform values and adds a constant.</p>
+      <ol class="formulas" id="formulas"></ol>
+      <p>A ratio with a denominator that is zero or negative is treated as missing. A ratio outside the range of the reports the model was built on is scored as the lowest or highest group.</p>
+    </div>
+  </details>
   <details>
     <summary>The lookup tables and coefficients</summary>
-    <div class="lookup" id="lookup"></div>
+    <div class="inside lookup" id="lookup"></div>
   </details>
-</section>
+</div>
 </main>
 
 <footer>
@@ -363,6 +452,9 @@ __CORE_JS__
   function fixed(value, decimals) { return value.toFixed(decimals).replace("-", MINUS); }
   function signed(value, decimals) { return (value > 0 ? "+" : "") + fixed(value, decimals); }
 
+  /* A formula as printed: a true minus sign where the data file has a hyphen between two terms. */
+  function formula(name) { return model.formulas[name].split(" - ").join(" " + MINUS + " "); }
+
   function cell(tag, className, text, small) {
     var el = document.createElement(tag);
     if (className) { el.className = className; }
@@ -380,14 +472,39 @@ __CORE_JS__
     var pct = document.getElementById("out-pct");
     var sub = document.getElementById("out-sub");
     var warning = document.getElementById("out-warning");
-    var detail = document.getElementById("out-detail");
+    var usher = document.getElementById("usher");
+    var mark = document.getElementById("scale-mark");
+    var bars = document.getElementById("out-bars");
+    var table = document.getElementById("detail-table");
+    var empty = document.getElementById("detail-empty");
     if (read.typed === 0) {
       pct.textContent = "–";
-      sub.textContent = "Type figures above, or load an example.";
+      sub.textContent = "";
       warning.hidden = true;
-      detail.hidden = true;
+      usher.hidden = false;
+      mark.hidden = true;
+      document.getElementById("bars-key").hidden = true;
+      table.hidden = true;
+      empty.hidden = false;
+      bars.textContent = "";
+      model.inputs.forEach(function (name) {          /* the six rows, waiting for figures */
+        var row = document.createElement("div");
+        row.className = "bar-row waiting";
+        row.appendChild(cell("span", "", model.labels[name]));
+        row.appendChild(cell("span", "n secondary", "–"));
+        var track = document.createElement("span");
+        track.className = "bar-track";
+        row.appendChild(track);
+        row.appendChild(cell("span", "n secondary", "–"));
+        bars.appendChild(row);
+      });
       return;
     }
+    usher.hidden = true;
+    mark.hidden = false;
+    document.getElementById("bars-key").hidden = false;
+    table.hidden = false;
+    empty.hidden = true;
     var result = PDCalc.scoreItems(model, read.items);
     var average = 1000 * model.development_flagged / model.development_rows;
     pct.textContent = significant(100 * result.probability, 3) + "%";
@@ -408,11 +525,34 @@ __CORE_JS__
       warning.hidden = true;
     }
 
+    /* Where this report sits between the lowest and the highest probability the model can return (a log-odds scale). */
+    var place = function (logOdds) { return 100 * Math.min(1, Math.max(0, (logOdds - RANGE.low) / (RANGE.high - RANGE.low))); };
+    document.getElementById("scale-mark").style.left = place(result.logOdds) + "%";
+
+    bars.textContent = "";
+    result.inputs.forEach(function (part) {
+      var row = document.createElement("div");
+      row.className = "bar-row";
+      row.appendChild(cell("span", "", part.label));
+      row.appendChild(cell("span", "n secondary", part.ratio === null ? "missing" : fixed(part.ratio, 3)));
+      var track = document.createElement("span");
+      track.className = "bar-track";
+      var fill = document.createElement("span");
+      var share = 50 * Math.min(1, Math.abs(part.contribution) / RANGE.widest);
+      fill.className = "bar-fill " + (part.contribution > 0 ? "up" : "down");
+      fill.style.width = share + "%";
+      fill.style.left = (part.contribution > 0 ? 50 : 50 - share) + "%";
+      track.appendChild(fill);
+      row.appendChild(track);
+      row.appendChild(cell("span", "n " + (part.contribution > 0 ? "up" : (part.contribution < 0 ? "down" : "")), signed(part.contribution, 3)));
+      bars.appendChild(row);
+    });
+
     var rows = document.getElementById("out-rows");
     rows.textContent = "";
     result.inputs.forEach(function (part) {
       var tr = document.createElement("tr");
-      var head = cell("th", "", part.label, model.formulas[part.name]);
+      var head = cell("th", "", part.label, formula(part.name));
       head.scope = "row";
       tr.appendChild(head);
       var note = part.outOfRange === null ? "" :
@@ -432,7 +572,29 @@ __CORE_JS__
     document.getElementById("out-const").textContent = signed(result.constant, 3);
     document.getElementById("out-logodds").textContent = signed(result.logOdds, 3);
     document.getElementById("out-prob").textContent = significant(100 * result.probability, 3) + "%";
-    detail.hidden = false;
+  }
+
+  /* The lowest and highest log-odds the model can return, and the largest contribution any one input can make. */
+  var RANGE = (function () {
+    var low = model.constant, high = model.constant, widest = 0;
+    model.inputs.forEach(function (name) {
+      var table = model.tables[name];
+      var values = table.groups.concat(table.missing ? [table.missing] : []).map(function (g) { return g.value * model.coefficients[name]; });
+      low += Math.min.apply(null, values);
+      high += Math.max.apply(null, values);
+      values.forEach(function (v) { widest = Math.max(widest, Math.abs(v)); });
+    });
+    return { low: low, high: high, widest: widest };
+  }());
+  function probability(logOdds) { return 1 / (1 + Math.exp(-logOdds)); }
+  function describeScale() {
+    var rate = model.development_flagged / model.development_rows;
+    var at = 100 * (Math.log(rate / (1 - rate)) - RANGE.low) / (RANGE.high - RANGE.low);
+    document.getElementById("scale-avg").style.left = at + "%";
+    document.getElementById("scale-avg-label").style.left = at + "%";
+    document.getElementById("scale-lo").textContent = "lowest " + significant(100 * probability(RANGE.low), 1) + "%";
+    document.getElementById("scale-avg-label").textContent = "average " + significant(100 * rate, 2) + "%";
+    document.getElementById("scale-hi").textContent = "highest " + significant(100 * probability(RANGE.high), 3) + "%";
   }
 
   function fill(values) {
@@ -451,7 +613,7 @@ __CORE_JS__
       var strong = document.createElement("strong");
       strong.textContent = model.labels[name] + ": ";
       li.appendChild(strong);
-      li.appendChild(document.createTextNode(model.formulas[name] + "."));
+      li.appendChild(document.createTextNode(formula(name) + "."));
       formulas.appendChild(li);
 
       var table = model.tables[name];
@@ -508,6 +670,7 @@ __CORE_JS__
   document.getElementById("clear").addEventListener("click", function () { fill(null); field("ta").focus(); });
 
   describeModel();
+  describeScale();
   render();
 }());
 </script>
