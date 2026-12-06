@@ -274,6 +274,8 @@
   /* Everything else is one click away, closed by default */
   .more { margin-top: 12px; border-bottom: 1px solid var(--rule); }
   details { border-top: 1px solid var(--rule); }
+  .field input { scroll-margin-top: 64px; }   /* the label above the box comes into view with it */
+  summary { scroll-margin-bottom: 10px; scroll-margin-top: 10px; }
   summary { cursor: pointer; font-weight: 500; min-height: 40px; display: flex; align-items: center; gap: 8px;
             list-style: none; color: var(--ink); }
   summary::-webkit-details-marker { display: none; }
@@ -1428,9 +1430,14 @@ var PDCalc = (function () {
     }
   }
   var tipRoom = 0;                   /* the screen height the open tip was placed for */
-  function placeAgain() {            /* the room changed under an open tip (the strip at the foot came or went, or the window changed) */
-    if (screenBottom() === tipRoom) { return; }
-    Array.prototype.forEach.call(document.querySelectorAll(".tip-host.tip-open"), function (host) { if (host.querySelector(".hint")) { sizeTip(host); } });
+  function placeAgain(force) {       /* the room changed under an open tip (the strip at the foot came or went, the window changed, or the page was scrolled) */
+    var H = screenBottom();
+    Array.prototype.forEach.call(document.querySelectorAll(".tip-host.tip-open"), function (host) {
+      var hint = host.querySelector(".hint"), mark = host.querySelector(".info"); if (!hint || !mark) { return; }
+      var q = mark.getBoundingClientRect(), r = hint.getBoundingClientRect();
+      if (q.bottom < 0 || q.top > H) { closeTips(null); return; }                     /* its (?) has left the screen: the tip goes with it */
+      if (force || H !== tipRoom || r.top < 0 || r.bottom > H + 0.5) { sizeTip(host); }
+    });
   }
   function sizeTip(host) {          /* the tip opens on the side with more room, or on the other side when that shows all of it, or (when its text fits the screen but neither side) wherever both its edges fall between lines; only then does it scroll */
     var hint = host.querySelector(".hint"), H = screenBottom();
@@ -1522,7 +1529,7 @@ var PDCalc = (function () {
       range.selectNodeContents(node);
       Array.prototype.forEach.call(range.getClientRects(), function (q) { if (q.height >= 4 && q.width > 0 && q.right > left && q.left < right) { add(q.top, q.bottom, node.parentElement, q.left, q.right); } });
     }
-    Array.prototype.forEach.call(document.querySelectorAll("input, select, textarea, button"), function (el) {
+    Array.prototype.forEach.call(document.querySelectorAll("input, select, textarea, button, .scale-track"), function (el) {
       if (hint.contains(el) || folded(el)) { return; }
       var q = el.getBoundingClientRect(); if (q.height >= 4 && q.right > left && q.left < right) { add(q.top, q.bottom, el.parentElement, q.left, q.right); }
     });
@@ -1734,6 +1741,14 @@ var PDCalc = (function () {
     var blankReason = !document.getElementById("out-warning").hidden && !flagged.hidden && /blank/.test(flagged.textContent);
     var checksBox = document.getElementById("out-checks");
     var realChecks = !checksBox.hidden && checksBox.getAttribute("data-notes-only") !== "true";
+    function giveWay() {                                 /* too short for both: the checks, or the rows if asked; notes alone give way to the rows */
+      var notesOnly = !realChecks && document.getElementById("out-warning").hidden;
+      panel.classList.add(rowsWanted || (notesOnly && !notesWanted) ? "rows-mode" : "roomy");
+      document.getElementById("checks-show").textContent = realChecks ? "Show the checks" : "Show the notes";
+      document.getElementById("checks-collapsed-text").textContent =
+        (function (title) { return blankReason ? (realChecks ? "Blank boxes and figures to check" : !checksBox.hidden ? "The blank boxes and " + title.charAt(0).toLowerCase() + title.slice(1) : "The note on the blank boxes") : title; })(
+          document.getElementById("checks-title").textContent) + " \u00b7 hidden while the rows show";
+    }
     if (!panel.classList.contains("has-hard") && box.scrollHeight > box.clientHeight + 4 && window.matchMedia("(min-width: 1001px)").matches) {
       panel.classList.add("tall");                       /* first, the messages simply grow, if the dashboard still fits */
       if (bottom() > room) {
@@ -1744,14 +1759,7 @@ var PDCalc = (function () {
         var firstMsg = Array.prototype.filter.call(box.children, function (c) { return !c.hidden && c.id !== "more-cue" && c.offsetHeight > 0; })[0];
         var firstH = firstMsg ? firstMsg.offsetHeight + 28 : 0;            /* the first message whole, above the "More below" cue */
         if ((want >= 150 && want >= firstH) || want >= box.scrollHeight - 2) { box.style.maxHeight = want + "px"; }   /* a tall enough box, or the whole of a short list */
-        else {
-          var notesOnly = !realChecks && document.getElementById("out-warning").hidden;
-          panel.classList.add(rowsWanted || (notesOnly && !notesWanted) ? "rows-mode" : "roomy");   /* too short for both: the checks, or the rows if asked; notes alone give way to the rows */
-          document.getElementById("checks-show").textContent = realChecks ? "Show the checks" : "Show the notes";
-          document.getElementById("checks-collapsed-text").textContent =
-            (function (title) { return blankReason ? (realChecks ? "Blank boxes and figures to check" : !checksBox.hidden ? "The blank boxes and " + title.charAt(0).toLowerCase() + title.slice(1) : "The note on the blank boxes") : title; })(
-              document.getElementById("checks-title").textContent) + " \u00b7 hidden while the rows show";
-        }
+        else { giveWay(); }
       }
     }
     if (window.matchMedia("(min-width: 1001px)").matches && !panel.classList.contains("rows-mode") && !panel.classList.contains("tall") &&
@@ -1763,8 +1771,9 @@ var PDCalc = (function () {
       if (bottom() > room) { box.style.removeProperty("max-height"); }   /* never push the dashboard off the screen */
     }
     if (window.matchMedia("(min-width: 1001px)").matches && bottom() > room && !panel.classList.contains("rows-mode") && !panel.classList.contains("roomy")) {
-      panel.classList.remove("tall"); panel.classList.add("roomy");   /* still too tall: the rows give way, behind their Show button */
-      document.getElementById("checks-collapsed-text").textContent = "Notes \u00b7 hidden while the rows show";
+      panel.classList.remove("tall");
+      if (panel.classList.contains("has-hard")) { panel.classList.add("roomy"); }   /* a figure to fix: its message is never hidden */
+      else { giveWay(); }                                                             /* still too tall: one of the two gives way behind its Show button, by the visitor's choice when they have made one */
     }
     var warnBox = document.getElementById("out-warning");
     if (realChecks && !warnBox.hidden && warnBox.compareDocumentPosition(checksBox) & Node.DOCUMENT_POSITION_FOLLOWING) {
@@ -2504,14 +2513,21 @@ var PDCalc = (function () {
   document.getElementById("more-cue").addEventListener("click", function () {
     var box = document.getElementById("messages");
     box.scrollTop += box.clientHeight - 16;
+    if (box.scrollTop + box.clientHeight >= box.scrollHeight - 4) { box.focus({ preventScroll: true }); }   /* the cue is gone: focus stays in sight, on the messages */
   });
   window.addEventListener("resize", fitCue);
   var sizedFor = [window.innerWidth, window.innerHeight], resizeTimer = null;
   window.addEventListener("resize", function () {   /* an open definition is placed again for the new window; a phone's address bar sliding away is not a new window */
     if (window.innerWidth === sizedFor[0] && Math.abs(window.innerHeight - sizedFor[1]) < 100) { return; }
     clearTimeout(resizeTimer);
-    resizeTimer = setTimeout(function () { sizedFor = [window.innerWidth, window.innerHeight]; Array.prototype.forEach.call(document.querySelectorAll(".tip-host.tip-open"), function (host) { if (host.querySelector(".hint")) { sizeTip(host); } }); }, 120);
+    resizeTimer = setTimeout(function () { sizedFor = [window.innerWidth, window.innerHeight]; placeAgain(true); }, 120);
   });
+  var scrollTimer = null;
+  window.addEventListener("scroll", function () {   /* the page moved under an open definition */
+    if (!document.querySelector(".tip-host.tip-open")) { return; }
+    clearTimeout(scrollTimer);
+    scrollTimer = setTimeout(function () { placeAgain(false); }, 150);
+  }, { passive: true });
   document.getElementById("checks-show").addEventListener("click", function () {
     rowsWanted = false; notesWanted = true; fitCue();
     var mbox = document.getElementById("messages");
@@ -2545,6 +2561,9 @@ var PDCalc = (function () {
     judged();
     var bad = names.filter(function (name) { return field(name).getAttribute("aria-invalid") === "true"; });
     if (bad.length) { field(bad[0]).scrollIntoView({ block: "nearest" }); field(bad[0]).focus({ preventScroll: true }); return; }
+    if (narrow() && !names.some(function (name) { return field(name).value.trim() !== ""; })) {   /* nothing typed: the visitor stays at the form */
+      field("ta").scrollIntoView({ block: "nearest" }); field("ta").focus({ preventScroll: true }); return;
+    }
     if (narrow()) { showResult(); return; }
     var readout = document.querySelector(".readout");   /* the result is already beside the boxes: mark it */
     readout.classList.add("flash");
@@ -2610,10 +2629,11 @@ var PDCalc = (function () {
     var note = document.getElementById("clear-note");
     var clearButton = this;
     var before = snapshot();
+    if (note.querySelector("button") && !names.some(function (name) { return before.values[name] !== ""; })) { return; }   /* already cleared: the Undo offer stays */
     document.getElementById("example-note").textContent = "";
     fill(null);
     offerUndo(before.values, before.unit, before.note, "Cleared", clearButton);
-    if (note.textContent) { clearButton.focus(); announce("Figures cleared. Press Tab for Undo.", true); }
+    if (note.textContent) { clearButton.focus(); announce("Figures cleared. Undo is beside Clear.", true); }
     else { field("ta").focus(); }
   });
   form.addEventListener("input", function () {
