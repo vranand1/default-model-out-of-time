@@ -102,7 +102,7 @@ def test_privacy_line_and_caveat(page: str) -> None:
     assert page.count("Research demonstration, not credit advice") >= 3   # page head, beside the result, first section
     assert page.count(html.escape(CAVEAT_DETAIL, quote=False)) == 1       # in the first closed section
     assert html.escape(DEFINITION, quote=False) in page
-    for figure in ("2020-2025", "0.65 (0.61 to 0.70)", "0.745", "1.14", "0.793", "re-estimated before use"):
+    for figure in ("2020\u20132025", "0.654 (0.606 to 0.701)", "0.745", "1.14", "0.793", "0.701 to 0.885", "not the ranking"):
         assert figure in CAVEAT_DETAIL
     assert "made-up round numbers, not real companies" in page
 
@@ -172,11 +172,22 @@ def test_inputs_are_labelled_and_reachable_by_keyboard(tags: Tags) -> None:
         assert field["type"] == "text" and "required" not in field      # a blank box is allowed: it means missing
         assert set(field["aria-describedby"].split()) <= set(ids)
         assert "tabindex" not in field and "disabled" not in field
-    buttons = [(attrs, tags.text.get(index, "").strip()) for index, (name, attrs) in enumerate(tags.tags)
-               if name == "button"]
-    assert [text for _, text in buttons] == ["Load example: steady manufacturer",
-                                             "Load example: stretched retailer", "Calculate", "Clear"]
-    assert [attrs.get("data-example") for attrs, _ in buttons] == ["steady", "stretched", None, None]
+    every = [(attrs, tags.text.get(index, "").strip()) for index, (name, attrs) in enumerate(tags.tags)
+             if name == "button"]
+    rows_help = [attrs for attrs, _ in every if attrs.get("class") == "info" and attrs.get("aria-controls") == "h-bars"]
+    assert len(rows_help) == 1 and rows_help[0]["aria-expanded"] == "false"   # how to read the six ratio rows
+    sub_help = [attrs for attrs, _ in every if attrs.get("class") == "info" and attrs.get("aria-controls") == "h-sub"]
+    assert len(sub_help) == 1 and sub_help[0]["aria-expanded"] == "false"     # the caveat on short screens
+    info = [attrs for attrs, _ in every if attrs.get("class") == "info" and attrs.get("aria-controls") not in ("h-bars", "h-sub")]   # one definition button for each box
+    assert [attrs["aria-controls"] for attrs in info] == [f"h-{name}" for name in ITEM_NAMES]
+    assert all(attrs["tabindex"] == "-1" and attrs["aria-expanded"] == "false" for attrs in info)   # Tab goes box to box
+    assert sum(attrs.get("class") == "more-cue" for attrs, _ in every) == 1   # "More below" in the message box
+    buttons = [(attrs, text) for attrs, text in every if attrs.get("class") not in ("info", "strip", "more-cue")]
+    assert sum(attrs.get("class") == "strip" for attrs, _ in every) == 1   # the phone's result strip
+    units = [attrs.get("value") for attrs in tags.of("option")]
+    assert units == ["$m", "$k", "$", ""] and len(tags.of("select")) == 1
+    assert [text for _, text in buttons] == ["Steady manufacturer", "Stretched retailer", "Calculate", "Clear", "Show", "Show the checks"]   # on a short screen: the six rows, or the checks
+    assert [attrs.get("data-example") for attrs, _ in buttons] == ["steady", "stretched", None, None, None, None]
     assert len(tags.of("h1")) == 1 and len(tags.of("main")) == 1
     assert any(attrs.get("aria-live") == "polite" for _, attrs in tags.tags)   # the result is announced
     assert all(int(attrs["tabindex"]) <= 0 for _, attrs in tags.tags if "tabindex" in attrs)   # no forced tab order

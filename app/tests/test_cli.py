@@ -47,8 +47,8 @@ def test_score_prints_a_table_and_the_caveat(items_file: str, model: Model) -> N
     assert out.startswith("12-month probability of a default event: ")
     for label in INPUT_LABELS.values():
         assert label in out
-    assert "Research demonstration, not credit advice." in out and "re-estimate" in out
-    assert "0.65 (0.61 to 0.70)" in out
+    assert "Research demonstration, not credit advice." in out and "not the ranking" in out
+    assert "0.654 (0.606 to 0.701)" in out
 
 
 def test_score_json_matches_the_model(items_file: str, model: Model) -> None:
