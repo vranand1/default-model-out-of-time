@@ -52,7 +52,7 @@ KEYWORDS = "probability of default; out-of-time validation; holdout evaluation; 
 JEL = "G33; G32; G21; C52; C53; M41"
 AVAILABILITY = (
     "The code, the output files, the analysis plan of 30 November 2026, the log of the holdout evaluation and the labeled list of candidate default events "
-    "are in a public repository, at the commit tagged paper-v2: " + REPO + ". The repository's README describes how to rebuild every table and figure "
+    "are in a public repository, at the commit tagged paper-v2.1: " + REPO + ". The repository's README describes how to rebuild every table and figure "
     "and what a rerun will and will not reproduce; its replication notes name the program behind each analysis made after the holdout evaluation.")
 DECLARATIONS = "The author received no funding for this work and has no competing interests to declare."
 REFERENCES = [
