@@ -10,7 +10,7 @@
 
 Three things, and no others.
 
-1. **The transform and the calibration.** The five equal-count groups of each ratio are replaced by a smooth, monotone curve, and the rows where a ratio is missing keep a value of their own. The score is mapped to a 12-month probability in a separate step, estimated on years the fit did not use. The model stays additive: the effect of each ratio can still be read from a table or a curve.
+1. **The transform and the calibration.** The five equal-count groups of each ratio are replaced by a smooth, monotone curve, and the rows where a ratio is missing keep a value of their own. The score is mapped to a 12-month probability in a separate step, estimated on development years that the fit did not use. The model stays additive: the effect of each ratio can still be read from a table or a curve.
 2. **New registrants.** I will find out why registrants with no row in the development years ranked at 0.512, against 0.713 for the rest. Any term for a registrant's age or filing history that follows from this must be fixed in code before the first opening.
 3. **The interest-expense tags.** The panel reads the interest-expense tags added in the 2024 taxonomy, in every year, so that interest cover is not missing for a reason of tagging. In the reports filed in 2025 it was missing in 70.6% of rows, against at most 42.2% in any earlier year. The definition of the ratio does not change.
 
@@ -45,7 +45,7 @@ The code of the next version is fixed and tagged before gate A. Nothing in it ch
 
 ## 4. How the results will be read
 
-Every interval is a 95% percentile interval from 2,000 resamples of registrants.
+Every interval is a 95% percentile interval from 2,000 resamples of registrants. The one exception is the interval of the calibration slope, which is the slope plus or minus 1.96 standard errors clustered by registrant, as in the first test.
 
 - **The ranking.** The accuracy ratio on all test rows, its difference from that of Z″ on the rows where Z″ can be computed, and the accuracy ratios of new and continuing registrants are reported with their intervals. The full plan fixes the rule for each.
 - **The level.** Observed over predicted defaults holds if it lies from 0.5 to 1.5, limits included. I fix this range today, when the only count I know for the window is the 18 above.
