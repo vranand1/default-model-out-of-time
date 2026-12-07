@@ -243,6 +243,7 @@ Model,main,6.56,a setting,listed in SETTINGS,"$$\begin{aligned} \mathrm{Z}'' &= 
 Model,main,3.26,a setting,listed in SETTINGS,"$\begin{aligned} \mathrm{Z}'' &= 6.56\,X_1 + 3.26\,X_2 + 6.72\,X_3 + 1.05\"
 Model,main,6.72,a setting,listed in SETTINGS,"ned} \mathrm{Z}'' &= 6.56\,X_1 + 3.26\,X_2 + 6.72\,X_3 + 1.05\,X_4, \\[6pt"
 Model,main,1.05,a setting,listed in SETTINGS,"{Z}'' &= 6.56\,X_1 + 3.26\,X_2 + 6.72\,X_3 + 1.05\,X_4, \\[6pt] X_1 &= \fr"
+Validation design and estimands,main,7,"small whole number, not audited",,timands carry the argument of Sections 6 and 7. In plain terms they are
 Validation design and estimands,main,2,"small whole number, not audited",,"$$\theta(f, P) = 2 \Pr_P\!\left( r_f(\xi_1)"
 Validation design and estimands,main,1,"small whole number, not audited",,"$$\theta(f, P) = 2 \Pr_P\!\left( r_f(\xi_1) > r_f(\xi_0) \right) + "
 Validation design and estimands,main,1,"small whole number, not audited",,where $\xi_1$ and $\xi_0$ are the inp
@@ -595,7 +596,7 @@ Sources of the decline in accuracy,main,0.657,found in a file,test/results.csv,"
 Sources of the decline in accuracy,main,0.090,found in a file,post/after_opening.csv,"657, so the three terms of equation (17) are 0.090, 0.087 and 0.003 (Table "
 Sources of the decline in accuracy,main,0.087,derived,0.7622170345217882 - 0.6751109296440163," the three terms of equation (17) are 0.090, 0.087 and 0.003 (Table 9). The"
 Sources of the decline in accuracy,main,0.003,found in a file,test/calibration.csv," terms of equation (17) are 0.090, 0.087 and 0.003 (Table 9). The interval "
-Sources of the decline in accuracy,main,106,found in a file,post/recall_audit.csv,e re-estimation gain includes zero. Over the 106 post hoc results of Tabl
+Sources of the decline in accuracy,main,106,found in a file,post/recall_audit.csv,*The inference.* Over the 106 post hoc results of Tabl
 Sources of the decline in accuracy,main,0.023,derived,0.09652 - 2.498 * 0.02957, term pass the Benjamini–Hochberg rule ($q = 0.023$) but not Holm's (adjust
 Sources of the decline in accuracy,main,0.38,found in a file,post/recall_sensitivity.csv, ($q = 0.023$) but not Holm's (adjusted $p = 0.38$). The population term's
 Sources of the decline in accuracy,main,0.006,derived,-0.00371 + 2.498 * 0.00385,"ooling of the refits raises the gain only to 0.006, and the other biases, s"
@@ -655,7 +656,7 @@ Sources of the decline in accuracy,main,0.713,found in a file,test/results.csv,"
 Sources of the decline in accuracy,main,0.093,found in a file,post/holdout_groups_lags_benchmarks.csv,"13 on their holdout firm-years, a decline of 0.093, close to the pooled dec"
 Sources of the decline in accuracy,main,31,derived,100 * (1 - 0.2970060368669014 / 0.43190293660541207),"E1). Its interval contains zero, it rests on 31 development default firm"
 Sources of the decline in accuracy,main,10.1,found in a file,post/subgroups.csv (times 100),stop filing more often than continuing ones (10.1% against 6.1%; Table IA.
-Sources of the decline in accuracy,main,6.1,found in a file,post/fig_reliability.csv,re often than continuing ones (10.1% against 6.1%; Table IA.J1). Section 
+Sources of the decline in accuracy,main,6.1,found in a file,post/fig_reliability.csv,re often than continuing ones (10.1% against 6.1%; Table IA.J1). Missed d
 Sources of the decline in accuracy,main,0.035,derived,sqrt(0.029575**2 + 0.01958**2),"ration bands (Yurdakul and Naranjo, 2020) is 0.035.[^psi]"
 Sources of the decline in accuracy,main,0,"small whole number, not audited",,sts on two assumptions. *Overlap*: $P_h(z) > 0$ only where $P_d(z) > 0$
 Sources of the decline in accuracy,main,0,"small whole number, not audited",,sts on two assumptions. *Overlap*: $P_h(z) > 0$ only where $P_d(z) > 0$
@@ -752,16 +753,16 @@ Sources of the decline in accuracy,main,0.449,found in a file,post/held_bc.csv,t
 Sources of the decline in accuracy,main,0.058,found in a file,post/held_bc.csv,icient of interest cover falls from 0.449 to 0.058 (Internet Appendix IA.N)
 Sources of the decline in accuracy,main,218,found in a file,post/covshift.csv," 3 multiply transforms estimated on the same 218 default flags, an in-sam"
 Sources of the decline in accuracy,main,0.428,found in a file,post/crossfit_dev.csv,"it puts the coefficient of interest cover at 0.428 rather than 0.449, so fo"
-Sources of the decline in accuracy,main,0.449,found in a file,post/held_bc.csv,the coefficient of interest cover falls from 0.449 to 0.058 (Internet Appen
+Sources of the decline in accuracy,main,0.449,found in a file,post/held_bc.csv,"cient of interest cover at 0.428 rather than 0.449, so for interest cover t"
 Sources of the decline in accuracy,main,−0.032,found in a file,post/crossfit_dev.csv," coefficient of the change in net income is −0.032, against 0.261 in Table "
 Sources of the decline in accuracy,main,0.261,found in a file,post/held_bc.csv," the change in net income is −0.032, against 0.261 in Table 3, the opposite"
 Sources of the decline in accuracy,main,0.017,derived,0.09651756 - z(1 - 0.05 / 14) * 0.02957493,"ithout 2025 that coefficient still falls, to 0.017, and the six coefficient"
-Sources of the decline in accuracy,main,0.002,found in a file,test/calibration.csv, six coefficients still differ jointly ($p = 0.002$). Substituting interest
+Sources of the decline in accuracy,main,0.002,found in a file,test/calibration.csv, six coefficients still differ jointly ($p = 0.002$).
 Sources of the decline in accuracy,main,0.090,found in a file,post/after_opening.csv,"ion, and with it the decline falls only from 0.090 to 0.083 (Section 6.1). "
 Sources of the decline in accuracy,main,0.083,derived,0.7476340148928293 - 0.6644320105578592,with it the decline falls only from 0.090 to 0.083 (Section 6.1). After the
 Sources of the decline in accuracy,main,0.025,derived,0.0902318771650199 - z(0.975) * sqrt((0.025531847380605526**2 + 0.021663052538377834**2)),efficients differ jointly without 2025 ($p = 0.025$) but not on all holdout
 Sources of the decline in accuracy,main,0.064,found in a file,post/holdout_posthoc_h_interest.csv,= 0.025$) but not on all holdout years ($p = 0.064$; Table IA.N3). Because 
-Sources of the decline in accuracy,main,106,found in a file,post/recall_audit.csv,t from a change in its measurement. Over the 106 post hoc results of Tabl
+Sources of the decline in accuracy,main,106,found in a file,post/recall_audit.csv,he joint tests under multiplicity.* Over the 106 post hoc results of Tabl
 Sources of the decline in accuracy,main,0.970,found in a file,post/held_bc.csv,r function of the 2012–2018 one (correlation 0.970). A re-estimation that n
 Limitations,main,74,by hand,events/audit_sample.csv: 59 + 15 labels drawn at random and read by me [file name to confirm],of default events.* One reader's re-check of 74 labels measures label ac
 Limitations,main,0.030,derived,0.09023 - z(0.975) * sqrt(0.023835**2 + 0.01958**2),"eover's closing. The decline then shrinks to 0.030 (−0.030 to 0.091), mostl"

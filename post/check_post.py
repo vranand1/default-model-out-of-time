@@ -69,7 +69,9 @@ BUDGET = {          # Decision 2: words of main text for each section. Reset in 
     'Validation design and estimands': 1450,
     'Results': 1050,
     # Section 7 was renamed from "Sources of the fall" after the fourth journal referee report; its budget is unchanged.
-    'Sources of the decline in accuracy': 2050,
+    # Raised on 6 December 2026 after a reader's report on readability, which asked Section 7 for a lead-in phrase on each
+    # paragraph, as in Section 8, and for the point of each Internet Appendix row or table to be stated in the text.
+    'Sources of the decline in accuracy': 2250,
     'Limitations': 600,
     # Raised after the twenty-second report, which asked the conclusion to state the paired fall judged with the seven
     # intervals, the weights-versus-ratios reading of Z'' and the construction artifact of the missing group.
@@ -905,7 +907,8 @@ def main():
     text_lines = " ".join(s for _, lines in sections for kind, s in classify(lines) if kind in ("main", "notes"))
     for label in ("Table", "Figure"):
         n_obj = sum(1 for h, lines in sections if not h.startswith(("Appendix", "Internet Appendix")) for i, (kk, _) in enumerate(classify(lines))
-                    if (kk == "table" and (i == 0 or classify(lines)[i - 1][0] != "table") and label == "Table") or (kk == "figure" and label == "Figure"))
+                    if (kk == "table" and i > 0 and classify(lines)[i - 1][1].startswith("**Table") and label == "Table") or (kk == "figure" and label == "Figure"))
+        # a table counts where its title stands above it; rows set in the text under no title (the road map of Section 5.1) carry no number
         anywhere = sorted({int(n) for n in re.findall(label + r"\s+(\d+)", body)})
         in_text = sorted({int(n) for n in re.findall(label + r"\s+(\d+)", text_lines)})
         print(f"   {n_obj} {label.lower()}s; numbered {anywhere if anywhere else 'none'}; named in a sentence {in_text if in_text else 'none'}")
