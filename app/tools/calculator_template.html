@@ -2367,6 +2367,10 @@ __CORE_JS__
     var inHint = target.closest && target.closest(".tip-open .hint");
     var cue = target.closest && target.closest(".tip-open .hint .tip-more");
     if (cue) { var box = cue.parentNode; box.scrollTop += Math.max(40, box.clientHeight - cue.offsetHeight - 24); return; }   /* "More below" shows the next part */
+    if (inHint) {                       /* the tip lies over its own (?): a click where the (?) is closes it, as a second click on the (?) would */
+      var mark = inHint.closest(".tip-host").querySelector(".info"), q = mark && mark.getBoundingClientRect();
+      if (q && event.clientX >= q.left - 4 && event.clientX <= q.right + 4 && event.clientY >= q.top - 4 && event.clientY <= q.bottom + 4) { closeTips(null); mark.focus({ preventScroll: true }); return; }
+    }
     if (!inHint) { closeTips(null); }   /* a click outside an open definition closes it; one inside leaves it open, to read, select or scroll */
   });
   document.addEventListener("focusin", function (event) {   /* a definition closes when focus moves to a control outside it: the focus ring is never under an open tip */
