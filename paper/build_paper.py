@@ -52,7 +52,7 @@ KEYWORDS = "probability of default; out-of-time validation; holdout evaluation; 
 JEL = "G33; G32; G21; C52; C53; M41"
 AVAILABILITY = (
     "The code, the output files, the analysis plan of 30 November 2026, the log of the holdout evaluation and the labeled list of candidate default events "
-    "are in a public repository, at the commit tagged paper-v2: " + REPO + ". The repository's README describes how to rebuild every table and figure "
+    "are in a public repository, at the commit tagged paper-v2.1: " + REPO + ". The repository's README describes how to rebuild every table and figure "
     "and what a rerun will and will not reproduce; its replication notes name the program behind each analysis made after the holdout evaluation.")
 DECLARATIONS = "The author received no funding for this work and has no competing interests to declare."
 REFERENCES = [
@@ -635,6 +635,10 @@ def _table(title, rows, aligns, note, notes):
     keep = [p for p in panel]                                            # rows after which a long table may not break: a panel
     if len(keep) >= 2:                                                  # heading, and the row before the last, so that no row
         keep[-2] = True                                                 # stands alone on a page
+    if title is None:                                                    # a table set in the text: no number, no title and no note; it stays where it stands
+        return "\n".join([r"\par\vspace{7pt}\noindent\begin{minipage}{\textwidth}" + size + r"\setlength{\tabcolsep}{%.1fpt}\setstretch{1.0}" % sep,
+                          r"\begin{tabularx}{\textwidth}{" + colspec + "}", r"\toprule", head_tex, r"\midrule", *lines, r"\bottomrule", r"\end{tabularx}",
+                          r"\end{minipage}\par\vspace{9pt}"])
     m = re.match(r"^\*\*(Table (?:IA\.)?[A-Z]?\d+(?: \(continued\))?\.)\s*(.*)\*\*$", title.strip())
     label, ttext = m.group(1), m.group(2)
     title_tex = r"\tabletitle{" + tex_inline(label) + "}{" + tex_inline(ttext) + "}"
@@ -775,6 +779,19 @@ def to_latex(md, notes):
         if state["refs"]:
             out.append(r"\par\noindent\hangindent=1.5em\hangafter=1 " + tex_inline(t) + r"\par")
             i += 1; continue
+        if t.startswith("|"):                                              # rows under no title: a table set in the text (the road map of Section 5.1)
+            flush()
+            rows, aligns, j = [], None, i
+            while j < len(lines) and lines[j].strip().startswith("|"):
+                cells = [c.strip() for c in lines[j].strip().strip("|").split("|")]
+                if aligns is None and rows and all(re.fullmatch(r":?-+:?", c) for c in cells):
+                    aligns = ["r" if c.endswith(":") else "l" for c in cells]
+                else:
+                    rows.append(cells)
+                j += 1
+            out.append(_table(None, rows, aligns, None, notes))
+            out.append("")
+            i = j; continue
         para.append(t); i += 1
     flush(); end_refs()
     return "\n".join(out)
