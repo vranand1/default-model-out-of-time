@@ -30,7 +30,7 @@ Here $w_1$ to $w_6$ are the transforms of return on assets, leverage, EBITDA to 
 
 ## What comes next?
 
-Section 9.1 of the paper names four directions of further research: tests over a longer history with an outcome list independent of SEC filings, a match of the default list to an independent bankruptcy source, a rebuilt model tested against other specifications, and a wider default event tested on a lender's own borrowers. Each would be tested under a plan fixed before a single run on unseen years. `notes/next_version.md` is a longer note on the same subject. It was written for an earlier edition, so it lists five directions and its section numbers are not those of the current paper.
+Section 9.1 of the paper names four directions of further research: tests over a longer history with an outcome list independent of SEC filings, a match of the default list to an independent bankruptcy source, a rebuilt model tested against other specifications, and a wider default event tested on a lender's own borrowers. Each would be tested under a plan fixed before a single run on unseen years. `notes/next_version.md` is a longer note on the same subject. It was written for an earlier edition, so it lists five directions and its section numbers are not those of the current paper. [`plan/next_version_2026-12-06.md`](plan/next_version_2026-12-06.md), dated 6 December 2026, fixes what the next version of the model may change, the rows it may use, the counts at which its test may be opened and how the results will be read.
 
 ## What do I need?
 
